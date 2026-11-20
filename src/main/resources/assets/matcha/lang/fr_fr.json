@@ -1023,6 +1023,9 @@
 	"enchantment.matcha.adamant_weapon.desc": "Affaiblit les créatures que vous attaquez.",
 	"advancements.matcha.tutorial.obtain_amber.title": "Canto III",
 	"advancements.matcha.tutorial.obtain_topaz.title": "Canto IV",
+	"item.matcha.concha_pink": "Concha",
+	"item.matcha.concha_white": "Concha",
+	"item.matcha.concha_yellow": "Concha",
 	"trinkets.slot.head.earring": "Boucle d'oreille",
 	"tooltip.matcha.wither_resistance.desc": "Retarde la destruction d'un cœur causée par l'effet Wither."
 }
