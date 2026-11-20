@@ -129,7 +129,7 @@ final class WardingStoneMechanics {
 			// Placed inside a forbidden structure: destroy it. The structure cannot
 			// change around a normally placed stone, so test each stone once.
 			if (!stone.entityTags().contains("WardingStoneForbiddenChecked")) {
-				if (level.structureManager().getStructureWithPieceAt(pos, forbiddenStructures(level)).isValid()) {
+				if (level.structureManager().getStructureWithPieceAt(pos, forbiddenStructures(level)) != null) {
 					var tnt = EntityTypes.TNT.create(level, EntitySpawnReason.EVENT);
 					if (tnt == null) continue;
 					level.setBlockAndUpdate(pos, Blocks.AIR.defaultBlockState());

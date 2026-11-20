@@ -22,20 +22,20 @@ final class PauseMenuSettings {
 			return;
 		}
 		var widgets = Screens.getWidgets(screen);
-		var reportingButton = widgets.stream()
+		var feedbackButton = widgets.stream()
 				.filter(widget -> widget.getMessage().getContents() instanceof TranslatableContents contents
-						&& contents.getKey().equals("menu.playerReporting"))
+						&& contents.getKey().equals("menu.sendFeedback"))
 				.findFirst().orElse(null);
-		if (reportingButton == null) {
-			LOGGER.warn("Could not locate pause-menu reporting button; widgets: {}",
+		if (feedbackButton == null) {
+			LOGGER.warn("Could not locate pause-menu feedback button; widgets: {}",
 					widgets.stream().map(widget -> widget.getClass().getName() + ": " + widget.getMessage()).toList());
 			return;
 		}
-		int anchorX = reportingButton.getX();
-		int rowY = reportingButton.getY();
+		int anchorX = feedbackButton.getX();
+		int rowY = feedbackButton.getY();
 		for (var widget : widgets) {
 			if (widget.getY() == rowY && widget.getWidth() == 20 && widget.getHeight() == 20) {
-				widget.setX(widget.getX() + (widget.getX() <= anchorX ? -12 : 12));
+				widget.setX(widget.getX() - 12);
 			}
 		}
 		var button = SpriteIconButton.builder(Component.translatable("matcha.config.title"),
@@ -45,6 +45,6 @@ final class PauseMenuSettings {
 				.withTootip()
 				.build();
 		button.setPosition(anchorX + 12, rowY);
-		widgets.add(widgets.indexOf(reportingButton) + 1, button);
+		widgets.add(widgets.indexOf(feedbackButton) + 1, button);
 	}
 }
