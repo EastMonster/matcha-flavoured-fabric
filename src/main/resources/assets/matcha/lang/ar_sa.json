@@ -985,5 +985,19 @@
 	"trade.matcha.bulk_blackstone.desc": "x64 بلاكستون",
 	"advancements.matcha.tutorial.obtain_amber.title": "النشيد الثالث",
 	"advancements.matcha.tutorial.obtain_topaz.title": "النشيد الرابع",
-	"tooltip.matcha.wither_resistance.desc": "يؤخر تحطم قلب بسبب تأثير الذبول."
+	"tooltip.matcha.wither_resistance.desc": "يؤخر تحطم قلب بسبب تأثير الذبول.",
+	"subtitles.matcha.bobwhite": "غناء السمان",
+	"desc.matcha.chicken_type.rascal": "المشاغب",
+	"subtitles.matcha.seagull": "صياح النورس",
+	"desc.matcha.chicken_type.normal": "عادي",
+	"desc.matcha.chicken_type.nest_maker": "بنّاء البيوت",
+	"desc.matcha.chicken_type.mama": "المسؤول",
+	"subtitles.matcha.seagull_hurt": "صراخ النورس",
+	"item.matcha.speckled_green_egg": "بيضة فيروزية",
+	"item.matcha.small_egg": "بيضة صغيرة",
+	"desc.matcha.chicken_type.curious": "فضولي",
+	"subtitles.matcha.bobwhite_hurt": "‎‎صراخ السمان",
+	"item.matcha.green_egg": "بيضة خضراء",
+	"subtitles.matcha.duck": "بط يبطبط",
+	"subtitles.matcha.duck_hurt": "صراخ البط"
 }

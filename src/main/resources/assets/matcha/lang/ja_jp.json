@@ -1030,5 +1030,22 @@
 	"advancements.matcha.tutorial.obtain_amber.title": "第三篇",
 	"advancements.matcha.tutorial.obtain_topaz.title": "第四篇",
 	"trinkets.slot.head.earring": "イヤリング",
-	"tooltip.matcha.wither_resistance.desc": "衰弱によってハートが砕けるまでの時間が延びる。"
+	"tooltip.matcha.wither_resistance.desc": "衰弱によってハートが砕けるまでの時間が延びる。",
+	"desc.matcha.chicken_type.rascal": "おちゃめ",
+	"subtitles.matcha.seagull": "カモメが鳴く",
+	"item.matcha.truffle_quiche": "トリュフのキッシュ",
+	"item.matcha.matzah_ball_soup": "マッツォボールスープ",
+	"desc.matcha.chicken_type.nest_maker": "巣作り上手",
+	"item.matcha.speckled_green_egg": "斑点付きの緑色の卵",
+	"desc.matcha.chicken_type.curious": "好奇心旺盛",
+	"subtitles.matcha.bobwhite_hurt": "コリンウズラが悲鳴を上げる",
+	"item.matcha.green_egg": "緑色の卵",
+	"subtitles.matcha.duck": "カモが鳴く",
+	"subtitles.matcha.duck_hurt": "カモが悲鳴を上げる",
+	"subtitles.matcha.bobwhite": "コリンウズラがさえずる",
+	"desc.matcha.chicken_type.normal": "平凡",
+	"desc.matcha.chicken_type.mama": "世話焼き",
+	"subtitles.matcha.seagull_hurt": "カモメが悲鳴を上げる",
+	"item.matcha.small_egg": "小さな卵",
+	"item.matcha.truffle_poutine": "トリュフのプーティン"
 }

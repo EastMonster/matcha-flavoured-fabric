@@ -1030,5 +1030,22 @@
 	"advancements.matcha.tutorial.obtain_amber.title": "Canto III",
 	"advancements.matcha.tutorial.obtain_topaz.title": "Canto IV",
 	"trinkets.slot.head.earring": "Arete",
-	"tooltip.matcha.wither_resistance.desc": "Retrasa la rotura de un corazón causada por el efecto Wither."
+	"tooltip.matcha.wither_resistance.desc": "Retrasa la rotura de un corazón causada por el efecto Wither.",
+	"desc.matcha.chicken_type.rascal": "Pícara",
+	"subtitles.matcha.seagull": "Gaviota grazna",
+	"item.matcha.truffle_quiche": "Quiche de trufa",
+	"item.matcha.matzah_ball_soup": "Sopa de bolas de matzá",
+	"desc.matcha.chicken_type.nest_maker": "Constructora de nidos",
+	"item.matcha.speckled_green_egg": "Huevo verde moteado",
+	"desc.matcha.chicken_type.curious": "Curiosa",
+	"subtitles.matcha.bobwhite_hurt": "Colín de Virginia herido",
+	"item.matcha.green_egg": "Huevo verde",
+	"subtitles.matcha.duck": "Pato grazna",
+	"subtitles.matcha.duck_hurt": "Pato herido",
+	"subtitles.matcha.bobwhite": "Colín de Virginia canta",
+	"desc.matcha.chicken_type.normal": "Mundana",
+	"desc.matcha.chicken_type.mama": "Cuidadora",
+	"subtitles.matcha.seagull_hurt": "Gaviota herida",
+	"item.matcha.small_egg": "Huevo pequeño",
+	"item.matcha.truffle_poutine": "Poutine con trufa"
 }

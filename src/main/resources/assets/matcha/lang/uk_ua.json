@@ -1030,5 +1030,22 @@
 	"advancements.matcha.tutorial.obtain_amber.title": "Пісня III",
 	"advancements.matcha.tutorial.obtain_topaz.title": "Пісня IV",
 	"trinkets.slot.head.earring": "Сережка",
-	"tooltip.matcha.wither_resistance.desc": "Відтерміновує руйнування серця від ефекту Висушування."
+	"tooltip.matcha.wither_resistance.desc": "Відтерміновує руйнування серця від ефекту Висушування.",
+	"desc.matcha.chicken_type.rascal": "Шибайголова",
+	"subtitles.matcha.seagull": "Чайка кричить",
+	"item.matcha.truffle_quiche": "Кіш із трюфелем",
+	"item.matcha.matzah_ball_soup": "Суп із кульками з маци",
+	"desc.matcha.chicken_type.nest_maker": "Гніздобудівник",
+	"item.matcha.speckled_green_egg": "Плямисте зелене яйце",
+	"desc.matcha.chicken_type.curious": "Допитливий",
+	"subtitles.matcha.bobwhite_hurt": "Перепілка плаче",
+	"item.matcha.green_egg": "Зелене яйце",
+	"subtitles.matcha.duck": "Качка крякає",
+	"subtitles.matcha.duck_hurt": "Качка плаче",
+	"subtitles.matcha.bobwhite": "Перепілка співає",
+	"desc.matcha.chicken_type.normal": "Звичайний",
+	"desc.matcha.chicken_type.mama": "Турботливий",
+	"subtitles.matcha.seagull_hurt": "Чайка плаче",
+	"item.matcha.small_egg": "Маленьке яйце",
+	"item.matcha.truffle_poutine": "Трюфельна картопля фрі"
 }

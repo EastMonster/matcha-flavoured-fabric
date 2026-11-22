@@ -1030,5 +1030,22 @@
 	"advancements.matcha.tutorial.obtain_amber.title": "Canto III",
 	"advancements.matcha.tutorial.obtain_topaz.title": "Canto IV",
 	"trinkets.slot.head.earring": "Ohrring",
-	"tooltip.matcha.wither_resistance.desc": "Verzögert das Zerbrechen eines Herzens durch den Wither-Effekt."
+	"tooltip.matcha.wither_resistance.desc": "Verzögert das Zerbrechen eines Herzens durch den Wither-Effekt.",
+	"desc.matcha.chicken_type.rascal": "Racker",
+	"subtitles.matcha.seagull": "Seemöwe krächzt",
+	"item.matcha.truffle_quiche": "Trüffelquiche",
+	"item.matcha.matzah_ball_soup": "Matzeknödelsuppe",
+	"desc.matcha.chicken_type.nest_maker": "Nestbauer",
+	"item.matcha.speckled_green_egg": "Gesprenkeltes Grünes Ei",
+	"desc.matcha.chicken_type.curious": "Neugierig",
+	"subtitles.matcha.bobwhite_hurt": "Wachtel schreit",
+	"item.matcha.green_egg": "Grünes Ei",
+	"subtitles.matcha.duck": "Ente quakt",
+	"subtitles.matcha.duck_hurt": "Ente schreit",
+	"subtitles.matcha.bobwhite": "Wachtel singt",
+	"desc.matcha.chicken_type.normal": "Unauffällig",
+	"desc.matcha.chicken_type.mama": "Fürsorger",
+	"subtitles.matcha.seagull_hurt": "Seemöwe schreit",
+	"item.matcha.small_egg": "Kleines Ei",
+	"item.matcha.truffle_poutine": "Trüffelpoutine"
 }

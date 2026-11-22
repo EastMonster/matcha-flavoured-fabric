@@ -1030,5 +1030,19 @@
 	"advancements.matcha.tutorial.obtain_amber.title": "Canto III",
 	"advancements.matcha.tutorial.obtain_topaz.title": "Canto IV",
 	"trinkets.slot.head.earring": "Earring",
-	"tooltip.matcha.wither_resistance.desc": "Delays heart shattering caused by the Wither effect."
+	"tooltip.matcha.wither_resistance.desc": "Delays heart shattering caused by the Wither effect.",
+	"desc.matcha.chicken_type.rascal": "Rascal",
+	"subtitles.matcha.seagull": "Seagull Squawks",
+	"desc.matcha.chicken_type.nest_maker": "Home-builder",
+	"item.matcha.speckled_green_egg": "Speckled Green Egg",
+	"desc.matcha.chicken_type.curious": "Curious",
+	"subtitles.matcha.bobwhite_hurt": "Bobwhite Cries",
+	"item.matcha.green_egg": "Green Egg",
+	"subtitles.matcha.duck": "Duck Quacks",
+	"subtitles.matcha.duck_hurt": "Duck Cries",
+	"subtitles.matcha.bobwhite": "Bobwhite Sings",
+	"desc.matcha.chicken_type.normal": "Mundane",
+	"desc.matcha.chicken_type.mama": "Caretaker",
+	"subtitles.matcha.seagull_hurt": "Seagull Cries",
+	"item.matcha.small_egg": "Small Egg"
 }

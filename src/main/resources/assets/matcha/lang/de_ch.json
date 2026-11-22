@@ -1024,5 +1024,22 @@
 	"advancements.matcha.tutorial.obtain_amber.title": "Canto III",
 	"advancements.matcha.tutorial.obtain_topaz.title": "Canto IV",
 	"trinkets.slot.head.earring": "Ohrringli",
-	"tooltip.matcha.wither_resistance.desc": "Verzögeret s'Zerbräche vo mene Härz dur de Wither-Effekt."
+	"tooltip.matcha.wither_resistance.desc": "Verzögeret s'Zerbräche vo mene Härz dur de Wither-Effekt.",
+	"subtitles.matcha.bobwhite": "Wachtle singt",
+	"desc.matcha.chicken_type.rascal": "Luusbueb",
+	"subtitles.matcha.seagull": "Seemöwe krächzt",
+	"desc.matcha.chicken_type.normal": "Unuffällig",
+	"desc.matcha.chicken_type.nest_maker": "Nestbauer",
+	"desc.matcha.chicken_type.mama": "Fürsorger",
+	"subtitles.matcha.seagull_hurt": "Seemöwe schreit",
+	"item.matcha.speckled_green_egg": "Türkises Ei",
+	"item.matcha.concha_white": "Concha",
+	"item.matcha.small_egg": "Klines Ei",
+	"desc.matcha.chicken_type.curious": "Neugierig",
+	"subtitles.matcha.bobwhite_hurt": "Wachtle schreit",
+	"item.matcha.green_egg": "Grüenes Ei",
+	"subtitles.matcha.duck": "Änte quackt",
+	"item.matcha.concha_pink": "Concha",
+	"item.matcha.concha_yellow": "Concha",
+	"subtitles.matcha.duck_hurt": "Ente schreit"
 }

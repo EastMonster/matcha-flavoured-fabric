@@ -1030,5 +1030,21 @@
 	"advancements.matcha.tutorial.obtain_amber.title": "Canto III",
 	"advancements.matcha.tutorial.obtain_topaz.title": "Canto IV",
 	"trinkets.slot.head.earring": "Brinco",
-	"tooltip.matcha.wither_resistance.desc": "Adia a quebra de um coração causada pelo efeito Decomposição."
+	"tooltip.matcha.wither_resistance.desc": "Adia a quebra de um coração causada pelo efeito Decomposição.",
+	"desc.matcha.chicken_type.rascal": "Brigão",
+	"subtitles.matcha.seagull": "Gaivota Grasna",
+	"item.matcha.truffle_quiche": "Torta de Trufas",
+	"desc.matcha.chicken_type.nest_maker": "Fazedora de Ninho",
+	"item.matcha.speckled_green_egg": "Ovo Ciano",
+	"desc.matcha.chicken_type.curious": "Curiosa",
+	"subtitles.matcha.bobwhite_hurt": "Codorna Americana Ferida",
+	"item.matcha.green_egg": "Ovo Verde",
+	"subtitles.matcha.duck": "Pato Grasna",
+	"subtitles.matcha.duck_hurt": "Pato Ferido",
+	"subtitles.matcha.bobwhite": "Codorna Americana Canta",
+	"desc.matcha.chicken_type.normal": "Comum",
+	"desc.matcha.chicken_type.mama": "Cuidadora",
+	"subtitles.matcha.seagull_hurt": "Gaivota Ferida",
+	"item.matcha.small_egg": "Ovo Pequeno",
+	"item.matcha.truffle_poutine": "Poutine de Trufas"
 }
