@@ -1030,5 +1030,22 @@
 	"advancements.matcha.tutorial.obtain_amber.title": "Песнь III",
 	"advancements.matcha.tutorial.obtain_topaz.title": "Песнь IV",
 	"trinkets.slot.head.earring": "Серьга",
-	"tooltip.matcha.wither_resistance.desc": "Отсрочивает разрушение сердца от эффекта Иссушение."
+	"tooltip.matcha.wither_resistance.desc": "Отсрочивает разрушение сердца от эффекта Иссушение.",
+	"desc.matcha.chicken_type.rascal": "Проказник",
+	"subtitles.matcha.seagull": "Чайка кричит",
+	"item.matcha.truffle_quiche": "Киш с трюфелями",
+	"item.matcha.matzah_ball_soup": "Суп с мацевыми клёцками",
+	"desc.matcha.chicken_type.nest_maker": "Застройщик",
+	"item.matcha.speckled_green_egg": "Зелёное яйцо в крапинку",
+	"desc.matcha.chicken_type.curious": "Любознатель",
+	"subtitles.matcha.bobwhite_hurt": "Перепел ранен",
+	"item.matcha.green_egg": "Зелёное яйцо",
+	"subtitles.matcha.duck": "Утка крякает",
+	"subtitles.matcha.duck_hurt": "Утка ранена",
+	"subtitles.matcha.bobwhite": "Перепел поёт",
+	"desc.matcha.chicken_type.normal": "Обыватель",
+	"desc.matcha.chicken_type.mama": "Опекун",
+	"subtitles.matcha.seagull_hurt": "Чайка ранена",
+	"item.matcha.small_egg": "Маленькое яйцо",
+	"item.matcha.truffle_poutine": "Картофель фри с трюфелями"
 }

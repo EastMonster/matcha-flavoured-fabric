@@ -1029,5 +1029,22 @@
 	"advancements.matcha.tutorial.obtain_amber.title": "Chương III",
 	"advancements.matcha.tutorial.obtain_topaz.title": "Chương IV",
 	"trinkets.slot.head.earring": "Khuyên tai",
-	"tooltip.matcha.wither_resistance.desc": "Trì hoãn việc vỡ tim do hiệu ứng Khô héo gây ra."
+	"tooltip.matcha.wither_resistance.desc": "Trì hoãn việc vỡ tim do hiệu ứng Khô héo gây ra.",
+	"desc.matcha.chicken_type.rascal": "Gà ranh mãnh",
+	"subtitles.matcha.seagull": "Mòng biển kêu quang quác",
+	"item.matcha.truffle_quiche": "Bánh Quiche nấm cục",
+	"item.matcha.matzah_ball_soup": "Súp bánh Matzah",
+	"desc.matcha.chicken_type.nest_maker": "Gà xây tổ",
+	"item.matcha.speckled_green_egg": "Trứng xanh lốm đốm",
+	"desc.matcha.chicken_type.curious": "Gà hiếu kỳ",
+	"subtitles.matcha.bobwhite_hurt": "Chim cút ré lên",
+	"item.matcha.green_egg": "Trứng xanh lá",
+	"subtitles.matcha.duck": "Vịt kêu cạp cạp",
+	"subtitles.matcha.duck_hurt": "Vịt ré lên",
+	"subtitles.matcha.bobwhite": "Chim cút hót",
+	"desc.matcha.chicken_type.normal": "Gà bình thường",
+	"desc.matcha.chicken_type.mama": "Gà trông nom",
+	"subtitles.matcha.seagull_hurt": "Mòng biển ré lên",
+	"item.matcha.small_egg": "Trứng nhỏ",
+	"item.matcha.truffle_poutine": "Poutine nấm cục"
 }

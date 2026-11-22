@@ -959,5 +959,8 @@
 	"advancements.matcha.tutorial.obtain_amber.title": "III. Kanto",
 	"advancements.matcha.tutorial.obtain_topaz.title": "IV. Kanto",
 	"trinkets.slot.head.earring": "Küpe",
-	"tooltip.matcha.wither_resistance.desc": "Wither etkisinin kalp kırmasını geciktirir."
+	"tooltip.matcha.wither_resistance.desc": "Wither etkisinin kalp kırmasını geciktirir.",
+	"item.matcha.concha_white": "Concha",
+	"item.matcha.concha_pink": "Concha",
+	"item.matcha.concha_yellow": "Concha"
 }
