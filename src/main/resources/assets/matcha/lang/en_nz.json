@@ -1044,5 +1044,10 @@
 	"desc.matcha.chicken_type.normal": "Mundane",
 	"desc.matcha.chicken_type.mama": "Caretaker",
 	"subtitles.matcha.seagull_hurt": "Seagull Cries",
-	"item.matcha.small_egg": "Small Egg"
+	"item.matcha.small_egg": "Small Egg",
+	"item.matcha.gudi.sweden": "Praise",
+	"item.matcha.gudi.labyrinthine": "Ford",
+	"item.matcha.gudi.infinite_amethyst": "Uncover",
+	"item.matcha.gudi.endless": "Rest",
+	"item.matcha.gudi.subwoofer_lullaby": "Reunite"
 }

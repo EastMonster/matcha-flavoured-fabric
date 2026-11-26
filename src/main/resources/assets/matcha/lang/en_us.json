@@ -1122,5 +1122,21 @@
 	"adv.matcha.cook_any_curry": "Curry Curious",
 	"adv.matcha.cook_any_curry.desc": "Prepare and cook a stock into a hearty curry",
 	"adv.matcha.cook_all_curries": "Master Chef",
-	"adv.matcha.cook_all_curries.desc": "Cook every curry"
+	"adv.matcha.cook_all_curries.desc": "Cook every curry",
+	"message.matcha.gudi.recall_queue_full": "Too many pets are waiting to be recalled. Try again shortly.",
+	"message.matcha.gudi.recall_failed": "A bound pet could not be found or loaded in time.",
+	"item.matcha.yellow_gudi": "Yellow Gudi",
+	"item.matcha.gudi.sweden": "Praise",
+	"item.matcha.gudi.labyrinthine": "Ford",
+	"item.matcha.blue_gudi": "Blue Gudi",
+	"item.matcha.gudi.infinite_amethyst": "Uncover",
+	"item.matcha.green_gudi": "Green Gudi",
+	"adv.matcha.with_songs.collect_all_gudi": "A Symphony of Colours",
+	"item.matcha.gudi.endless": "Rest",
+	"item.matcha.gudi.subwoofer_lullaby": "Reunite",
+	"item.matcha.purple_gudi": "Purple Gudi",
+	"item.matcha.gudi.os_piano": "Temper",
+	"item.matcha.orange_gudi": "Orange Gudi",
+	"item.matcha.red_gudi": "Red Gudi",
+	"adv.matcha.with_songs.collect_all_gudi.desc": "Collect all six Gudis"
 }
