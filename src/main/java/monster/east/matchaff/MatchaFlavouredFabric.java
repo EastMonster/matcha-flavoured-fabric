@@ -106,6 +106,7 @@ public final class MatchaFlavouredFabric implements ModInitializer {
 		TrinketsCompat.init();
 		EffectsMechanics.init();
 		GameplayMechanics.init();
+		GudiMechanics.init();
 		PigMechanics.init();
 		BirdMechanics.init();
 		SheepMechanics.init();
