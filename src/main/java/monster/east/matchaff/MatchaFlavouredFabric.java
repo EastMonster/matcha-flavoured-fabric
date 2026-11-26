@@ -12,6 +12,8 @@ import monster.east.matchaff.block.TomatoCropBlock;
 import monster.east.matchaff.enchantment.EnchantmentMechanics;
 import monster.east.matchaff.entity.BirdEntities;
 import monster.east.matchaff.item.*;
+import monster.east.matchaff.inventory.KettleMenu;
+import monster.east.matchaff.recipe.KettleBrewingRecipe;
 import monster.east.matchaff.mechanic.*;
 import monster.east.matchaff.network.SleepFastForwardPayload;
 import net.fabricmc.api.ModInitializer;
@@ -77,6 +79,8 @@ public final class MatchaFlavouredFabric implements ModInitializer {
 
 	@Override
 	public void onInitialize() {
+		KettleBrewingRecipe.init();
+		KettleMenu.init();
 		BirdEntities.init();
 		registerBlocks();
 		initializeMechanics();
@@ -119,6 +123,7 @@ public final class MatchaFlavouredFabric implements ModInitializer {
 
 	private static void registerItemsAndCreativeTabs() {
 		List<Item> items = new ArrayList<>(SIMPLE_ITEMS.stream().map(MatchaFlavouredFabric::register).toList());
+		Item kettle = monster.east.matchaff.block.KettleBlock.register();
 		List<Item> foods = registerFoods();
 		List<EquipmentRegistrar.EquipmentItem> equipment = EquipmentRegistrar.registerAll();
 		List<SimpleItemRegistrar.BatchItem> batchItems = SimpleItemRegistrar.registerAll();
@@ -133,7 +138,7 @@ public final class MatchaFlavouredFabric implements ModInitializer {
 		batchItems.stream().filter(entry -> !entry.hidden())
 				.forEach(entry -> creativeItems.add(new CreativeOrder.Entry(entry.item(), entry.tab())));
 		creativeItems.add(new CreativeOrder.Entry(tomatoSeed, CreativeModeTabs.INGREDIENTS));
-		
+		creativeItems.add(new CreativeOrder.Entry(kettle, CreativeModeTabs.FUNCTIONAL_BLOCKS));
 		CreativeOrder.register(creativeItems);
 		CreativeOrder.registerVanillaOverrides();
 	}
