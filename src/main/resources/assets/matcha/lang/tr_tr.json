@@ -962,5 +962,21 @@
 	"tooltip.matcha.wither_resistance.desc": "Wither etkisinin kalp kırmasını geciktirir.",
 	"item.matcha.concha_white": "Concha",
 	"item.matcha.concha_pink": "Concha",
-	"item.matcha.concha_yellow": "Concha"
+	"item.matcha.concha_yellow": "Concha",
+	"item.matcha.pumpkin_spice_coffee": "Baharatlı Kahve",
+	"item.matcha.hard_pumpkin_cider": "Yoğun Balkabağı Şerbeti",
+	"item.matcha.pumpkin_spice_latte": "Baharatlı Latte",
+	"item.matcha.watermelon_tea": "Karpuz Çayı",
+	"item.matcha.cappuccino": "Cappuccino",
+	"item.matcha.latte": "Latte",
+	"block.matcha.kettle": "Kimya Tezgahı",
+	"effect.matcha.health_boost": " (%s)",
+	"effect.matcha.health_boost_2": " (%s)",
+	"item.matcha.kettle": "Kimya Tezgahı",
+	"item.matcha.coffee": "Kahve",
+	"item.matcha.hot_chocolate": "Sıcak Çikolata",
+	"item.matcha.tejate": "Tehate",
+	"item.matcha.watermelon_wine": "Karpuz Şarabı",
+	"item.matcha.pumpkin_cider": "Balkabağı Şerbeti",
+	"item.matcha.carrot_juice": "Havuç Suyu"
 }
