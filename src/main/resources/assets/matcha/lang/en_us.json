@@ -1215,5 +1215,9 @@
 	"item.matcha.putrid_gajar_kanji": "Putrid Gajar Kanji",
 	"item.matcha.putrid_toadstool_kombucha": "Putrid Toadstool Kombucha",
 	"item.matcha.watermelon_wine": "Watermelon Wine",
-	"item.matcha.carrot_juice": "Carrot Juice"
+	"item.matcha.carrot_juice": "Carrot Juice",
+	"block.matcha.roost_hay": "Hay Roost",
+	"item.matcha.roost_hay": "Hay Roost",
+	"block.matcha.roost_twig": "Twig Roost",
+	"item.matcha.roost_twig": "Twig Roost"
 }
