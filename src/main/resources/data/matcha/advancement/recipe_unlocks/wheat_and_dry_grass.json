@@ -32,13 +32,7 @@
 			"trigger": "minecraft:inventory_changed"
 		}
 	},
-	"requirements": [
-		[
-			"has_short_dry_grass",
-			"has_tall_dry_grass",
-			"has_straw"
-		]
-	],
+	"requirements": [["has_short_dry_grass", "has_tall_dry_grass", "has_straw"]],
 	"rewards": {
 		"recipes": [
 			"matcha:crafting/torch_from_short_dry_grass",
@@ -47,7 +41,8 @@
 			"matcha:crafting/packed_mud_from_dirt",
 			"matcha:crafting/hay_block",
 			"matcha:crafting/tall_dry_grass_from_wheat",
-            "matcha:crafting/wheat_from_hay_block"
+			"matcha:crafting/wheat_from_hay_block",
+			"matcha:crafting/wheat_from_tall_dry_grass"
 		]
 	}
 }

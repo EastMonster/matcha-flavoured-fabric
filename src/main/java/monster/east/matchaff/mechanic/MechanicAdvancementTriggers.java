@@ -23,7 +23,8 @@ public final class MechanicAdvancementTriggers {
 	enum Stage {
 		GAMEPLAY("mechanics/estus_obtained", "mechanics/cheerful_clay_statue",
 				"mechanics/mournful_clay_statue", "mechanics/happy_ghast_horn",
-				"mechanics/summoned_wither", "mechanics/enter_fortress", "mechanics/place_water_in_nether"),
+				"mechanics/summoned_wither", "mechanics/enter_fortress", "mechanics/place_water_in_nether",
+				"mechanics/dragon_egg_obtained", "mechanics/dragon_egg_on_nest"),
 		WORLD_SULFUR("particle/on_sulfur"),
 		VILLAGE("mechanics/opened_oak_door"),
 		ABBEY("mechanics/hit_copper_eye");

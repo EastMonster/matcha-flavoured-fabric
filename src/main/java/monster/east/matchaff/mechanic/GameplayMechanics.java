@@ -16,11 +16,13 @@ import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.protocol.game.ClientboundSoundPacket;
+import net.minecraft.network.protocol.game.ClientboundStopSoundPacket;
 import net.minecraft.resources.Identifier;
 import net.minecraft.server.MinecraftServer;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.sounds.SoundEvents;
+import net.minecraft.sounds.SoundEvent;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.util.Prediction;
 import net.minecraft.world.InteractionResult;
@@ -318,6 +320,8 @@ public final class GameplayMechanics {
 			case "mechanics/summoned_wither" -> checkSummonedWither(player, player.level().getServer().getTickCount());
 			case "mechanics/enter_fortress" -> checkWitherSkeletons(player);
 			case "mechanics/place_water_in_nether" -> checkNetherWater(player);
+			case "mechanics/dragon_egg_obtained" -> setSafeSurface(player, advancement, true);
+			case "mechanics/dragon_egg_on_nest" -> setSafeSurface(player, advancement, false);
 			default -> throw new IllegalArgumentException("Unexpected mechanic advancement: " + advancement);
 		}
 	}
@@ -356,12 +360,39 @@ public final class GameplayMechanics {
 			reward.setUnlimitedLifetime();
 			end.addFreshEntity(reward);
 		}
-		server.getPlayerList().broadcastSystemMessage(
-				Component.translatable("message.matcha.evil_banished").withStyle(ChatFormatting.GRAY), false);
+	}
+
+	private static void setSafeSurface(ServerPlayer player, Identifier advancement, boolean safe) {
+		if (!WorldMechanics.advancementDone(player, advancement)) return;
+		WorldMechanics.revoke(player, advancement);
+		MinecraftServer server = player.level().getServer();
 		var scoreboard = server.getScoreboard();
-		var safeSurface = scoreboard.getObjective("gamerule_safe_surface");
-		if (safeSurface != null) {
-			scoreboard.getOrCreatePlayerScore(ScoreHolder.forNameOnly("gamerule"), safeSurface).set(1);
+		var objective = scoreboard.getObjective("gamerule_safe_surface");
+		if (objective == null) return;
+		var setting = scoreboard.getOrCreatePlayerScore(ScoreHolder.forNameOnly("gamerule"), objective);
+		if ((setting.get() >= 1) == safe) return;
+		setting.set(safe ? 1 : 0);
+		if (safe) {
+			server.getPlayerList().broadcastSystemMessage(
+					Component.translatable("message.matcha.evil_banished").withStyle(ChatFormatting.GRAY), false);
+			var seen = scoreboard.getOrCreatePlayerScore(ScoreHolder.forNameOnly("seen_credits"), objective);
+			if (seen.get() < 1) {
+				seen.set(1);
+				for (ServerPlayer recipient : server.getPlayerList().getPlayers()) {
+					if (recipient.level().dimension() != Level.END) continue;
+					recipient.connection.send(new ClientboundStopSoundPacket(null, SoundSource.MUSIC));
+					recipient.connection.send(new ClientboundSoundPacket(
+							Holder.direct(SoundEvent.createVariableRangeEvent(id("custom.crete"))),
+							SoundSource.RECORDS, recipient.getX(), recipient.getY(), recipient.getZ(),
+							1.0F, 1.0F, recipient.getRandom().nextLong()));
+				}
+			}
+		} else {
+			for (ServerPlayer recipient : server.getPlayerList().getPlayers()) {
+				recipient.connection.send(new ClientboundSoundPacket(Holder.direct(SoundEvents.ENDER_DRAGON_AMBIENT),
+						SoundSource.HOSTILE, recipient.getX(), recipient.getY(), recipient.getZ(),
+						1.0F, 1.0F, recipient.getRandom().nextLong()));
+			}
 		}
 	}
 
