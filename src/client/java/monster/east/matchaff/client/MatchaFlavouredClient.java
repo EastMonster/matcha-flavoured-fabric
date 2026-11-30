@@ -122,6 +122,14 @@ public final class MatchaFlavouredClient implements ClientModInitializer {
 					PackActivationType.ALWAYS_ENABLED
 			);
 		}
+		if (FabricLoader.getInstance().isModLoaded("presencefootsteps")) {
+			ResourceLoader.registerBuiltinPack(
+					Identifier.parse("matcha:presence_footsteps_compat"),
+					FabricLoader.getInstance().getModContainer("matcha-flavoured").orElseThrow(),
+					Component.literal("Matcha Flavoured: Presence Footsteps compatibility"),
+					PackActivationType.ALWAYS_ENABLED
+			);
+		}
 		ClientLifecycleEvents.CLIENT_STARTED.register(MatchaFlavouredClient::refreshResourcePackState);
 		InvalidateRenderStateCallback.EVENT.register(() -> refreshResourcePackState(Minecraft.getInstance()));
 		ResourceLoader.registerBuiltinPack(
