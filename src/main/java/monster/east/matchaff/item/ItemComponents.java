@@ -55,7 +55,7 @@ public class ItemComponents {
 			case "minecraft:custom_name" ->
 					properties.component(DataComponents.CUSTOM_NAME, decode(ComponentSerialization.CODEC, json));
 			case "minecraft:lore" -> properties.component(DataComponents.LORE, decode(ItemLore.CODEC, json));
-			case "minecraft:custom_data" -> properties.component(DataComponents.CUSTOM_DATA, decode(DataComponents.CUSTOM_DATA.codec(), json));
+			case "minecraft:custom_data" -> properties.component(DataComponents.CUSTOM_DATA, decode(DataComponents.CUSTOM_DATA.codecOrThrow(), json));
 			case "minecraft:rarity" -> properties.component(DataComponents.RARITY, decode(Rarity.CODEC, json));
 			case "minecraft:enchantment_glint_override" ->
 					properties.component(DataComponents.ENCHANTMENT_GLINT_OVERRIDE, json.getAsBoolean());
@@ -74,7 +74,7 @@ public class ItemComponents {
 			case "minecraft:cooking_fuel" -> properties.cookingFuel(ResourceKey.create(
 					Registries.CONTEXT_INT_PROVIDER, Identifier.parse(json.getAsString())));
 			case "minecraft:compostable" -> properties.component(DataComponents.COMPOSTABLE,
-					decode(DataComponents.COMPOSTABLE.codec(), json));
+					decode(DataComponents.COMPOSTABLE.codecOrThrow(), json));
 			case "minecraft:equippable" ->
 					properties.delayedComponent(DataComponents.EQUIPPABLE, provider -> decode(Equippable.CODEC, provider, json));
 			case "minecraft:repairable" ->
@@ -86,13 +86,13 @@ public class ItemComponents {
 			case "minecraft:potion_contents" ->
 					properties.delayedComponent(DataComponents.POTION_CONTENTS, provider -> decode(PotionContents.CODEC, provider, json));
 			case "minecraft:entity_data" ->
-					properties.delayedComponent(DataComponents.ENTITY_DATA, provider -> decode(DataComponents.ENTITY_DATA.codec(), provider, json));
+					properties.delayedComponent(DataComponents.ENTITY_DATA, provider -> decode(DataComponents.ENTITY_DATA.codecOrThrow(), provider, json));
 			case "minecraft:instrument" ->
-					properties.delayedComponent(DataComponents.INSTRUMENT, provider -> decode(DataComponents.INSTRUMENT.codec(), provider, json));
+					properties.delayedComponent(DataComponents.INSTRUMENT, provider -> decode(DataComponents.INSTRUMENT.codecOrThrow(), provider, json));
 			case "minecraft:jukebox_playable" ->
-					properties.delayedComponent(DataComponents.JUKEBOX_PLAYABLE, provider -> decode(DataComponents.JUKEBOX_PLAYABLE.codec(), provider, json));
+					properties.delayedComponent(DataComponents.JUKEBOX_PLAYABLE, provider -> decode(DataComponents.JUKEBOX_PLAYABLE.codecOrThrow(), provider, json));
 			case "minecraft:consumable" ->
-					properties.delayedComponent(DataComponents.CONSUMABLE, provider -> decode(DataComponents.CONSUMABLE.codec(), provider, json));
+					properties.delayedComponent(DataComponents.CONSUMABLE, provider -> decode(DataComponents.CONSUMABLE.codecOrThrow(), provider, json));
 			case "minecraft:death_protection" ->
 					properties.delayedComponent(DataComponents.DEATH_PROTECTION, provider -> decode(DeathProtection.CODEC, provider, json));
 			case "minecraft:use_remainder" ->
@@ -101,11 +101,11 @@ public class ItemComponents {
 					properties.component(DataComponents.FOOD, decode(FoodProperties.DIRECT_CODEC, json));
 			case "!minecraft:food" -> properties.component(DataComponents.FOOD, null);
 			case "minecraft:writable_book_content" ->
-					properties.delayedComponent(DataComponents.WRITABLE_BOOK_CONTENT, provider -> decode(DataComponents.WRITABLE_BOOK_CONTENT.codec(), provider, json));
+					properties.delayedComponent(DataComponents.WRITABLE_BOOK_CONTENT, provider -> decode(DataComponents.WRITABLE_BOOK_CONTENT.codecOrThrow(), provider, json));
 			case "minecraft:banner_patterns" ->
-					properties.delayedComponent(DataComponents.BANNER_PATTERNS, provider -> decode(DataComponents.BANNER_PATTERNS.codec(), provider, json));
+					properties.delayedComponent(DataComponents.BANNER_PATTERNS, provider -> decode(DataComponents.BANNER_PATTERNS.codecOrThrow(), provider, json));
 			case "minecraft:trim" ->
-					properties.delayedComponent(DataComponents.TRIM, provider -> decode(DataComponents.TRIM.codec(), provider, json));
+					properties.delayedComponent(DataComponents.TRIM, provider -> decode(DataComponents.TRIM.codecOrThrow(), provider, json));
 			case "minecraft:provides_trim_material" ->
 					properties.delayedComponent(DataComponents.PROVIDES_TRIM_MATERIAL, provider -> decode(TrimMaterial.CODEC, provider, json));
 			default -> throw new IllegalArgumentException("Unsupported item component: " + id);

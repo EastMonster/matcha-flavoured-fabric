@@ -21,6 +21,7 @@ public abstract class LivingEntityEquipmentMixin {
 	@Unique
 	private boolean matcha$headEquipmentInitialized;
 
+	@SuppressWarnings("ConstantValue") // The runtime receiver is the Mixin target.
 	@Inject(method = "detectEquipmentUpdates", at = @At("HEAD"))
 	private void matcha$refreshEarringArmor(CallbackInfo ci) {
 		if (!((Object) this instanceof Player player)

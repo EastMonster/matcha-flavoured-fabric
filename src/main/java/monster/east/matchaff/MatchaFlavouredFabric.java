@@ -170,7 +170,8 @@ public final class MatchaFlavouredFabric implements ModInitializer {
 		DefaultItemComponentEvents.MODIFY.register(context -> {
 			context.modify(Items.ELYTRA, (builder, registries, ignored) -> builder.set(
 					DataComponents.REPAIRABLE, new Repairable(HolderSet.direct(
-							Items.HONEYCOMB.builtInRegistryHolder(), Items.FEATHER.builtInRegistryHolder()))));
+							BuiltInRegistries.ITEM.wrapAsHolder(Items.HONEYCOMB),
+							BuiltInRegistries.ITEM.wrapAsHolder(Items.FEATHER)))));
 			for (String name : List.of(
 					"amber", "opal", "ruby", "topaz",
 					"baked_golden_apple", "braised_crimson_fungus", "braised_warped_fungus",

@@ -130,8 +130,9 @@ final class WardingStoneMechanics {
 			// change around a normally placed stone, so test each stone once.
 			if (!stone.entityTags().contains("WardingStoneForbiddenChecked")) {
 				if (level.structureManager().getStructureWithPieceAt(pos, forbiddenStructures(level)).isValid()) {
-					level.setBlockAndUpdate(pos, Blocks.AIR.defaultBlockState());
 					var tnt = EntityTypes.TNT.create(level, EntitySpawnReason.EVENT);
+					if (tnt == null) continue;
+					level.setBlockAndUpdate(pos, Blocks.AIR.defaultBlockState());
 					tnt.setPos(pos.getX() + 0.5, pos.getY() + 0.5, pos.getZ() + 0.5);
 					tnt.setFuse(0);
 					level.addFreshEntity(tnt);

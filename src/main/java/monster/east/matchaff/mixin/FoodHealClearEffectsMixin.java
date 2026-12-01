@@ -21,6 +21,7 @@ public abstract class FoodHealClearEffectsMixin {
 		}
 	}
 
+	@SuppressWarnings("ConstantValue") // The runtime receiver is the Mixin target.
 	@Inject(method = "removeEffect", at = @At("HEAD"))
 	private void matcha$removePendingRegeneration(Holder<MobEffect> effect, CallbackInfoReturnable<Boolean> cir) {
 		if (effect == MobEffects.REGENERATION && (Object) this instanceof ServerPlayer player) {

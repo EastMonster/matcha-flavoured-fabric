@@ -1,5 +1,7 @@
 package monster.east.matchaff.mechanic;
 
+import org.jspecify.annotations.NullMarked;
+
 import net.minecraft.ChatFormatting;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
@@ -15,6 +17,7 @@ public final class BeaconKindlingJadeClientProvider implements IBlockComponentPr
 	private BeaconKindlingJadeClientProvider() {
 	}
 
+	@NullMarked
 	@Override
 	public void appendTooltip(ITooltip tooltip, BlockAccessor accessor, IPluginConfig config) {
 		int remaining = accessor.getServerData().getIntOr(MatchaJadePlugin.BeaconKindlingProvider.DATA_KEY, 0);
@@ -31,6 +34,7 @@ public final class BeaconKindlingJadeClientProvider implements IBlockComponentPr
 		).withStyle(ChatFormatting.GRAY));
 	}
 
+	@NullMarked
 	@Override
 	public Identifier getUid() {
 		return MatchaJadePlugin.BeaconKindlingProvider.UID;

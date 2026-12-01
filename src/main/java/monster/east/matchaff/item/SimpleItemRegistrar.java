@@ -1,5 +1,7 @@
 package monster.east.matchaff.item;
 
+import org.jspecify.annotations.NullMarked;
+
 import com.google.gson.Gson;
 import com.google.gson.JsonElement;
 import net.minecraft.core.dispenser.FlintAndSteelDispenseItemBehavior;
@@ -139,6 +141,7 @@ public final class SimpleItemRegistrar {
 			super(properties);
 		}
 
+		@NullMarked
 		@Override
 		public ItemStack getDefaultInstance() {
 			return new ItemStack(this);
@@ -166,7 +169,6 @@ public final class SimpleItemRegistrar {
 		private String tab;
 		private String carrier;
 		private String craftRemainder;
-		private String source;
 		private boolean hidden;
 		private Map<String, JsonElement> components;
 	}

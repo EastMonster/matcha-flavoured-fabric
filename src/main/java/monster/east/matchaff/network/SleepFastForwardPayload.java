@@ -1,5 +1,7 @@
 package monster.east.matchaff.network;
 
+import org.jspecify.annotations.NullMarked;
+
 import io.netty.buffer.ByteBuf;
 import net.fabricmc.fabric.api.networking.v1.PayloadTypeRegistry;
 import net.minecraft.network.codec.ByteBufCodecs;
@@ -17,6 +19,7 @@ public record SleepFastForwardPayload(boolean active) implements CustomPacketPay
 		PayloadTypeRegistry.clientboundPlay().register(TYPE, CODEC);
 	}
 
+	@NullMarked
 	@Override
 	public Type<? extends CustomPacketPayload> type() {
 		return TYPE;

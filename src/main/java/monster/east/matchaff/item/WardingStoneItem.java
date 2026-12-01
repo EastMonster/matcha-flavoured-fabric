@@ -1,5 +1,7 @@
 package monster.east.matchaff.item;
 
+import org.jspecify.annotations.NullMarked;
+
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.entity.EntitySpawnReason;
 import net.minecraft.world.entity.EntityType;
@@ -18,6 +20,7 @@ public final class WardingStoneItem extends BlockItem {
 		super(Blocks.LODESTONE, properties);
 	}
 
+	@NullMarked
 	@Override
 	protected boolean placeBlock(BlockPlaceContext context, BlockState state) {
 		if (!(context.getLevel() instanceof ServerLevel level)) {
@@ -42,6 +45,7 @@ public final class WardingStoneItem extends BlockItem {
 		return false;
 	}
 
+	@NullMarked
 	@Override
 	public void registerBlocks(Map<Block, Item> map, Item item) {
 		// Fabric must not replace the lodestone's vanilla item mapping with this item.

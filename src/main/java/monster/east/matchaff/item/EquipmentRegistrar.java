@@ -1,5 +1,7 @@
 package monster.east.matchaff.item;
 
+import org.jspecify.annotations.NullMarked;
+
 import com.google.gson.Gson;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
@@ -122,6 +124,7 @@ public final class EquipmentRegistrar {
 			this.name = name;
 		}
 
+		@NullMarked
 		@Override
 		public Component getName(ItemStack stack) {
 			// Loot variants can override the recipe's default name and colour.
@@ -138,6 +141,7 @@ public final class EquipmentRegistrar {
 			this.name = name;
 		}
 
+		@NullMarked
 		@Override
 		public Component getName(ItemStack stack) {
 			return name;

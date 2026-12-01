@@ -1,5 +1,7 @@
 package monster.east.matchaff.datafix.schema;
 
+import org.jspecify.annotations.NullMarked;
+
 import com.mojang.datafixers.DSL;
 import com.mojang.datafixers.schemas.Schema;
 import com.mojang.datafixers.types.templates.TypeTemplate;
@@ -14,6 +16,7 @@ public class V1 extends V99 {
 		super(versionKey, parent);
 	}
 
+	@NullMarked
 	@Override
 	public void registerTypes(Schema schema, Map<String, Supplier<TypeTemplate>> entityTypes, Map<String, Supplier<TypeTemplate>> blockEntityTypes) {
 		super.registerTypes(schema, entityTypes, blockEntityTypes);

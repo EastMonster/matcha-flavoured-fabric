@@ -25,7 +25,7 @@ import org.spongepowered.asm.mixin.injection.Redirect;
 @Mixin(SmithingTransformRecipe.class)
 public abstract class SmithingTransformRecipeMixin {
 	@Redirect(
-			method = "assemble",
+			method = "assemble(Lnet/minecraft/world/item/crafting/SmithingRecipeInput;)Lnet/minecraft/world/item/ItemStack;",
 			at = @At(
 					value = "INVOKE",
 					target = "Lnet/minecraft/world/item/crafting/TransmuteRecipe;createWithOriginalComponents(Lnet/minecraft/world/item/ItemStackTemplate;Lnet/minecraft/world/item/ItemStack;)Lnet/minecraft/world/item/ItemStack;"

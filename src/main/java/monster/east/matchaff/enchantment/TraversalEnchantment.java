@@ -1,5 +1,7 @@
 package monster.east.matchaff.enchantment;
 
+import org.jspecify.annotations.NullMarked;
+
 import com.mojang.serialization.MapCodec;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerTickEvents;
@@ -47,6 +49,7 @@ public record TraversalEnchantment() implements EnchantmentEntityEffect {
 		});
 	}
 
+	@NullMarked
 	@Override
 	public void apply(ServerLevel level, int enchantmentLevel, EnchantedItemInUse item, Entity entity, Vec3 position) {
 		var scoreboard = level.getServer().getScoreboard();
@@ -61,6 +64,7 @@ public record TraversalEnchantment() implements EnchantmentEntityEffect {
 		return buffer < 20 ? buffer + 2 : buffer;
 	}
 
+	@NullMarked
 	@Override
 	public MapCodec<TraversalEnchantment> codec() {
 		return CODEC;

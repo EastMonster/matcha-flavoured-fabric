@@ -1,5 +1,7 @@
 package monster.east.matchaff.item;
 
+import org.jspecify.annotations.NullMarked;
+
 import monster.east.matchaff.mechanic.BeaconKindlingMechanics;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
@@ -20,6 +22,7 @@ public final class BeaconKindlingItem extends BlockItem {
 		super(Blocks.CAMPFIRE, properties);
 	}
 
+	@NullMarked
 	@Override
 	protected @Nullable BlockState getPlacementState(BlockPlaceContext context) {
 		BlockState state = super.getPlacementState(context);
@@ -28,6 +31,7 @@ public final class BeaconKindlingItem extends BlockItem {
 				? null : state.setValue(CampfireBlock.SIGNAL_FIRE, true);
 	}
 
+	@NullMarked
 	@Override
 	public InteractionResult place(BlockPlaceContext context) {
 		InteractionResult result = super.place(context);
@@ -41,6 +45,7 @@ public final class BeaconKindlingItem extends BlockItem {
 		return result;
 	}
 
+	@NullMarked
 	@Override
 	public void registerBlocks(Map<Block, Item> map, Item item) {
 		// Fabric must not replace the campfire's vanilla item mapping with this item.

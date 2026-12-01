@@ -22,7 +22,6 @@ import net.minecraft.stats.Stats;
 import net.minecraft.world.Difficulty;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.vehicle.boat.AbstractBoat;
-import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.gamerules.GameRules;
 import net.minecraft.world.scores.ScoreHolder;
@@ -70,9 +69,7 @@ public final class WorldMechanics {
 				cacheDifficulty(server);
 			}
 		});
-		ServerLifecycleEvents.SERVER_STOPPED.register(server -> {
-			LAST_BOATING_DISTANCE.clear();
-		});
+		ServerLifecycleEvents.SERVER_STOPPED.register(server -> LAST_BOATING_DISTANCE.clear());
 		ServerTickEvents.END_SERVER_TICK.register(WorldMechanics::tick);
 		ServerPlayerEvents.JOIN.register(WorldMechanics::welcome);
 	}
@@ -99,12 +96,12 @@ public final class WorldMechanics {
 
 	private static void applyGameRulesIfNeeded(MinecraftServer server) {
 		var scoreboard = server.getScoreboard();
-		if (scoreboard.getObjective(GAMERULES_OBJECTIVE) == null) {
-			scoreboard.addObjective(GAMERULES_OBJECTIVE, ObjectiveCriteria.DUMMY,
+		var objective = scoreboard.getObjective(GAMERULES_OBJECTIVE);
+		if (objective == null) {
+			objective = scoreboard.addObjective(GAMERULES_OBJECTIVE, ObjectiveCriteria.DUMMY,
 					Component.literal(GAMERULES_OBJECTIVE), ObjectiveCriteria.RenderType.INTEGER, true,
 					StyledFormat.NO_STYLE);
 		}
-		var objective = scoreboard.getObjective(GAMERULES_OBJECTIVE);
 		var applied = scoreboard.getPlayerScoreInfo(ScoreHolder.forNameOnly(GAMERULES_HOLDER), objective);
 		// The version marker does not record the current gamerule value; always
 		// restore this rule before allowing the version check to short-circuit.
@@ -417,8 +414,7 @@ public final class WorldMechanics {
 
 	static boolean advancementDone(ServerPlayer player, Identifier advancementId) {
 		AdvancementHolder advancement = player.level().getServer().getAdvancements().get(advancementId);
-		boolean done = advancement != null && player.getAdvancements().getOrStartProgress(advancement).isDone();
-		return done;
+		return advancement != null && player.getAdvancements().getOrStartProgress(advancement).isDone();
 	}
 
 	static void revoke(ServerPlayer player, Identifier advancementId) {

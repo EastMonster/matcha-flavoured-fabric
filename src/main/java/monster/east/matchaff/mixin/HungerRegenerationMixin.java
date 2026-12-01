@@ -14,6 +14,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
 @Mixin(LivingEntity.class)
 public abstract class HungerRegenerationMixin {
+	@SuppressWarnings("ConstantValue") // The runtime receiver is the Mixin target.
 	@Inject(method = "canBeAffected", at = @At("HEAD"), cancellable = true)
 	private void matcha$blockRegeneration(MobEffectInstance effect, CallbackInfoReturnable<Boolean> cir) {
 		if ((Object) this instanceof ServerPlayer player
@@ -22,6 +23,7 @@ public abstract class HungerRegenerationMixin {
 		}
 	}
 
+	@SuppressWarnings("ConstantValue") // The runtime receiver is the Mixin target.
 	@Inject(method = "addEffect(Lnet/minecraft/world/effect/MobEffectInstance;Lnet/minecraft/world/entity/Entity;)Z",
 			at = @At("RETURN"))
 	private void matcha$cancelHealing(MobEffectInstance effect, Entity source, CallbackInfoReturnable<Boolean> cir) {

@@ -1,5 +1,7 @@
 package monster.east.matchaff.datafix.fix;
 
+import org.jspecify.annotations.NullMarked;
+
 import com.mojang.datafixers.DataFix;
 import com.mojang.datafixers.TypeRewriteRule;
 import com.mojang.datafixers.schemas.Schema;
@@ -76,6 +78,7 @@ public final class V4Migration extends DataFix {
 		super(outputSchema, false);
 	}
 
+	@NullMarked
 	@Override
 	protected TypeRewriteRule makeRule() {
 		Type<?> root = getInputSchema().getType(MatchaDataFixSupport.ROOT);
@@ -255,7 +258,7 @@ public final class V4Migration extends DataFix {
 			Tag tag = lore.get(index);
 			if (tag instanceof CompoundTag component && component.getStringOr("text", "").equals("🗡 10")) {
 				component.putString("text", "🗡 7");
-			} else if (tag instanceof StringTag text && text.value().equals("🗡 10")) {
+			} else if (tag instanceof StringTag(String value) && value.equals("🗡 10")) {
 				lore.set(index, StringTag.valueOf("🗡 7"));
 			}
 		}
@@ -279,9 +282,9 @@ public final class V4Migration extends DataFix {
 					if (entry instanceof CompoundTag existing) {
 						component = existing;
 						text = component.getStringOr("text", "");
-					} else if (entry instanceof StringTag existing) {
+					} else if (entry instanceof StringTag(String value)) {
 						component = new CompoundTag();
-						text = existing.value();
+						text = value;
 					} else {
 						continue;
 					}

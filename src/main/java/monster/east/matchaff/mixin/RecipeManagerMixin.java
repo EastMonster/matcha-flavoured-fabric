@@ -1,5 +1,7 @@
 package monster.east.matchaff.mixin;
 
+import org.jspecify.annotations.NullMarked;
+
 import com.google.gson.Gson;
 import net.minecraft.core.Holder;
 import net.minecraft.core.HolderLookup;
@@ -39,22 +41,26 @@ public abstract class RecipeManagerMixin {
 	private static HolderLookup<net.minecraft.world.item.crafting.Recipe<?>> matcha$dropBlockedRecipes(
 			HolderLookup<net.minecraft.world.item.crafting.Recipe<?>> lookup) {
 		return new HolderLookup<>() {
+			@NullMarked
 			@Override
 			public Stream<Holder.Reference<net.minecraft.world.item.crafting.Recipe<?>>> listElements() {
 				return lookup.listElements().filter(holder -> !isBlocked(holder.key().identifier()));
 			}
 
+			@NullMarked
 			@Override
 			public Stream<HolderSet.Named<net.minecraft.world.item.crafting.Recipe<?>>> listTags() {
 				return lookup.listTags();
 			}
 
+			@NullMarked
 			@Override
 			public Optional<Holder.Reference<net.minecraft.world.item.crafting.Recipe<?>>> get(
 					ResourceKey<net.minecraft.world.item.crafting.Recipe<?>> key) {
 				return lookup.get(key);
 			}
 
+			@NullMarked
 			@Override
 			public Optional<HolderSet.Named<net.minecraft.world.item.crafting.Recipe<?>>> get(
 					TagKey<net.minecraft.world.item.crafting.Recipe<?>> key) {

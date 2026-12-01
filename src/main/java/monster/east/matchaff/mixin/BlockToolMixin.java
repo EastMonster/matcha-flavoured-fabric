@@ -7,6 +7,7 @@ import net.minecraft.world.item.component.Tool;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.state.BlockState;
 import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.Unique;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
@@ -28,6 +29,7 @@ public abstract class BlockToolMixin {
 		}
 	}
 
+	@Unique
 	private static boolean matcha$isWrongTool(ItemStack stack, BlockState state) {
 		if (!state.is(Blocks.TARGET) && !state.is(Blocks.PETRIFIED_OAK_SLAB)) {
 			return false;

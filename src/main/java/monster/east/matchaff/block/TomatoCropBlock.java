@@ -1,5 +1,7 @@
 package monster.east.matchaff.block;
 
+import org.jspecify.annotations.NullMarked;
+
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
@@ -23,6 +25,7 @@ public final class TomatoCropBlock extends BeetrootBlock {
 		super(properties);
 	}
 
+	@NullMarked
 	@Override
 	protected ItemLike getBaseSeedId() {
 		return Objects.requireNonNull(seed, "Tomato seeds are not registered");

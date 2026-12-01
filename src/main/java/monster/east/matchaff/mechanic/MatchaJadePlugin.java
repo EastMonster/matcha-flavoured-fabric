@@ -1,5 +1,7 @@
 package monster.east.matchaff.mechanic;
 
+import org.jspecify.annotations.NullMarked;
+
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.resources.Identifier;
 import net.minecraft.server.level.ServerLevel;
@@ -27,6 +29,7 @@ public final class MatchaJadePlugin implements IWailaPlugin {
 		static final String DATA_KEY = UID.toString();
 		static final String PHASE_KEY = DATA_KEY + ".phase_end";
 
+		@NullMarked
 		@Override
 		public void appendServerData(CompoundTag data, BlockAccessor accessor) {
 			if (!isActiveCampfire(accessor.getBlockState())
@@ -46,6 +49,7 @@ public final class MatchaJadePlugin implements IWailaPlugin {
 			return isActiveCampfire(accessor.getBlockState());
 		}
 
+		@NullMarked
 		@Override
 		public Identifier getUid() {
 			return UID;

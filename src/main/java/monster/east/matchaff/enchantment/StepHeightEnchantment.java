@@ -1,5 +1,7 @@
 package monster.east.matchaff.enchantment;
 
+import org.jspecify.annotations.NullMarked;
+
 import com.mojang.serialization.Codec;
 import com.mojang.serialization.MapCodec;
 import com.mojang.serialization.codecs.RecordCodecBuilder;
@@ -27,6 +29,7 @@ public record StepHeightEnchantment(double amount) implements EnchantmentEntityE
 		Registry.register(BuiltInRegistries.ENCHANTMENT_LOCATION_BASED_EFFECT_TYPE, EnchantmentUtil.id("step_height"), CODEC);
 	}
 
+	@NullMarked
 	@Override
 	public void apply(ServerLevel level, int enchantmentLevel, EnchantedItemInUse item, Entity entity, Vec3 position) {
 		if (!(entity instanceof LivingEntity living)) return;
@@ -43,6 +46,7 @@ public record StepHeightEnchantment(double amount) implements EnchantmentEntityE
 		}
 	}
 
+	@NullMarked
 	@Override
 	public void onDeactivated(EnchantedItemInUse item, Entity entity, Vec3 position, int level) {
 		if (entity instanceof LivingEntity living) {
@@ -51,6 +55,7 @@ public record StepHeightEnchantment(double amount) implements EnchantmentEntityE
 		}
 	}
 
+	@NullMarked
 	@Override
 	public MapCodec<StepHeightEnchantment> codec() {
 		return CODEC;

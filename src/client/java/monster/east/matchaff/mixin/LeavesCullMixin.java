@@ -6,6 +6,7 @@ import net.minecraft.world.level.block.LeavesBlock;
 import net.minecraft.world.level.block.state.BlockState;
 import monster.east.matchaff.client.MatchaFlavouredClient;
 import org.spongepowered.asm.mixin.Mixin;
+import org.jspecify.annotations.NullMarked;
 
 /**
  * Hides the cross_leaves extension panels that point at another leaf block, so
@@ -24,6 +25,7 @@ public abstract class LeavesCullMixin extends Block {
 		super(properties);
 	}
 
+	@NullMarked
 	@Override
 	public boolean skipRendering(BlockState state, BlockState neighborState, Direction direction) {
 		return MatchaFlavouredClient.leafExtensionsActive() && neighborState.getBlock() instanceof LeavesBlock;

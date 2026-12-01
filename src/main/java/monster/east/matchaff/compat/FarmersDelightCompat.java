@@ -128,14 +128,14 @@ public final class FarmersDelightCompat {
 								JsonOps.INSTANCE, replacement.customData).getOrThrow());
 					}
 					if (replacement.enchantments != null) {
-						builder.set(DataComponents.ENCHANTMENTS, DataComponents.ENCHANTMENTS.codec().parse(
+						builder.set(DataComponents.ENCHANTMENTS, DataComponents.ENCHANTMENTS.codecOrThrow().parse(
 								RegistryOps.create(JsonOps.INSTANCE, registries), replacement.enchantments).getOrThrow());
 					}
 					if (replacement.glint != null) {
 						builder.set(DataComponents.ENCHANTMENT_GLINT_OVERRIDE, replacement.glint);
 					}
 					if (replacement.itemName != null) {
-						builder.set(DataComponents.ITEM_NAME, DataComponents.ITEM_NAME.codec().parse(
+						builder.set(DataComponents.ITEM_NAME, DataComponents.ITEM_NAME.codecOrThrow().parse(
 								JsonOps.INSTANCE, replacement.itemName).getOrThrow());
 					}
 				});

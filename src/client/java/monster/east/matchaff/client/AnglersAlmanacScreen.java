@@ -1,5 +1,7 @@
 package monster.east.matchaff.client;
 
+import org.jspecify.annotations.NullMarked;
+
 import monster.east.matchaff.network.AnglersAlmanacPayload;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.gui.components.AbstractButton;
@@ -193,6 +195,7 @@ final class AnglersAlmanacScreen extends Screen {
 		return super.mouseScrolled(x, y, scrollX, scrollY);
 	}
 
+	@NullMarked
 	@Override
 	public void extractBackground(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partialTick) {
 		super.extractBackground(graphics, mouseX, mouseY, partialTick);
@@ -203,6 +206,7 @@ final class AnglersAlmanacScreen extends Screen {
 				bookWidth, PAGE_HEIGHT, bookWidth, PAGE_HEIGHT);
 	}
 
+	@NullMarked
 	@Override
 	public void extractRenderState(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partialTick) {
 		super.extractRenderState(graphics, mouseX, mouseY, partialTick);
@@ -364,6 +368,7 @@ final class AnglersAlmanacScreen extends Screen {
 			setTooltip(Tooltip.create(getMessage()));
 		}
 
+		@NullMarked
 		@Override
 		public void onPress(InputWithModifiers input) {
 			if (tab) {
@@ -373,11 +378,13 @@ final class AnglersAlmanacScreen extends Screen {
 			}
 		}
 
+		@NullMarked
 		@Override
 		protected void updateWidgetNarration(NarrationElementOutput output) {
 			defaultButtonNarrationText(output);
 		}
 
+		@NullMarked
 		@Override
 		protected void extractContents(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partialTick) {
 			int x = getX();

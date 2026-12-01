@@ -85,7 +85,7 @@ public final class FoodHealMechanics {
 		}
 
 		HealChain(List<MobEffectInstance> chain) {
-			this(new ArrayDeque<HealTask>());
+			this(new ArrayDeque<>());
 			// Vanilla hides the lower-amplitude segment but ticks its duration down
 			// while the main effect runs, so each following segment only has
 			// (original - elapsed) ticks left once it takes over.
@@ -219,8 +219,10 @@ public final class FoodHealMechanics {
 	public static int foodHealingPoints(Consumable consumable) {
 		int healingPoints = 0;
 		for (var consumeEffect : consumable.onConsumeEffects()) {
-			if (consumeEffect instanceof ApplyStatusEffectsConsumeEffect apply && apply.probability() > 0.0F) {
-				List<MobEffectInstance> regens = apply.effects().stream()
+			if (consumeEffect instanceof ApplyStatusEffectsConsumeEffect(
+                    List<MobEffectInstance> effects, float probability
+            ) && probability > 0.0F) {
+				List<MobEffectInstance> regens = effects.stream()
 						.filter(effect -> effect.getEffect() == MobEffects.REGENERATION)
 						.toList();
 				healingPoints += firstHealingPoints(regens);

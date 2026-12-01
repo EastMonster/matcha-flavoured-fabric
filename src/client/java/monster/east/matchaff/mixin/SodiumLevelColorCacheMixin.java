@@ -3,6 +3,7 @@ package monster.east.matchaff.mixin;
 import monster.east.matchaff.MatchaFlavouredFabric;
 import monster.east.matchaff.client.VanillaWaterColor;
 import net.minecraft.client.Minecraft;
+import net.minecraft.client.multiplayer.ClientLevel;
 import net.minecraft.client.renderer.BiomeColors;
 import net.minecraft.world.level.ColorResolver;
 import net.minecraft.world.level.biome.Biome;
@@ -32,20 +33,20 @@ public abstract class SodiumLevelColorCacheMixin {
 			return resolver.getColor(biome, x, z);
 		}
 
-		Minecraft client = Minecraft.getInstance();
-		return client.level == null
+		ClientLevel level = Minecraft.getInstance().level;
+		return level == null
 				? resolver.getColor(biome, x, z)
-				: this.matcha$waterColor(client, biome);
+				: this.matcha$waterColor(level, biome);
 	}
 
 	@Unique
-	private int matcha$waterColor(Minecraft client, Biome biome) {
+	private int matcha$waterColor(ClientLevel level, Biome biome) {
 		Integer cached = this.matcha$waterColors.get(biome);
 		if (cached != null) {
 			return cached;
 		}
 
-		int color = VanillaWaterColor.get(client.level, biome);
+		int color = VanillaWaterColor.get(level, biome);
 		this.matcha$waterColors.put(biome, color);
 		return color;
 	}

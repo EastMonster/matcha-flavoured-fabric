@@ -99,7 +99,7 @@ public class VanillaFoodDefaults {
 		if (type == null) {
 			throw new IllegalArgumentException("Unknown vanilla food component: " + componentId);
 		}
-		builder.set(type, remove ? null : ItemComponents.decode(type.codec(), registries, json));
+		builder.set(type, remove ? null : ItemComponents.decode(type.codecOrThrow(), registries, json));
 	}
 
 	private record Definition(String itemId, JsonObject components) {

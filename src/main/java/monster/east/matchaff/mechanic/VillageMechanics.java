@@ -109,7 +109,11 @@ final class VillageMechanics {
 			if (marker.isRemoved()) continue;
 			ServerLevel level = (ServerLevel) marker.level();
 			BlockPos center = marker.blockPosition();
-			if (!level.hasChunksAt(center.offset(-1, 0, -1), center.offset(1, 0, 1))) continue;
+			int minChunkX = (center.getX() - 1) >> 4, maxChunkX = (center.getX() + 1) >> 4;
+			int minChunkZ = (center.getZ() - 1) >> 4, maxChunkZ = (center.getZ() + 1) >> 4;
+			if (!level.isInsideBuildHeight(center)
+					|| !level.hasChunk(minChunkX, minChunkZ) || !level.hasChunk(minChunkX, maxChunkZ)
+					|| !level.hasChunk(maxChunkX, minChunkZ) || !level.hasChunk(maxChunkX, maxChunkZ)) continue;
 			int remaining = marker.getAttachedOrElse(JUKEBOX_CLEANUP, -1);
 			if (!marker.hasAttached(JUKEBOX_CLEANUP)) {
 				boolean hasRedstone = false;

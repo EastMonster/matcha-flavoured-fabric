@@ -41,6 +41,9 @@ public final class AnemosEnchantment {
 		}
 		var level = serverPlayer.level();
 		var charge = EntityTypes.WIND_CHARGE.create(level, EntitySpawnReason.EVENT);
+		if (charge == null) {
+			return;
+		}
 		var eye = serverPlayer.getEyePosition().add(serverPlayer.getLookAngle().scale(0.75));
 		charge.setPos(eye.x, eye.y, eye.z);
 		charge.setDeltaMovement(serverPlayer.getLookAngle().scale(2.5));

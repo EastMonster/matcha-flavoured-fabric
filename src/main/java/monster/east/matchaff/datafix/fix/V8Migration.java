@@ -1,5 +1,7 @@
 package monster.east.matchaff.datafix.fix;
 
+import org.jspecify.annotations.NullMarked;
+
 import com.google.gson.JsonParser;
 import com.mojang.datafixers.DataFix;
 import com.mojang.datafixers.TypeRewriteRule;
@@ -25,6 +27,7 @@ public final class V8Migration extends DataFix {
 		super(outputSchema, false);
 	}
 
+	@NullMarked
 	@Override
 	protected TypeRewriteRule makeRule() {
 		Type<?> root = getInputSchema().getType(MatchaDataFixSupport.ROOT);

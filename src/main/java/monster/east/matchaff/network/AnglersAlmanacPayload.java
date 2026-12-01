@@ -1,5 +1,7 @@
 package monster.east.matchaff.network;
 
+import org.jspecify.annotations.NullMarked;
+
 import net.fabricmc.fabric.api.networking.v1.PayloadTypeRegistry;
 import net.minecraft.network.RegistryFriendlyByteBuf;
 import net.minecraft.network.chat.Component;
@@ -24,6 +26,7 @@ public record AnglersAlmanacPayload(List<Water> waters, int selectedWater, Optio
 		PayloadTypeRegistry.clientboundPlay().register(TYPE, CODEC);
 	}
 
+	@NullMarked
 	@Override
 	public Type<? extends CustomPacketPayload> type() {
 		return TYPE;

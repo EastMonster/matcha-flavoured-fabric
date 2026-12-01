@@ -126,12 +126,8 @@ public final class GameplayMechanics {
 			return InteractionResult.SUCCESS;
 		});
 		ServerEntityEvents.ENTITY_LOAD.register(GameplayMechanics::trackVillager);
-		ServerEntityEvents.ENTITY_UNLOAD.register((entity, level) -> {
-			VILLAGERS.remove(entity);
-		});
-		ServerTickEvents.START_SERVER_TICK.register(server -> {
-			TimedMechanics.startTick(server);
-		});
+		ServerEntityEvents.ENTITY_UNLOAD.register((entity, level) -> VILLAGERS.remove(entity));
+		ServerTickEvents.START_SERVER_TICK.register(TimedMechanics::startTick);
 		ServerTickEvents.END_SERVER_TICK.register(server -> {
 			if (!server.tickRateManager().runsNormally()) {
 				return;
@@ -153,7 +149,7 @@ public final class GameplayMechanics {
 	}
 
 	private static boolean isMatchaItem(ItemStack stack, String path) {
-		return net.minecraft.core.registries.BuiltInRegistries.ITEM.getKey(stack.getItem())
+		return BuiltInRegistries.ITEM.getKey(stack.getItem())
 				.equals(Identifier.fromNamespaceAndPath("matcha", path));
 	}
 
@@ -171,7 +167,7 @@ public final class GameplayMechanics {
 		villager.refreshBrain(level);
 		((VillagerAccessor) villager).matcha$setLastRestockGameTime(0);
 		level.playSound(null, villager.getX(), villager.getY(), villager.getZ(),
-				net.minecraft.sounds.SoundEvents.VILLAGER_AMBIENT, net.minecraft.sounds.SoundSource.NEUTRAL, 1.0F, 0.65F);
+				SoundEvents.VILLAGER_AMBIENT, SoundSource.NEUTRAL, 1.0F, 0.65F);
 	}
 
 	/** Mirrors recipe take * and advancement revoke from minecraft:recipes/root. */
@@ -205,7 +201,7 @@ public final class GameplayMechanics {
 				continue;
 			}
 			String food = FAVORITE_FOODS[villager.getRandom().nextInt(FAVORITE_FOODS.length)];
-			villager.getOffers().add(0, new MerchantOffer(
+			villager.getOffers().addFirst(new MerchantOffer(
 					new ItemCost(food.equals("chocolate_chip_cookie") ? Items.COOKIE : BuiltInRegistries.ITEM.getValue(id(food)),
 							favoriteFoodCount(food)),
 					new ItemStack(Items.EMERALD), 1, 1, 0.0F));

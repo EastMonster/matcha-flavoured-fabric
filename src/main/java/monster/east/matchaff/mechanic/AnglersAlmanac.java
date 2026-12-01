@@ -183,7 +183,7 @@ public final class AnglersAlmanac {
 	}
 
 	private static Optional<Identifier> categoryForTable(NestedLootTableAccessor nested) {
-		return nested.matcha$getTables().stream().findFirst().flatMap(table -> table.unwrapKey())
+		return nested.matcha$getTables().stream().findFirst().flatMap(Holder::unwrapKey)
 				.map(ResourceKey::identifier)
 				.filter(id -> id.getNamespace().equals("minecraft") && id.getPath().startsWith(FISHING_PATH))
 				.map(id -> id.getPath().substring(FISHING_PATH.length()).replaceFirst("^(freshwater|saltwater)_", "$1/"))

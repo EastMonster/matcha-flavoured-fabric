@@ -41,10 +41,6 @@ final class EnchantmentUtil {
 		return holder == null ? 0 : itemEnchantments.getLevel(holder);
 	}
 
-	static int maxLevel(ItemStack first, ItemStack second, Registry<Enchantment> enchantments, Identifier id) {
-		return Math.max(maxLevel(first, enchantments, id), maxLevel(second, enchantments, id));
-	}
-
 	static int maxHeadLevel(
 			ServerPlayer player, List<ItemStack> extraHeadItems, Registry<Enchantment> enchantments, Identifier id
 	) {

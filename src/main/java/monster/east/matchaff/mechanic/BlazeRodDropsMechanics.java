@@ -1,5 +1,7 @@
 package monster.east.matchaff.mechanic;
 
+import org.jspecify.annotations.NullMarked;
+
 import com.mojang.serialization.Codec;
 import com.mojang.serialization.MapCodec;
 import com.mojang.serialization.codecs.RecordCodecBuilder;
@@ -67,6 +69,7 @@ public final class BlazeRodDropsMechanics {
 	private record EnabledCondition() implements LootItemCondition {
 		private static final MapCodec<EnabledCondition> CODEC = MapCodec.unit(new EnabledCondition());
 
+		@NullMarked
 		@Override
 		public MapCodec<EnabledCondition> codec() {
 			return CODEC;

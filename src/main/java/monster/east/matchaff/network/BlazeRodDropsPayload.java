@@ -1,5 +1,7 @@
 package monster.east.matchaff.network;
 
+import org.jspecify.annotations.NullMarked;
+
 import io.netty.buffer.ByteBuf;
 import net.fabricmc.fabric.api.networking.v1.PayloadTypeRegistry;
 import net.minecraft.network.codec.ByteBufCodecs;
@@ -18,6 +20,7 @@ public record BlazeRodDropsPayload(boolean enabled) implements CustomPacketPaylo
 		PayloadTypeRegistry.serverboundPlay().register(Request.TYPE, Request.CODEC);
 	}
 
+	@NullMarked
 	@Override
 	public Type<? extends CustomPacketPayload> type() {
 		return TYPE;
@@ -30,6 +33,7 @@ public record BlazeRodDropsPayload(boolean enabled) implements CustomPacketPaylo
 				ByteBufCodecs.BOOL, Request::update,
 				ByteBufCodecs.BOOL, Request::enabled, Request::new);
 
+		@NullMarked
 		@Override
 		public Type<? extends CustomPacketPayload> type() {
 			return TYPE;

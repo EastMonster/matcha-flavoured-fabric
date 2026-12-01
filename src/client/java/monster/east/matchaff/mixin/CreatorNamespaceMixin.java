@@ -6,6 +6,7 @@ import net.minecraft.resources.Identifier;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import org.spongepowered.asm.mixin.Mixin;
+import org.jspecify.annotations.NullMarked;
 import org.spongepowered.asm.mixin.Unique;
 
 import java.util.Set;
@@ -84,6 +85,7 @@ public abstract class CreatorNamespaceMixin implements FabricItem {
 			"sweet_berries"
 	);
 
+	@NullMarked
 	@Override
 	public String getCreatorNamespace(ItemStack stack) {
 		Identifier id = BuiltInRegistries.ITEM.getKey((Item) (Object) this);

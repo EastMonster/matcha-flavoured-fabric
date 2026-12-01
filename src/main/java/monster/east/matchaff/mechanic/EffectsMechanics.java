@@ -125,6 +125,7 @@ public final class EffectsMechanics {
 			return;
 		}
 		MobEffectInstance hunger = player.getEffect(MobEffects.HUNGER);
+		if (hunger == null) return;
 		int duration = hunger.isInfiniteDuration() ? Integer.MAX_VALUE : hunger.getDuration();
 		player.connection.send(new ClientboundSetActionBarTextPacket(
 				Component.literal("\uE04C " + hungerBar(duration)).withColor(0x73aa55)));
@@ -269,7 +270,7 @@ public final class EffectsMechanics {
 				player.getBoundingBox().inflate(50.0), target -> {
 					double distanceSquared = target.distanceToSqr(player);
 					return distanceSquared >= 0.01 && distanceSquared <= 2500.0
-							&& !target.getType().builtInRegistryHolder().is(AURA_IMMUNE);
+							&& !target.typeHolder().is(AURA_IMMUNE);
 				})) {
 			entity.addEffect(new MobEffectInstance(MobEffects.GLOWING, duration, 0, false, false), player);
 		}

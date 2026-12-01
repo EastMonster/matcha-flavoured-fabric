@@ -67,8 +67,10 @@ public final class ThirdPartyFoodCompat {
 			return;
 		}
 		for (var effect : consumable.onConsumeEffects()) {
-			if (effect instanceof ApplyStatusEffectsConsumeEffect apply && apply.probability() > 0.0F
-					&& apply.effects().stream().anyMatch(status -> status.getEffect() == MobEffects.INSTANT_HEALTH
+			if (effect instanceof ApplyStatusEffectsConsumeEffect(
+                    List<MobEffectInstance> effects, float probability
+            ) && probability > 0.0F
+					&& effects.stream().anyMatch(status -> status.getEffect() == MobEffects.INSTANT_HEALTH
 							|| status.getEffect() == MobEffects.REGENERATION && status.getAmplifier() >= 2)) {
 				return;
 			}
@@ -78,11 +80,13 @@ public final class ThirdPartyFoodCompat {
 		List<ConsumeEffect> effects = new ArrayList<>(consumable.onConsumeEffects());
 		boolean merged = false;
 		for (int i = 0; i < effects.size(); i++) {
-			if (effects.get(i) instanceof ApplyStatusEffectsConsumeEffect apply && apply.probability() == 1.0F
-					&& apply.effects().stream().anyMatch(status -> status.getEffect() == MobEffects.REGENERATION)) {
+			if (effects.get(i) instanceof ApplyStatusEffectsConsumeEffect(
+                    List<MobEffectInstance> effects1, float probability
+            ) && probability == 1.0F
+					&& effects1.stream().anyMatch(status -> status.getEffect() == MobEffects.REGENERATION)) {
 				// Keep genuine regeneration in the same chain so it follows the fast healing segment.
 				var statuses = new ArrayList<MobEffectInstance>();
-				for (var status : apply.effects()) {
+				for (var status : effects1) {
 					statuses.add(status.getEffect() == MobEffects.REGENERATION
 							? new MobEffectInstance(status.getEffect(), status.mapDuration(duration -> duration + healingDuration),
 									status.getAmplifier(), status.isAmbient(), status.isVisible(), status.showIcon())

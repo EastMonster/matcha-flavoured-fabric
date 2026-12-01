@@ -1,5 +1,7 @@
 package monster.east.matchaff.datafix.fix;
 
+import org.jspecify.annotations.NullMarked;
+
 import com.mojang.datafixers.DataFix;
 import com.mojang.datafixers.TypeRewriteRule;
 import com.mojang.datafixers.schemas.Schema;
@@ -20,6 +22,7 @@ public final class V6Migration extends DataFix {
 		super(outputSchema, false);
 	}
 
+	@NullMarked
 	@Override
 	protected TypeRewriteRule makeRule() {
 		Type<?> root = getInputSchema().getType(MatchaDataFixSupport.ROOT);

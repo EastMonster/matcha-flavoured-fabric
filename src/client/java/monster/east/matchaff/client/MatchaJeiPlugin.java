@@ -1,5 +1,8 @@
 package monster.east.matchaff.client;
 
+import org.jspecify.annotations.NullMarked;
+import org.jspecify.annotations.Nullable;
+
 import mezz.jei.api.IModPlugin;
 import mezz.jei.api.JeiPlugin;
 import mezz.jei.api.gui.builder.IRecipeLayoutBuilder;
@@ -80,6 +83,7 @@ public final class MatchaJeiPlugin implements IModPlugin, ICraftingCategoryExten
 	private static long lastUnlockedMask = -1L;
 	private static int secretRecipeRefreshCooldown;
 
+    @NullMarked
     @Override
     public Identifier getPluginUid() {
         return UID;
@@ -124,6 +128,7 @@ public final class MatchaJeiPlugin implements IModPlugin, ICraftingCategoryExten
         return id.getNamespace().equals("matcha") && id.getPath().startsWith("blessing/");
     }
 
+    @NullMarked
     @Override
     public List<SlotDisplay> getIngredients(RecipeHolder<ShapedRecipe> recipe) {
         return recipe.value().getIngredients().stream()
@@ -131,14 +136,15 @@ public final class MatchaJeiPlugin implements IModPlugin, ICraftingCategoryExten
                 .toList();
     }
 
+    @NullMarked
     @Override
     public void setRecipe(RecipeHolder<ShapedRecipe> recipeHolder, IRecipeLayoutBuilder builder,
                           ICraftingGridHelper craftingGridHelper, IFocusGroup focuses) {
         ShapedRecipe recipe = recipeHolder.value();
         craftingGridHelper.createAndSetOutputs(builder, recipe.display().getFirst().result());
 
-        List<List<ItemStack>> visibleIngredients = recipe.getIngredients().stream()
-                .map(ingredient -> ingredient.map(MatchaJeiPlugin::visibleStacks).orElse(null))
+        List<@Nullable List<ItemStack>> visibleIngredients = recipe.getIngredients().stream()
+                .<@Nullable List<ItemStack>>map(ingredient -> ingredient.map(MatchaJeiPlugin::visibleStacks).orElse(null))
                 .toList();
         craftingGridHelper.createAndSetInputs(
                 builder, visibleIngredients, recipe.getWidth(), recipe.getHeight());
@@ -180,6 +186,7 @@ public final class MatchaJeiPlugin implements IModPlugin, ICraftingCategoryExten
         return ingredient.display().resolveForStacks(contextBuilder.buildAndValidate(SlotDisplayContext.CONTEXT));
     }
 
+    @NullMarked
     @Override
     public void onDisplayedIngredientsUpdate(RecipeHolder<ShapedRecipe> recipe,
                                              List<IRecipeSlotDrawable> slots,

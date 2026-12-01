@@ -26,7 +26,7 @@ public final class EnchantmentMechanics {
 	}
 
 	public static void registerExtraHeadItems(Function<ServerPlayer, ? extends Iterable<ItemStack>> provider) {
-		EXTRA_HEAD_ITEMS.add(player -> provider.apply(player));
+		EXTRA_HEAD_ITEMS.add(provider::apply);
 	}
 
 	public static void init() {
