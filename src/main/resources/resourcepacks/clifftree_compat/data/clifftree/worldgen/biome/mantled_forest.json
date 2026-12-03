@@ -189,20 +189,22 @@
 			"minecraft:ore_lapis_buried",
 			"minecraft:ore_copper",
 			"minecraft:underwater_magma",
+			"clifftree:shore_river_coarse_dirt",
+			"clifftree:shore_river_snow",
 			"matcha:ore_emerald_deep"
 		],
 		[],
 		[
 			"minecraft:spring_water",
 			"minecraft:spring_lava",
-			"clifftree:tree/poplar_bushes_neighbor"
+			"clifftree:tree/neighbor_poplios"
 		],
 		[
 			"minecraft:glow_lichen",
 			"clifftree:tree/trees_mantled_forest",
 			"clifftree:trees_spruce_dappled_forest",
 			"minecraft:brown_mushroom_dappled_forest",
-			"clifftree:tree/poplar_bushes",
+			"clifftree:tree/poplios",
 			"minecraft:patch_red_shrub",
 			"clifftree:patch_pumpkin_spooky",
 			"clifftree:patch_grass_skylight_mantled",

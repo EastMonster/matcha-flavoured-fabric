@@ -163,27 +163,6 @@
 			],
 			"modifier": "multiply"
 		},
-		"minecraft:visual/fog_color": {
-			"keyframes": [
-				{
-					"ticks": 399,
-					"value": "#ffffff"
-				},
-				{
-					"ticks": 35601,
-					"value": "#ffffff"
-				},
-				{
-					"ticks": 41010,
-					"value": "#1e1e32"
-				},
-				{
-					"ticks": 66990,
-					"value": "#1e1e32"
-				}
-			],
-			"modifier": "multiply"
-		},
 		"minecraft:visual/sky_color": {
 			"keyframes": [
 				{

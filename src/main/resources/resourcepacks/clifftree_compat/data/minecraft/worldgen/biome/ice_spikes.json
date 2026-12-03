@@ -142,7 +142,7 @@
 		"grass_color": "#9EB2A3"
 	},
 	"features": [
-		[],
+		["clifftree:ice_spikes_surface"],
 		["minecraft:lake_lava_underground"],
 		["minecraft:amethyst_geode"],
 		["minecraft:monster_room", "minecraft:monster_room_deep"],
@@ -178,7 +178,7 @@
 			"minecraft:underwater_magma",
 			"matcha:ore_emerald_deep"
 		],
-		["clifftree:ice_spike", "clifftree:ice_patch"],
+		["clifftree:ice_spike", "clifftree:ice_spike_extra"],
 		["minecraft:spring_water", "minecraft:spring_lava"],
 		[
 			"minecraft:glow_lichen",

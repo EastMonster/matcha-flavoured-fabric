@@ -112,7 +112,7 @@
 			},
 			"modifier": "overlay"
 		},
-		"minecraft:visual/sky_color": "#2E4669",
+		"minecraft:visual/sky_color": "#3f5575",
 		"minecraft:visual/fog_color": "#10261F",
 		"minecraft:visual/fog_start_distance": 0,
 		"minecraft:visual/fog_end_distance": 128,
@@ -127,7 +127,8 @@
 		],
 		"minecraft:visual/sunrise_sunset_color": "#00000000",
 		"minecraft:visual/block_light_tint": "#FFD88C",
-		"minecraft:visual/ambient_light_color": "#101211"
+		"minecraft:visual/ambient_light_color": "#101211",
+		"minecraft:visual/cloud_color": "#4a7e7e7e"
 	},
 	"effects": {
 		"water_color": "#46CDCA",

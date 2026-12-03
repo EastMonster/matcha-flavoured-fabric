@@ -153,7 +153,7 @@
 		["minecraft:amethyst_geode", "clifftree:fallen_log_spruce_moss"],
 		["minecraft:monster_room", "minecraft:monster_room_deep"],
 		[],
-		["clifftree:stone_cliff"],
+		["clifftree:stone_cliff", "clifftree:lake_lava_surface_erosion"],
 		[
 			"minecraft:ore_dirt",
 			"minecraft:ore_gravel",
@@ -199,6 +199,7 @@
 			"minecraft:patch_sugar_cane",
 			"minecraft:patch_berry_common",
 			"clifftree:flower_taiga",
+			"clifftree:patch_coarse_dirt_erosion",
 			"clifftree:bonemeal/taiga"
 		],
 		["minecraft:freeze_top_layer"]

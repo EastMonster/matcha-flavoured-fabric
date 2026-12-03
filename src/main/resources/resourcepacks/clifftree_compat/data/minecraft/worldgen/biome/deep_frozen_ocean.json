@@ -160,7 +160,7 @@
 		"minecraft:visual/sunrise_sunset_color": "#7DFFFFFF"
 	},
 	"effects": {
-		"water_color": "#5273A4"
+		"water_color": "#0b2546"
 	},
 	"features": [
 		["clifftree:disk_gravel_deep_ocean_floor"],

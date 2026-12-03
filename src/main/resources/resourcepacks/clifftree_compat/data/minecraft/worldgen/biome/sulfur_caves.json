@@ -80,11 +80,12 @@
 		"minecraft:visual/fog_start_distance": 24,
 		"minecraft:visual/fog_end_distance": 128,
 		"minecraft:visual/fog_color": "#8cb831",
-		"minecraft:visual/sky_color": "#78a7ff",
+		"minecraft:visual/sky_color": "#3f7565",
 		"minecraft:visual/water_fog_color": "#17543c",
 		"minecraft:visual/sunrise_sunset_color": "#00000000",
 		"minecraft:visual/block_light_tint": "#aea57f",
-		"minecraft:visual/ambient_light_color": "#0f0f0c"
+		"minecraft:visual/ambient_light_color": "#0f0f0c",
+		"minecraft:visual/cloud_color": "#4a7e7e7e"
 	},
 	"carvers": [
 		"minecraft:cave",

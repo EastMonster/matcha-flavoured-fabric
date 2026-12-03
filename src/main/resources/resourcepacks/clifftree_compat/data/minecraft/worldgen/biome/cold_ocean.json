@@ -166,7 +166,7 @@
 		"minecraft:visual/water_fog_color": "#0A0E14"
 	},
 	"effects": {
-		"water_color": "#1D547B"
+		"water_color": "#0e4371"
 	},
 	"features": [
 		["clifftree:disk_gravel_deep_ocean_floor"],

@@ -136,11 +136,7 @@
 	},
 	"features": [
 		[],
-		[
-			"minecraft:lake_lava_underground",
-			"minecraft:lake_lava_surface",
-			"clifftree:windswept_pool"
-		],
+		["minecraft:lake_lava_underground", "minecraft:lake_lava_surface"],
 		[
 			"minecraft:amethyst_geode",
 			"clifftree:hill_rock",
