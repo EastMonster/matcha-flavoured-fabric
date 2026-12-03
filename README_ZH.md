@@ -42,10 +42,11 @@
 
 ### 第三方模组兼容性
 
-- 兼容 [Trinkets Updated](https://modrinth.com/mod/trinkets-updated)：现在可以同时佩戴耳环和头盔；已佩戴头盔时，耳环提供的护甲值不生效。
-- 兼容 [CliffTree](https://modrinth.com/datapack/clifftree) 的 Fabric 版本 (目前支持到 4.0.1).
+- 兼容 [Trinkets Updated](https://modrinth.com/mod/trinkets-updated)：现在可以同时佩戴耳环和头盔；不过同时佩戴头盔和耳环时，耳环效果会有所削弱。
+- 兼容 [CliffTree](https://modrinth.com/datapack/clifftree) 的 Fabric 版本 (目前支持到 4.0.3).
 - 兼容 [Tectonic](https://modrinth.com/datapack/tectonic) 的 Fabric 版本 (目前支持到 3.1.0+beta2).
 - 兼容 [农夫乐事](https://modrinth.com/mod/farmers-delight-refabricated)和[多趣乐事 (More Delight)](https://modrinth.com/mod/more-delight)。享受种地吧!
+- 兼容 [末影之景 (Enderscape)](https://modrinth.com/mod/enderscape)
 
 ## (可能) 导致行为差异的修改
 
@@ -71,7 +72,7 @@
 
 Trinkets 兼容资源包中的第三方材质基于 Trinkets / Trinkets Updated，由 EastMonster 改色。这些材质保留其 [MIT 许可证及版权声明](src/main/resources/licenses/TrinketsUpdated-MIT.txt)，许可文本也随 JAR 分发。
 
-CliffTree 兼容数据包中的群系数据基于 Konci 及其所列贡献者的 [CliffTree](https://modrinth.com/datapack/clifftree) 4.0.1，由 EastMonster 修改世界生成特征以适配 Matcha。这些数据仍遵循 CC BY-NC-SA 4.0；署名及来源链接见 [CREDITS.txt](CREDITS.txt)。
+CliffTree 兼容数据包中的群系数据基于 Konci 及其所列贡献者的 [CliffTree](https://modrinth.com/datapack/clifftree) 4.0.3，由 EastMonster 修改世界生成特征以适配 Matcha。这些数据仍遵循 CC BY-NC-SA 4.0；署名及来源链接见 [CREDITS.txt](CREDITS.txt)。
 
 农夫乐事兼容资源包中的第三方材质基于 vectorwing 的 Farmer's Delight，由 EastMonster 修改为 Matcha 风格。这些材质保留其 [MIT 许可证及版权声明](src/main/resources/licenses/FarmersDelight-MIT.txt)，许可文本也随 JAR 分发。
 

@@ -42,10 +42,11 @@ Create a new world to play this mod. Existing items from the data-pack version a
 
 ### Third-party mods compatibility
 
-- [Trinkets](https://modrinth.com/mod/trinkets-updated) compatibility lets earrings be worn alongside a helmet. Earring armor bonuses do not apply while a helmet is equipped.
-- [CliffTree](https://modrinth.com/datapack/clifftree) compatibility (Fabric version; currently supports 4.0.1).
-- [Tectonic](https://modrinth.com/datapack/tectonic) compatibility (Fabric version; currently supports 3.1.0+beta2).
-- [Farmer's Delight](https://modrinth.com/mod/farmers-delight-refabricated) & [More Delight](https://modrinth.com/mod/more-delight) compatibility. Enjoy farmer life!
+- [Trinkets](https://modrinth.com/mod/trinkets-updated) lets earrings be worn alongside a helmet. However, when wearing both a helmet and earrings, the effect of the earrings will be diminished.
+- [CliffTree](https://modrinth.com/datapack/clifftree) (Fabric version; currently supports 4.0.3).
+- [Tectonic](https://modrinth.com/datapack/tectonic) (Fabric version; currently supports 3.1.0+beta2).
+- [Farmer's Delight](https://modrinth.com/mod/farmers-delight-refabricated) & [More Delight](https://modrinth.com/mod/more-delight). Enjoy the farming life!
+- [Enderscape](https://modrinth.com/mod/enderscape)
 
 ## Changes that (may) cause behavioral differences
 
@@ -71,7 +72,7 @@ This project is distributed under the [CC BY-NC-SA 4.0 license](LICENSE), follow
 
 Third-party textures in the Trinkets compatibility resource pack are derived from Trinkets / Trinkets Updated and recolored by EastMonster. These textures retain their [MIT license and copyright notices](src/main/resources/licenses/TrinketsUpdated-MIT.txt), which are also included in the distributed JAR.
 
-The CliffTree compatibility data pack contains data adapted from [CliffTree](https://modrinth.com/datapack/clifftree) 4.0.1 by Konci and its credited contributors. EastMonster modified world generation features for Matcha compatibility. This data remains under CC BY-NC-SA 4.0; attribution and source links are included in [CREDITS.txt](CREDITS.txt).
+The CliffTree compatibility data pack contains data adapted from [CliffTree](https://modrinth.com/datapack/clifftree) 4.0.3 by Konci and its credited contributors. EastMonster modified world generation features for Matcha compatibility. This data remains under CC BY-NC-SA 4.0; attribution and source links are included in [CREDITS.txt](CREDITS.txt).
 
 Third-party textures in the Farmer's Delight compatibility resource pack are derived from Farmer's Delight by vectorwing and modified by EastMonster for the Matcha visual style. These textures retain their [MIT license and copyright notice](src/main/resources/licenses/FarmersDelight-MIT.txt), which are also included in the distributed JAR.
 
