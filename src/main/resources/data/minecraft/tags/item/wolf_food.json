@@ -4,6 +4,14 @@
 		"#matcha:cod_fish",
 		"#matcha:salmon_fish",
 		"#matcha:pufferfish_fish",
-		"matcha:cooked_pufferfish"
+		"matcha:cooked_pufferfish",
+		"minecraft:apple",
+		"minecraft:baked_potato",
+		"minecraft:golden_carrot",
+		"minecraft:carrot",
+		"minecraft:sweet_berries",
+		"matcha:baked_apple",
+		"matcha:baked_pumpkin",
+		"matcha:sweet_berry_mash"
 	]
 }
