@@ -1,58 +1,56 @@
 {
-  "parent": "matcha:anglers_almanac/freshwater/hot_wet/guppy",
-  "display": {
-    "icon": {
-      "id": "matcha:bujurqui",
-      "components": {}
-    },
-    "title": {
-      "translate": "item.matcha.bujurqui"
-    },
-    "description": [
-      {
-        "translate": "advancements.matcha.anglers_almanac.bujurqui.desc",
-        "color": "dark_aqua",
-        "italic": true
-      },
-      "\n",
-      {
-        "translate": "lore.matcha.fish_rarity.1",
-        "italic": false
-      },
-      "\n",
-      {
-        "translate": "advancements.matcha.anglers_almanac.chance",
-        "with": [
-          "35.7%"
-        ],
-        "color": "gray",
-        "italic": false
-      }
-    ],
-    "show_toast": true,
-    "announce_to_chat": false,
-    "hidden": true
-  },
-  "criteria": {
-    "catch": {
-      "trigger": "minecraft:fishing_rod_hooked",
-      "conditions": {
-        "player": {"type":"minecraft:entity_properties","entity":"this","predicate":{
-          "minecraft:type_specific/player": {
-            "advancements": {
-              "matcha:anglers_almanac/root": true
-            }
-          }
-        }},
-        "item": {
-          "items": "matcha:bujurqui"
-        }
-      }
-    }
-  },
-  "requirements": [
-    [
-      "catch"
-    ]
-  ]
+	"parent": "matcha:anglers_almanac/freshwater/hot_wet/guppy",
+	"display": {
+		"icon": {
+			"id": "matcha:bujurqui",
+			"components": {}
+		},
+		"title": {
+			"translate": "item.matcha.bujurqui"
+		},
+		"description": [
+			{
+				"translate": "advancements.matcha.anglers_almanac.bujurqui.desc",
+				"color": "dark_aqua",
+				"italic": true
+			},
+			"\n",
+			{
+				"translate": "lore.matcha.fish_rarity.1",
+				"italic": false
+			},
+			"\n",
+			{
+				"translate": "advancements.matcha.anglers_almanac.chance",
+				"with": ["35%"],
+				"color": "gray",
+				"italic": false
+			}
+		],
+		"show_toast": true,
+		"announce_to_chat": false,
+		"hidden": true
+	},
+	"criteria": {
+		"catch": {
+			"trigger": "minecraft:fishing_rod_hooked",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:type_specific/player": {
+							"advancements": {
+								"matcha:anglers_almanac/root": true
+							}
+						}
+					}
+				},
+				"item": {
+					"items": "matcha:bujurqui"
+				}
+			}
+		}
+	},
+	"requirements": [["catch"]]
 }

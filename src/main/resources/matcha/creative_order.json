@@ -470,6 +470,14 @@
 	"spawn_eggs": {
 		"misc_spawn_items": ["asylum_seeker"],
 		"birds": ["duck_spawn_egg", "seagull_spawn_egg", "bobwhite_spawn_egg"],
+		"other_babies": [
+			"crate_horse",
+			"crate_donkey",
+			"crate_camel",
+			"crate_llama",
+			"crate_wolf",
+			"crate_cat"
+		],
 		"calves": ["crate_cold_cow", "crate_temperate_cow", "crate_warm_cow"],
 		"piglets": ["crate_cold_pig", "crate_temperate_pig", "crate_warm_pig"],
 		"lambs": ["crate_sheep_black", "crate_sheep_white", "crate_sheep_brown"],

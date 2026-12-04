@@ -17,7 +17,7 @@
 			"\n",
 			{
 				"translate": "advancements.matcha.anglers_almanac.chance",
-				"with": ["90.9%"],
+				"with": ["90%"],
 				"color": "gray",
 				"italic": false
 			}

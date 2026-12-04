@@ -33,6 +33,7 @@ public abstract class SpawnEggInteractionMixin {
 			"crate_cold_cow", "crate_temperate_cow", "crate_warm_cow",
 			"crate_cold_pig", "crate_temperate_pig", "crate_warm_pig",
 			"crate_sheep_black", "crate_sheep_brown", "crate_sheep_white",
+			"crate_horse", "crate_donkey", "crate_camel", "crate_llama", "crate_wolf", "crate_cat",
 			"fertilised_egg", "fertilised_blue_egg", "fertilised_brown_egg"
 	);
 

@@ -3,7 +3,7 @@
 		"id": "alaska_blackfish",
 		"type": "item",
 		"tab": "foods",
-		"source": "data/minecraft/loot_table/gameplay/fishing/fish/alaska_blackfish.json",
+		"source": "data/matcha/loot_table/fish/alaska_blackfish.json",
 		"carrier": "minecraft:cod",
 		"components": {
 			"minecraft:item_name": {
@@ -21,7 +21,7 @@
 		"id": "anchovy",
 		"type": "item",
 		"tab": "foods",
-		"source": "data/minecraft/loot_table/gameplay/fishing/fish/anchovy.json",
+		"source": "data/matcha/loot_table/fish/anchovy.json",
 		"carrier": "minecraft:cod",
 		"components": {
 			"minecraft:item_name": {
@@ -39,7 +39,7 @@
 		"id": "arapaima",
 		"type": "item",
 		"tab": "foods",
-		"source": "data/minecraft/loot_table/gameplay/fishing/fish/arapaima.json",
+		"source": "data/matcha/loot_table/fish/arapaima.json",
 		"carrier": "minecraft:salmon",
 		"components": {
 			"minecraft:item_name": {
@@ -57,7 +57,7 @@
 		"id": "armoured_catfish",
 		"type": "item",
 		"tab": "foods",
-		"source": "data/minecraft/loot_table/gameplay/fishing/fish/armoured_catfish.json",
+		"source": "data/matcha/loot_table/fish/armoured_catfish.json",
 		"carrier": "minecraft:salmon",
 		"components": {
 			"minecraft:item_name": {
@@ -75,7 +75,7 @@
 		"id": "bass",
 		"type": "item",
 		"tab": "foods",
-		"source": "data/minecraft/loot_table/gameplay/fishing/fish/bass.json",
+		"source": "data/matcha/loot_table/fish/bass.json",
 		"carrier": "minecraft:salmon",
 		"components": {
 			"minecraft:item_name": {
@@ -93,7 +93,7 @@
 		"id": "black_seabass",
 		"type": "item",
 		"tab": "foods",
-		"source": "data/minecraft/loot_table/gameplay/fishing/fish/black_seabass.json",
+		"source": "data/matcha/loot_table/fish/black_seabass.json",
 		"carrier": "minecraft:salmon",
 		"components": {
 			"minecraft:item_name": {
@@ -111,7 +111,7 @@
 		"id": "bluegill",
 		"type": "item",
 		"tab": "foods",
-		"source": "data/minecraft/loot_table/gameplay/fishing/fish/bluegill.json",
+		"source": "data/matcha/loot_table/fish/bluegill.json",
 		"carrier": "minecraft:cod",
 		"components": {
 			"minecraft:item_name": {
@@ -129,7 +129,7 @@
 		"id": "bujurqui",
 		"type": "item",
 		"tab": "foods",
-		"source": "data/minecraft/loot_table/gameplay/fishing/fish/bujurqui.json",
+		"source": "data/matcha/loot_table/fish/bujurqui.json",
 		"carrier": "minecraft:cod",
 		"components": {
 			"minecraft:item_name": {
@@ -147,7 +147,7 @@
 		"id": "carp",
 		"type": "item",
 		"tab": "foods",
-		"source": "data/minecraft/loot_table/gameplay/fishing/fish/carp.json",
+		"source": "data/matcha/loot_table/fish/carp.json",
 		"carrier": "minecraft:salmon",
 		"components": {
 			"minecraft:item_name": {
@@ -165,7 +165,7 @@
 		"id": "catfish",
 		"type": "item",
 		"tab": "foods",
-		"source": "data/minecraft/loot_table/gameplay/fishing/fish/catfish.json",
+		"source": "data/matcha/loot_table/fish/catfish.json",
 		"carrier": "minecraft:salmon",
 		"components": {
 			"minecraft:item_name": {
@@ -183,7 +183,7 @@
 		"id": "crappie",
 		"type": "item",
 		"tab": "foods",
-		"source": "data/minecraft/loot_table/gameplay/fishing/fish/crappie.json",
+		"source": "data/matcha/loot_table/fish/crappie.json",
 		"carrier": "minecraft:cod",
 		"components": {
 			"minecraft:item_name": {
@@ -201,7 +201,7 @@
 		"id": "echo_fish",
 		"type": "item",
 		"tab": "foods",
-		"source": "data/minecraft/loot_table/gameplay/fishing/fish/echo_fish.json",
+		"source": "data/matcha/loot_table/fish/echo_fish.json",
 		"carrier": "minecraft:salmon",
 		"components": {
 			"minecraft:item_name": {
@@ -219,7 +219,7 @@
 		"id": "european_eel",
 		"type": "item",
 		"tab": "foods",
-		"source": "data/minecraft/loot_table/gameplay/fishing/fish/european_eel.json",
+		"source": "data/matcha/loot_table/fish/european_eel.json",
 		"carrier": "minecraft:salmon",
 		"components": {
 			"minecraft:item_name": {
@@ -237,7 +237,7 @@
 		"id": "flounder",
 		"type": "item",
 		"tab": "foods",
-		"source": "data/minecraft/loot_table/gameplay/fishing/fish/flounder.json",
+		"source": "data/matcha/loot_table/fish/flounder.json",
 		"carrier": "minecraft:salmon",
 		"components": {
 			"minecraft:item_name": {
@@ -255,7 +255,7 @@
 		"id": "flying_fish",
 		"type": "item",
 		"tab": "foods",
-		"source": "data/minecraft/loot_table/gameplay/fishing/fish/flying_fish.json",
+		"source": "data/matcha/loot_table/fish/flying_fish.json",
 		"carrier": "minecraft:cod",
 		"components": {
 			"minecraft:item_name": {
@@ -273,7 +273,7 @@
 		"id": "freshwater_pufferfish",
 		"type": "item",
 		"tab": "foods",
-		"source": "data/minecraft/loot_table/gameplay/fishing/fish/freshwater_pufferfish.json",
+		"source": "data/matcha/loot_table/fish/freshwater_pufferfish.json",
 		"carrier": "minecraft:pufferfish",
 		"components": {
 			"minecraft:item_name": {
@@ -291,7 +291,7 @@
 		"id": "gar",
 		"type": "item",
 		"tab": "foods",
-		"source": "data/minecraft/loot_table/gameplay/fishing/fish/gar.json",
+		"source": "data/matcha/loot_table/fish/gar.json",
 		"carrier": "minecraft:salmon",
 		"components": {
 			"minecraft:item_name": {
@@ -309,7 +309,7 @@
 		"id": "guppy",
 		"type": "item",
 		"tab": "foods",
-		"source": "data/minecraft/loot_table/gameplay/fishing/fish/guppy.json",
+		"source": "data/matcha/loot_table/fish/guppy.json",
 		"carrier": "minecraft:cod",
 		"components": {
 			"minecraft:item_name": {
@@ -327,7 +327,7 @@
 		"id": "gurnard",
 		"type": "item",
 		"tab": "foods",
-		"source": "data/minecraft/loot_table/gameplay/fishing/fish/gurnard.json",
+		"source": "data/matcha/loot_table/fish/gurnard.json",
 		"carrier": "minecraft:cod",
 		"components": {
 			"minecraft:item_name": {
@@ -345,7 +345,7 @@
 		"id": "herring",
 		"type": "item",
 		"tab": "foods",
-		"source": "data/minecraft/loot_table/gameplay/fishing/fish/herring.json",
+		"source": "data/matcha/loot_table/fish/herring.json",
 		"carrier": "minecraft:cod",
 		"components": {
 			"minecraft:item_name": {
@@ -363,7 +363,7 @@
 		"id": "humpback_whitefish",
 		"type": "item",
 		"tab": "foods",
-		"source": "data/minecraft/loot_table/gameplay/fishing/fish/humpback_whitefish.json",
+		"source": "data/matcha/loot_table/fish/humpback_whitefish.json",
 		"carrier": "minecraft:cod",
 		"components": {
 			"minecraft:item_name": {
@@ -381,7 +381,7 @@
 		"id": "lamprey",
 		"type": "item",
 		"tab": "foods",
-		"source": "data/minecraft/loot_table/gameplay/fishing/fish/lamprey.json",
+		"source": "data/matcha/loot_table/fish/lamprey.json",
 		"carrier": "minecraft:cod",
 		"components": {
 			"minecraft:item_name": {
@@ -399,7 +399,7 @@
 		"id": "mahi_mahi",
 		"type": "item",
 		"tab": "foods",
-		"source": "data/minecraft/loot_table/gameplay/fishing/fish/mahi_mahi.json",
+		"source": "data/matcha/loot_table/fish/mahi_mahi.json",
 		"carrier": "minecraft:salmon",
 		"components": {
 			"minecraft:item_name": {
@@ -417,7 +417,7 @@
 		"id": "mediterranean_killifish",
 		"type": "item",
 		"tab": "foods",
-		"source": "data/minecraft/loot_table/gameplay/fishing/fish/mediterranean_killifish.json",
+		"source": "data/matcha/loot_table/fish/mediterranean_killifish.json",
 		"carrier": "minecraft:cod",
 		"components": {
 			"minecraft:item_name": {
@@ -435,7 +435,7 @@
 		"id": "monkfish",
 		"type": "item",
 		"tab": "foods",
-		"source": "data/minecraft/loot_table/gameplay/fishing/fish/monkfish.json",
+		"source": "data/matcha/loot_table/fish/monkfish.json",
 		"carrier": "minecraft:salmon",
 		"components": {
 			"minecraft:item_name": {
@@ -453,7 +453,7 @@
 		"id": "muskellunge",
 		"type": "item",
 		"tab": "foods",
-		"source": "data/minecraft/loot_table/gameplay/fishing/fish/muskellunge.json",
+		"source": "data/matcha/loot_table/fish/muskellunge.json",
 		"carrier": "minecraft:salmon",
 		"components": {
 			"minecraft:item_name": {
@@ -471,7 +471,7 @@
 		"id": "northern_pike",
 		"type": "item",
 		"tab": "foods",
-		"source": "data/minecraft/loot_table/gameplay/fishing/fish/northern_pike.json",
+		"source": "data/matcha/loot_table/fish/northern_pike.json",
 		"carrier": "minecraft:salmon",
 		"components": {
 			"minecraft:item_name": {
@@ -489,7 +489,7 @@
 		"id": "oarfish",
 		"type": "item",
 		"tab": "foods",
-		"source": "data/minecraft/loot_table/gameplay/fishing/fish/oarfish.json",
+		"source": "data/matcha/loot_table/fish/oarfish.json",
 		"carrier": "minecraft:salmon",
 		"components": {
 			"minecraft:item_name": {
@@ -507,7 +507,7 @@
 		"id": "opah",
 		"type": "item",
 		"tab": "foods",
-		"source": "data/minecraft/loot_table/gameplay/fishing/fish/opah.json",
+		"source": "data/matcha/loot_table/fish/opah.json",
 		"carrier": "minecraft:salmon",
 		"components": {
 			"minecraft:item_name": {
@@ -525,7 +525,7 @@
 		"id": "painted_moray",
 		"type": "item",
 		"tab": "foods",
-		"source": "data/minecraft/loot_table/gameplay/fishing/fish/painted_moray.json",
+		"source": "data/matcha/loot_table/fish/painted_moray.json",
 		"carrier": "minecraft:salmon",
 		"components": {
 			"minecraft:item_name": {
@@ -543,7 +543,7 @@
 		"id": "pale_fish",
 		"type": "item",
 		"tab": "foods",
-		"source": "data/minecraft/loot_table/gameplay/fishing/fish/pale_fish.json",
+		"source": "data/matcha/loot_table/fish/pale_fish.json",
 		"carrier": "minecraft:cod",
 		"components": {
 			"minecraft:item_name": {
@@ -561,7 +561,7 @@
 		"id": "piranha",
 		"type": "item",
 		"tab": "foods",
-		"source": "data/minecraft/loot_table/gameplay/fishing/fish/piranha.json",
+		"source": "data/matcha/loot_table/fish/piranha.json",
 		"carrier": "minecraft:cod",
 		"components": {
 			"minecraft:item_name": {
@@ -579,7 +579,7 @@
 		"id": "rainbow_wrasse",
 		"type": "item",
 		"tab": "foods",
-		"source": "data/minecraft/loot_table/gameplay/fishing/fish/rainbow_wrasse.json",
+		"source": "data/matcha/loot_table/fish/rainbow_wrasse.json",
 		"carrier": "minecraft:cod",
 		"components": {
 			"minecraft:item_name": {
@@ -597,7 +597,7 @@
 		"id": "shad",
 		"type": "item",
 		"tab": "foods",
-		"source": "data/minecraft/loot_table/gameplay/fishing/fish/shad.json",
+		"source": "data/matcha/loot_table/fish/shad.json",
 		"carrier": "minecraft:cod",
 		"components": {
 			"minecraft:item_name": {
@@ -615,7 +615,7 @@
 		"id": "siberian_sturgeon",
 		"type": "item",
 		"tab": "foods",
-		"source": "data/minecraft/loot_table/gameplay/fishing/fish/siberian_sturgeon.json",
+		"source": "data/matcha/loot_table/fish/siberian_sturgeon.json",
 		"carrier": "minecraft:salmon",
 		"components": {
 			"minecraft:item_name": {
@@ -633,7 +633,7 @@
 		"id": "skate",
 		"type": "item",
 		"tab": "foods",
-		"source": "data/minecraft/loot_table/gameplay/fishing/fish/skate.json",
+		"source": "data/matcha/loot_table/fish/skate.json",
 		"carrier": "minecraft:salmon",
 		"components": {
 			"minecraft:item_name": {
@@ -651,7 +651,7 @@
 		"id": "spoonhead_sculpin",
 		"type": "item",
 		"tab": "foods",
-		"source": "data/minecraft/loot_table/gameplay/fishing/fish/spoonhead_sculpin.json",
+		"source": "data/matcha/loot_table/fish/spoonhead_sculpin.json",
 		"carrier": "minecraft:cod",
 		"components": {
 			"minecraft:item_name": {
@@ -669,7 +669,7 @@
 		"id": "striped_perch",
 		"type": "item",
 		"tab": "foods",
-		"source": "data/minecraft/loot_table/gameplay/fishing/fish/striped_perch.json",
+		"source": "data/matcha/loot_table/fish/striped_perch.json",
 		"carrier": "minecraft:cod",
 		"components": {
 			"minecraft:item_name": {
@@ -687,7 +687,7 @@
 		"id": "sturgeon",
 		"type": "item",
 		"tab": "foods",
-		"source": "data/minecraft/loot_table/gameplay/fishing/fish/sturgeon.json",
+		"source": "data/matcha/loot_table/fish/sturgeon.json",
 		"carrier": "minecraft:salmon",
 		"components": {
 			"minecraft:item_name": {
@@ -705,7 +705,7 @@
 		"id": "swordfish",
 		"type": "item",
 		"tab": "foods",
-		"source": "data/minecraft/loot_table/gameplay/fishing/fish/swordfish.json",
+		"source": "data/matcha/loot_table/fish/swordfish.json",
 		"carrier": "minecraft:salmon",
 		"components": {
 			"minecraft:item_name": {
@@ -723,7 +723,7 @@
 		"id": "tunisian_barb",
 		"type": "item",
 		"tab": "foods",
-		"source": "data/minecraft/loot_table/gameplay/fishing/fish/tunisian_barb.json",
+		"source": "data/matcha/loot_table/fish/tunisian_barb.json",
 		"carrier": "minecraft:salmon",
 		"components": {
 			"minecraft:item_name": {
@@ -741,7 +741,7 @@
 		"id": "walleye",
 		"type": "item",
 		"tab": "foods",
-		"source": "data/minecraft/loot_table/gameplay/fishing/fish/walleye.json",
+		"source": "data/matcha/loot_table/fish/walleye.json",
 		"carrier": "minecraft:salmon",
 		"components": {
 			"minecraft:item_name": {
@@ -759,7 +759,7 @@
 		"id": "wolffish",
 		"type": "item",
 		"tab": "foods",
-		"source": "data/minecraft/loot_table/gameplay/fishing/fish/wolffish.json",
+		"source": "data/matcha/loot_table/fish/wolffish.json",
 		"carrier": "minecraft:salmon",
 		"components": {
 			"minecraft:item_name": {
