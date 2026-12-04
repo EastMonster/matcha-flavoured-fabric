@@ -54,6 +54,7 @@ import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.EntityTypes;
 import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.entity.animal.chicken.Chicken;
+import net.minecraft.world.entity.animal.sheep.Sheep;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
 
@@ -63,7 +64,7 @@ public final class BirdMechanics {
 	private static final AttachmentType<Boolean> HOME_INITIALIZED = AttachmentRegistry.create(
 			Identifier.fromNamespaceAndPath("matcha", "bird_home_initialized"), builder -> builder.persistent(Codec.BOOL));
 
-	private static final int PECK = 1, EAT = 2, DIVE = 3, NEST = 4;
+	private static final int PECK = 1, EAT = 2, DIVE = 3, NEST = 4, GROOM = 5;
 	private static final TagKey<Block> PECKABLE = blockTag("bird_peckable");
 	private static final TagKey<Block> CHICKEN_PECKABLE = blockTag("chicken_peckable");
 	private static final TagKey<Block> SEAGULL_PECKABLE = blockTag("seagull_peckable");
@@ -75,6 +76,7 @@ public final class BirdMechanics {
 	private static final AttachmentType<Integer> GIFT_TIMER = timer("bird_gift_timer");
 	private static final AttachmentType<Integer> PLANT_TIMER = timer("bird_plant_timer");
 	private static final AttachmentType<Integer> NEST_TIMER = timer("bird_nest_timer");
+	private static final AttachmentType<Integer> MOUNT_TIMER = timer("bird_mount_timer");
 	private static final AttachmentType<Integer> ACTION = AttachmentRegistry.create(id("bird_action"),
 			builder -> builder.persistent(Codec.INT).syncWith(ByteBufCodecs.VAR_INT, AttachmentSyncPredicate.all()));
 	private static final AttachmentType<Integer> ACTION_TICKS = timer("bird_action_ticks");
@@ -93,6 +95,7 @@ public final class BirdMechanics {
 				BIRDS.add(chicken);
 				if (!chicken.hasAttached(GIFT_TIMER)) chicken.setAttached(GIFT_TIMER, delay(chicken, 300, 600));
 				if (!chicken.hasAttached(PLANT_TIMER)) chicken.setAttached(PLANT_TIMER, delay(chicken, 400, 600));
+				if (!chicken.hasAttached(MOUNT_TIMER)) chicken.setAttached(MOUNT_TIMER, delay(chicken, 600, 1200));
 				if (!chicken.hasAttached(HOME_INITIALIZED) && level.dimension().equals(Level.OVERWORLD)) {
 					initializeHome(chicken);
 				}
@@ -166,6 +169,18 @@ public final class BirdMechanics {
 			}
 			int giftTimer = chicken.getAttachedOrThrow(GIFT_TIMER);
 			if (giftTimer > 0) chicken.setAttached(GIFT_TIMER, giftTimer - 1);
+			int mountTimer = Math.max(0, chicken.getAttachedOrThrow(MOUNT_TIMER) - 1);
+			if (mountTimer <= 0 && !chicken.isNoAi() && !(chicken.getFirstPassenger() instanceof Player)) {
+				if (chicken.getVehicle() instanceof Sheep) chicken.stopRiding();
+				else if (!chicken.isPassenger()) {
+					level.getEntitiesOfClass(Sheep.class, chicken.getBoundingBox().inflate(2),
+								sheep -> sheep.isAlive() && sheep.distanceToSqr(chicken) <= 4)
+							.stream().min(Comparator.comparingDouble(sheep -> sheep.distanceToSqr(chicken)))
+							.ifPresent(chicken::startRiding);
+				}
+				mountTimer = delay(chicken, 600, 1200);
+			}
+			chicken.setAttached(MOUNT_TIMER, mountTimer);
 			int plantTimer = chicken.getAttachedOrThrow(PLANT_TIMER) - 1;
 			if (plantTimer <= 0) {
 				plant(chicken, level);
@@ -218,6 +233,11 @@ public final class BirdMechanics {
 		public boolean canUse() {
 			if (!chicken.isAlive() || chicken.getFirstPassenger() instanceof Player) return false;
 			if (chicken.getAttachedOrElse(ACTION_TICKS, 0) > 0) return true;
+			if (chicken.getVehicle() instanceof Sheep) {
+				if (chicken.getAttachedOrElse(GIFT_TIMER, 1) > 0) return false;
+				selected = GROOM;
+				return true;
+			}
 			if (personality(chicken).equals("nest_maker") && chicken.getAttachedOrElse(NEST_TIMER, 1) == 0
 					&& chicken.level().getBlockState(at(chicken, -0.8)).is(NESTABLE) && !(chicken instanceof Bird.Seagull)) {
 				selected = NEST;
@@ -261,8 +281,11 @@ public final class BirdMechanics {
 					initializeHome(chicken);
 				} else chicken.setAttached(GIFT_TIMER, delay(chicken, 300, 600));
 			}
-			chicken.getNavigation().stop();
-			chicken.getMoveControl().setWantedPosition(chicken.getX(), chicken.getY(), chicken.getZ(), 0);
+			// A controlling passenger's navigation and move control belong to its vehicle.
+			if (!(chicken.getVehicle() instanceof Sheep)) {
+				chicken.getNavigation().stop();
+				chicken.getMoveControl().setWantedPosition(chicken.getX(), chicken.getY(), chicken.getZ(), 0);
+			}
 			chicken.setXxa(0);
 			chicken.setSpeed(0);
 			syncAnimation(chicken);
@@ -296,6 +319,8 @@ public final class BirdMechanics {
 				chicken.setDeltaMovement(chicken.getDeltaMovement().add(0, -0.35, 0));
 				chicken.needsSync = true;
 				sound(chicken, level, SoundEvents.GENERIC_SPLASH, 0.5F);
+			} else if (action == GROOM) {
+				sound(chicken, level, SoundEvents.WOOL_HIT, 1.0F);
 			} else {
 				Block particle = action == NEST ? Blocks.SHORT_GRASS : action == EAT ? Blocks.WHEAT : peckParticle(chicken, level);
 				if (particle != null) {
@@ -324,6 +349,7 @@ public final class BirdMechanics {
 			level.sendParticles(ParticleTypes.HEART, chicken.getX(), chicken.getY() + 1, chicken.getZ(), action == NEST ? 5 : 1, spread, 0.1, spread, 0.1);
 			chicken.addEffect(new MobEffectInstance(MobEffects.REGENERATION, 200, 2, true, false));
 			if (action == NEST) makeNest(chicken, level);
+			else if (action == GROOM && chicken.getVehicle() instanceof Sheep sheep && sheep.isAlive()) SheepMechanics.onGroomed(sheep, level);
 			else if (action == PECK) gift(chicken, 0.15);
 			else if (action == DIVE) {
 				chicken.addEffect(new MobEffectInstance(MobEffects.WATER_BREATHING, 2400, 0, true, false));
@@ -427,6 +453,7 @@ public final class BirdMechanics {
 			case EAT -> "eating";
 			case DIVE -> "diving";
 			case NEST -> "nesting";
+			case GROOM -> "pecking";
 			default -> "";
 		};
 	}
