@@ -163,7 +163,13 @@ final class CarrierDefaults {
 					"minecraft:chicken_spawn_egg",
 					"minecraft:cow_spawn_egg",
 					"minecraft:pig_spawn_egg",
-					"minecraft:sheep_spawn_egg" -> {
+					"minecraft:sheep_spawn_egg",
+					"minecraft:horse_spawn_egg",
+					"minecraft:donkey_spawn_egg",
+					"minecraft:camel_spawn_egg",
+					"minecraft:llama_spawn_egg",
+					"minecraft:wolf_spawn_egg",
+					"minecraft:cat_spawn_egg" -> {
 			}
 			default -> throw new IllegalArgumentException("Unsupported vanilla carrier defaults: " + carrier);
 		}

@@ -46,7 +46,7 @@ public final class AnglersAlmanac {
 	private static final Identifier ROOT = ALMANAC.withSuffix("/root");
 	private static final String FISHING_PATH = "gameplay/fishing/";
 	private static final ResourceKey<LootTable> BIOMES = ResourceKey.create(Registries.LOOT_TABLE,
-			Identifier.withDefaultNamespace(FISHING_PATH + "biomes"));
+			Identifier.withDefaultNamespace(FISHING_PATH + "fish"));
 
 	private AnglersAlmanac() {
 	}
@@ -185,7 +185,7 @@ public final class AnglersAlmanac {
 	private static Optional<Identifier> categoryForTable(NestedLootTableAccessor nested) {
 		return nested.matcha$getTables().stream().findFirst().flatMap(Holder::unwrapKey)
 				.map(ResourceKey::identifier)
-				.filter(id -> id.getNamespace().equals("minecraft") && id.getPath().startsWith(FISHING_PATH))
+				.filter(id -> id.getNamespace().equals("matcha") && id.getPath().startsWith(FISHING_PATH))
 				.map(id -> id.getPath().substring(FISHING_PATH.length()).replaceFirst("^(freshwater|saltwater)_", "$1/"))
 				.map(path -> ALMANAC.withSuffix("/" + path + "/root"));
 	}
