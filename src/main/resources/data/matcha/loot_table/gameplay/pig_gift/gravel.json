@@ -68,6 +68,14 @@
 							"max": 3
 						}
 					}
+				},
+				{
+					"type": "minecraft:item",
+					"name": "matcha:raw_silver_nugget",
+					"weight": 1,
+					"condition": {
+						"type": "matcha:pig_is_muddy"
+					}
 				}
 			]
 		}
