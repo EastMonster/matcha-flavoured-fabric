@@ -16,6 +16,8 @@ import net.minecraft.server.level.ServerLevel;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.tags.TagKey;
+import net.minecraft.world.effect.MobEffectInstance;
+import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.entity.animal.sheep.Sheep;
 import net.minecraft.world.item.Item;
@@ -56,6 +58,12 @@ public final class SheepMechanics {
 		setHome(sheep);
 		level.playSound(null, sheep.getX(), sheep.getY(), sheep.getZ(),
 				SoundEvents.SHEEP_AMBIENT, SoundSource.NEUTRAL, 0.25F, 1.0F);
+	}
+
+	public static void onGroomed(Sheep sheep, ServerLevel level) {
+		sheep.setAttached(TRAMPLE_TIMER, sheep.getAttachedOrElse(TRAMPLE_TIMER, 0) + 200);
+		sheep.addEffect(new MobEffectInstance(MobEffects.REGENERATION, 200, 2, true, false));
+		level.sendParticles(ParticleTypes.HEART, sheep.getX(), sheep.getY() + 1.5, sheep.getZ(), 3, 0.3, 0.1, 0.3, 0.1);
 	}
 
 	private static void setHome(Sheep sheep) {
