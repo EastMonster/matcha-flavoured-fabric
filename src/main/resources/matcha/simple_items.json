@@ -12,6 +12,12 @@
 		"components": {}
 	},
 	{
+		"id": "raw_silver_nugget",
+		"type": "item",
+		"tab": "ingredients",
+		"components": {}
+	},
+	{
 		"id": "anglers_almanac",
 		"type": "item",
 		"tab": "tools",
