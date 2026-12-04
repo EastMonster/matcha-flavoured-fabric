@@ -311,6 +311,8 @@
 			"uncooked_pumpkin_curry"
 		],
 		"industrial_materials": [
+			"raw_silver",
+			"silver_bullion",
 			"benzene",
 			"carbon_rich_iron",
 			"steel",

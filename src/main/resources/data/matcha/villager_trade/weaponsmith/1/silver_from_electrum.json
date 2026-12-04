@@ -1,14 +1,13 @@
 {
-  "wants": {
-    "id": "matcha:electrum",
-    "count": 1
-  },
-  "gives": {
-    "id": "minecraft:prismarine_crystals",
-    "count": 2
-  },
-  "max_uses": 999,
-  "reputation_discount": 0,
-  "xp": 10
+	"wants": {
+		"id": "matcha:electrum",
+		"count": 1
+	},
+	"gives": {
+		"id": "matcha:silver_bullion",
+		"count": 2
+	},
+	"max_uses": 999,
+	"reputation_discount": 0,
+	"xp": 10
 }
-

@@ -1,5 +1,17 @@
 [
 	{
+		"id": "raw_silver",
+		"type": "item",
+		"tab": "ingredients",
+		"components": {}
+	},
+	{
+		"id": "silver_bullion",
+		"type": "item",
+		"tab": "ingredients",
+		"components": {}
+	},
+	{
 		"id": "anglers_almanac",
 		"type": "item",
 		"tab": "tools",

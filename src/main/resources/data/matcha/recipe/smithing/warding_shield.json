@@ -1,6 +1,6 @@
 {
 	"type": "minecraft:smithing_transform",
-	"addition": "minecraft:prismarine_crystals",
+	"addition": "matcha:silver_bullion",
 	"base": "minecraft:shield",
 	"result": {
 		"id": "matcha:warding_shield",

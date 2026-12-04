@@ -6,7 +6,7 @@
 		"S": "minecraft:spectral_arrow",
 		"B": "minecraft:enchanted_book",
 		"F": "minecraft:porkchop",
-		"b": "minecraft:prismarine_crystals"
+		"b": "matcha:silver_bullion"
 	},
 	"result": {
 		"count": 1,

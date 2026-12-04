@@ -3,7 +3,7 @@
 	"category": "misc",
 	"pattern": ["ESE", "SBS", "EIE"],
 	"key": {
-		"S": "minecraft:prismarine_crystals",
+		"S": "matcha:silver_bullion",
 		"B": "minecraft:enchanted_book",
 		"I": "gold_ingot",
 		"E": "minecraft:glowstone_dust"

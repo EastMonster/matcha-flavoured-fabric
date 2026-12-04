@@ -21,7 +21,7 @@
 							}
 						},
 						{
-							"name": "minecraft:prismarine_crystals",
+							"name": "matcha:silver_bullion",
 							"type": "minecraft:item",
 							"modifier": [
 								{
@@ -49,7 +49,7 @@
 							}
 						},
 						{
-							"name": "minecraft:prismarine_shard",
+							"name": "matcha:raw_silver",
 							"type": "minecraft:item",
 							"modifier": [
 								{

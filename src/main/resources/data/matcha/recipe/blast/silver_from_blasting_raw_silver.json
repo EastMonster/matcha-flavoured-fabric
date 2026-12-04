@@ -4,8 +4,8 @@
 	"cookingtime": 200,
 	"experience": 3,
 	"group": "silver_ingot",
-	"ingredient": "minecraft:prismarine_shard",
+	"ingredient": "matcha:raw_silver",
 	"result": {
-		"id": "minecraft:prismarine_crystals"
+		"id": "matcha:silver_bullion"
 	}
 }

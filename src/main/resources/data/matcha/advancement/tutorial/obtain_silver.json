@@ -6,7 +6,7 @@
 			"conditions": {
 				"items": [
 					{
-						"items": "minecraft:prismarine_shard"
+						"items": "matcha:raw_silver"
 					}
 				]
 			}
@@ -16,7 +16,7 @@
 			"conditions": {
 				"items": [
 					{
-						"items": "minecraft:prismarine_crystals"
+						"items": "matcha:silver_bullion"
 					}
 				]
 			}
@@ -35,7 +35,7 @@
 		],
 		"icon": {
 			"count": 1,
-			"id": "minecraft:prismarine_crystals"
+			"id": "matcha:silver_bullion"
 		},
 		"title": {
 			"translate": "advancements.matcha.tutorial.obtain_silver.title"
@@ -43,15 +43,8 @@
 		"frame": "goal",
 		"hidden": false
 	},
-	"requirements": [
-		[
-			"get_silver",
-			"get_silver_ore"
-		]
-	],
+	"requirements": [["get_silver", "get_silver_ore"]],
 	"rewards": {
-		"loot": [
-				"matcha:advancement/obol_1"
-		]
+		"loot": ["matcha:advancement/obol_1"]
 	}
 }

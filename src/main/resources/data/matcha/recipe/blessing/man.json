@@ -5,7 +5,7 @@
 	"key": {
 		"S": "matcha:nazar",
 		"B": "minecraft:enchanted_book",
-		"s": "minecraft:prismarine_crystals",
+		"s": "matcha:silver_bullion",
 		"L": "minecraft:lapis_lazuli"
 	},
 	"result": {

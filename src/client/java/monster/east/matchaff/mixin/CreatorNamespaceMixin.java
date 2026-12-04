@@ -53,8 +53,6 @@ public abstract class CreatorNamespaceMixin implements FabricItem {
 			"netherite_shovel",
 			"netherite_spear",
 			"netherite_sword",
-			"prismarine_crystals",
-			"prismarine_shard",
 			"quartz",
 			"rabbit",
 			"rabbit_hide",

@@ -1,6 +1,6 @@
 {
 	"type": "minecraft:smithing_transform",
-	"addition": "minecraft:prismarine_crystals",
+	"addition": "matcha:silver_bullion",
 	"base": "minecraft:iron_sword",
 	"result": {
 		"id": "matcha:silver_sword",
