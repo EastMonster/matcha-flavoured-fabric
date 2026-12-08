@@ -1249,7 +1249,7 @@
 			},
 			"minecraft:lore": [
 				{
-					"translate": "effect.matcha.speed",
+					"translate": "effect.matcha.speed_2",
 					"with": ["1:00"],
 					"color": "#37cafb",
 					"italic": false
@@ -1290,7 +1290,7 @@
 				"custom_effects": [
 					{
 						"id": "minecraft:speed",
-						"amplifier": 0,
+						"amplifier": 1,
 						"duration": 1200,
 						"show_particles": false,
 						"show_icon": true
@@ -1580,7 +1580,7 @@
 			},
 			"minecraft:lore": [
 				{
-					"translate": "effect.matcha.speed",
+					"translate": "effect.matcha.speed_2",
 					"with": ["5:00"],
 					"color": "#37cafb",
 					"italic": false
@@ -1612,7 +1612,7 @@
 				"custom_effects": [
 					{
 						"id": "minecraft:speed",
-						"amplifier": 0,
+						"amplifier": 1,
 						"duration": 6000,
 						"show_particles": false,
 						"show_icon": true
@@ -4039,6 +4039,1462 @@
 				"translate": "item.matcha.sparkling_watermelon_wine",
 				"italic": false
 			}
+		}
+	},
+	{
+		"id": "chilly_glow_berry_boba",
+		"type": "item",
+		"tab": "foods",
+		"source": "data/matcha/recipe/food/brewing/chilly_glow_berry_boba.json",
+		"craftRemainder": "minecraft:glass_bottle",
+		"components": {
+			"minecraft:item_name": {
+				"translate": "item.matcha.chilly_glow_berry_boba"
+			},
+			"minecraft:lore": [
+				{
+					"translate": "effect.matcha.glowing",
+					"with": ["15:00"],
+					"color": "#eeea87",
+					"italic": false
+				},
+				{
+					"translate": "effect.matcha.aura",
+					"with": ["1:00"],
+					"color": "#0fffa3",
+					"italic": false
+				},
+				{
+					"translate": "effect.matcha.levitation_3",
+					"with": ["0:01"],
+					"color": "#ae6cbc",
+					"italic": false
+				},
+				{
+					"translate": "desc.matcha.cleanses_maleffect",
+					"color": "gray",
+					"italic": false
+				}
+			],
+			"!minecraft:food": {},
+			"minecraft:consumable": {
+				"consume_seconds": 0.8,
+				"animation": "drink",
+				"sound": "minecraft:entity.generic.drink",
+				"has_consume_particles": false,
+				"on_consume_effects": [
+					{
+						"type": "minecraft:apply_effects",
+						"effects": [
+							{
+								"id": "minecraft:regeneration",
+								"amplifier": 2,
+								"duration": 24,
+								"show_particles": false,
+								"show_icon": false
+							},
+							{
+								"id": "minecraft:levitation",
+								"amplifier": 2,
+								"duration": 20,
+								"show_particles": false,
+								"show_icon": false
+							}
+						]
+					},
+					{
+						"type": "minecraft:remove_effects",
+						"effects": "#matcha:harmful"
+					}
+				]
+			},
+			"minecraft:potion_contents": {
+				"potion": "minecraft:awkward",
+				"custom_effects": [
+					{
+						"id": "minecraft:glowing",
+						"amplifier": 0,
+						"duration": 18001,
+						"show_particles": false,
+						"show_icon": true
+					}
+				]
+			},
+			"minecraft:use_remainder": {
+				"id": "minecraft:glass_bottle"
+			},
+			"minecraft:tooltip_display": {
+				"hidden_components": ["minecraft:potion_contents"]
+			},
+			"minecraft:max_stack_size": 64
+		}
+	},
+	{
+		"id": "chilly_green_tea_boba",
+		"type": "item",
+		"tab": "foods",
+		"source": "data/matcha/recipe/food/brewing/chilly_green_tea_boba.json",
+		"craftRemainder": "minecraft:glass_bottle",
+		"components": {
+			"minecraft:item_name": {
+				"translate": "item.matcha.chilly_green_tea_boba"
+			},
+			"minecraft:lore": [
+				{
+					"translate": "effect.matcha.speed",
+					"with": ["20:00"],
+					"color": "#37cafb",
+					"italic": false
+				},
+				{
+					"translate": "effect.matcha.levitation_3",
+					"with": ["0:01"],
+					"color": "#ae6cbc",
+					"italic": false
+				},
+				{
+					"translate": "desc.matcha.cleanses_maleffect",
+					"color": "gray",
+					"italic": false
+				}
+			],
+			"!minecraft:food": {},
+			"minecraft:consumable": {
+				"consume_seconds": 0.8,
+				"animation": "drink",
+				"sound": "minecraft:entity.generic.drink",
+				"has_consume_particles": false,
+				"on_consume_effects": [
+					{
+						"type": "minecraft:apply_effects",
+						"effects": [
+							{
+								"id": "minecraft:regeneration",
+								"amplifier": 2,
+								"duration": 24,
+								"show_particles": false,
+								"show_icon": false
+							},
+							{
+								"id": "minecraft:levitation",
+								"amplifier": 2,
+								"duration": 20,
+								"show_particles": false,
+								"show_icon": false
+							}
+						]
+					},
+					{
+						"type": "minecraft:remove_effects",
+						"effects": "#matcha:harmful"
+					}
+				]
+			},
+			"minecraft:potion_contents": {
+				"potion": "minecraft:awkward",
+				"custom_effects": [
+					{
+						"id": "minecraft:speed",
+						"amplifier": 0,
+						"duration": 24002,
+						"show_particles": false,
+						"show_icon": true
+					}
+				]
+			},
+			"minecraft:use_remainder": {
+				"id": "minecraft:glass_bottle"
+			},
+			"minecraft:tooltip_display": {
+				"hidden_components": ["minecraft:potion_contents"]
+			},
+			"minecraft:max_stack_size": 64
+		}
+	},
+	{
+		"id": "chilly_honey_boba",
+		"type": "item",
+		"tab": "foods",
+		"source": "data/matcha/recipe/food/brewing/chilly_honey_boba.json",
+		"craftRemainder": "minecraft:glass_bottle",
+		"components": {
+			"minecraft:item_name": {
+				"translate": "item.matcha.chilly_honey_boba"
+			},
+			"minecraft:lore": [
+				{
+					"translate": "effect.matcha.speed_3",
+					"with": ["20:00"],
+					"color": "#37cafb",
+					"italic": false
+				},
+				{
+					"translate": "effect.matcha.levitation_3",
+					"with": ["0:01"],
+					"color": "#ae6cbc",
+					"italic": false
+				},
+				{
+					"translate": "desc.matcha.cleanses_maleffect",
+					"color": "gray",
+					"italic": false
+				}
+			],
+			"!minecraft:food": {},
+			"minecraft:consumable": {
+				"consume_seconds": 0.8,
+				"animation": "drink",
+				"sound": "minecraft:entity.generic.drink",
+				"has_consume_particles": false,
+				"on_consume_effects": [
+					{
+						"type": "minecraft:apply_effects",
+						"effects": [
+							{
+								"id": "minecraft:regeneration",
+								"amplifier": 2,
+								"duration": 24,
+								"show_particles": false,
+								"show_icon": false
+							},
+							{
+								"id": "minecraft:levitation",
+								"amplifier": 2,
+								"duration": 20,
+								"show_particles": false,
+								"show_icon": false
+							}
+						]
+					},
+					{
+						"type": "minecraft:remove_effects",
+						"effects": "#matcha:harmful"
+					}
+				]
+			},
+			"minecraft:potion_contents": {
+				"potion": "minecraft:awkward",
+				"custom_effects": [
+					{
+						"id": "minecraft:speed",
+						"amplifier": 2,
+						"duration": 24000,
+						"show_particles": false,
+						"show_icon": true
+					}
+				]
+			},
+			"minecraft:use_remainder": {
+				"id": "minecraft:glass_bottle"
+			},
+			"minecraft:tooltip_display": {
+				"hidden_components": ["minecraft:potion_contents"]
+			},
+			"minecraft:max_stack_size": 64
+		}
+	},
+	{
+		"id": "chilly_sweet_berry_boba",
+		"type": "item",
+		"tab": "foods",
+		"source": "data/matcha/recipe/food/brewing/chilly_sweet_berry_boba.json",
+		"craftRemainder": "minecraft:glass_bottle",
+		"components": {
+			"minecraft:item_name": {
+				"translate": "item.matcha.chilly_sweet_berry_boba"
+			},
+			"minecraft:lore": [
+				{
+					"translate": "effect.matcha.health_boost_3",
+					"with": ["10:00"],
+					"color": "gray",
+					"italic": false
+				},
+				{
+					"translate": "effect.matcha.levitation_3",
+					"with": ["0:01"],
+					"color": "#ae6cbc",
+					"italic": false
+				},
+				{
+					"translate": "desc.matcha.cleanses_maleffect",
+					"color": "gray",
+					"italic": false
+				}
+			],
+			"!minecraft:food": {},
+			"minecraft:consumable": {
+				"consume_seconds": 0.8,
+				"animation": "drink",
+				"sound": "minecraft:entity.generic.drink",
+				"has_consume_particles": false,
+				"on_consume_effects": [
+					{
+						"type": "minecraft:apply_effects",
+						"effects": [
+							{
+								"id": "minecraft:regeneration",
+								"amplifier": 2,
+								"duration": 24,
+								"show_particles": false,
+								"show_icon": false
+							},
+							{
+								"id": "minecraft:levitation",
+								"amplifier": 2,
+								"duration": 20,
+								"show_particles": false,
+								"show_icon": false
+							}
+						]
+					},
+					{
+						"type": "minecraft:remove_effects",
+						"effects": "#matcha:harmful"
+					}
+				]
+			},
+			"minecraft:potion_contents": {
+				"potion": "minecraft:awkward",
+				"custom_effects": [
+					{
+						"id": "minecraft:health_boost",
+						"amplifier": 2,
+						"duration": 12000,
+						"show_particles": false,
+						"show_icon": true
+					}
+				]
+			},
+			"minecraft:use_remainder": {
+				"id": "minecraft:glass_bottle"
+			},
+			"minecraft:tooltip_display": {
+				"hidden_components": ["minecraft:potion_contents"]
+			},
+			"minecraft:max_stack_size": 64
+		}
+	},
+	{
+		"id": "chilly_watermelon_boba",
+		"type": "item",
+		"tab": "foods",
+		"source": "data/matcha/recipe/food/brewing/chilly_watermelon_boba.json",
+		"craftRemainder": "minecraft:glass_bottle",
+		"components": {
+			"minecraft:item_name": {
+				"translate": "item.matcha.chilly_watermelon_boba"
+			},
+			"minecraft:lore": [
+				{
+					"translate": "effect.matcha.fire_resistance",
+					"with": ["30:00"],
+					"color": "gold",
+					"italic": false
+				},
+				{
+					"translate": "effect.matcha.levitation_3",
+					"with": ["0:01"],
+					"color": "#ae6cbc",
+					"italic": false
+				},
+				{
+					"translate": "desc.matcha.cleanses_maleffect",
+					"color": "gray",
+					"italic": false
+				}
+			],
+			"!minecraft:food": {},
+			"minecraft:consumable": {
+				"consume_seconds": 0.8,
+				"animation": "drink",
+				"sound": "minecraft:entity.generic.drink",
+				"has_consume_particles": false,
+				"on_consume_effects": [
+					{
+						"type": "minecraft:apply_effects",
+						"effects": [
+							{
+								"id": "minecraft:regeneration",
+								"amplifier": 2,
+								"duration": 24,
+								"show_particles": false,
+								"show_icon": false
+							},
+							{
+								"id": "minecraft:levitation",
+								"amplifier": 2,
+								"duration": 20,
+								"show_particles": false,
+								"show_icon": false
+							}
+						]
+					},
+					{
+						"type": "minecraft:remove_effects",
+						"effects": "#matcha:harmful"
+					}
+				]
+			},
+			"minecraft:potion_contents": {
+				"potion": "minecraft:awkward",
+				"custom_effects": [
+					{
+						"id": "minecraft:fire_resistance",
+						"amplifier": 0,
+						"duration": 36000,
+						"show_particles": false,
+						"show_icon": true
+					}
+				]
+			},
+			"minecraft:use_remainder": {
+				"id": "minecraft:glass_bottle"
+			},
+			"minecraft:tooltip_display": {
+				"hidden_components": ["minecraft:potion_contents"]
+			},
+			"minecraft:max_stack_size": 64
+		}
+	},
+	{
+		"id": "glow_berry_boba",
+		"type": "item",
+		"tab": "foods",
+		"source": "data/matcha/recipe/food/brewing/glow_berry_boba.json",
+		"craftRemainder": "minecraft:glass_bottle",
+		"components": {
+			"minecraft:item_name": {
+				"translate": "item.matcha.glow_berry_boba"
+			},
+			"minecraft:lore": [
+				{
+					"translate": "effect.matcha.glowing",
+					"with": ["10:00"],
+					"color": "#eeea87",
+					"italic": false
+				},
+				{
+					"translate": "effect.matcha.aura",
+					"with": ["0:30"],
+					"color": "#0fffa3",
+					"italic": false
+				},
+				{
+					"translate": "effect.matcha.levitation_3",
+					"with": ["0:01"],
+					"color": "#ae6cbc",
+					"italic": false
+				},
+				{
+					"translate": "desc.matcha.cleanses_maleffect",
+					"color": "gray",
+					"italic": false
+				}
+			],
+			"!minecraft:food": {},
+			"minecraft:consumable": {
+				"consume_seconds": 0.8,
+				"animation": "drink",
+				"sound": "minecraft:entity.generic.drink",
+				"has_consume_particles": false,
+				"on_consume_effects": [
+					{
+						"type": "minecraft:apply_effects",
+						"effects": [
+							{
+								"id": "minecraft:regeneration",
+								"amplifier": 2,
+								"duration": 24,
+								"show_particles": false,
+								"show_icon": false
+							},
+							{
+								"id": "minecraft:levitation",
+								"amplifier": 2,
+								"duration": 20,
+								"show_particles": false,
+								"show_icon": false
+							}
+						]
+					},
+					{
+						"type": "minecraft:remove_effects",
+						"effects": "#matcha:harmful"
+					}
+				]
+			},
+			"minecraft:potion_contents": {
+				"potion": "minecraft:awkward",
+				"custom_effects": [
+					{
+						"id": "minecraft:glowing",
+						"amplifier": 0,
+						"duration": 12002,
+						"show_particles": false,
+						"show_icon": true
+					}
+				]
+			},
+			"minecraft:use_remainder": {
+				"id": "minecraft:glass_bottle"
+			},
+			"minecraft:tooltip_display": {
+				"hidden_components": ["minecraft:potion_contents"]
+			},
+			"minecraft:max_stack_size": 64
+		}
+	},
+	{
+		"id": "glow_berry_milk_tea",
+		"type": "item",
+		"tab": "foods",
+		"source": "data/matcha/recipe/food/brewing/glow_berry_milk_tea.json",
+		"craftRemainder": "minecraft:glass_bottle",
+		"components": {
+			"minecraft:item_name": {
+				"translate": "item.matcha.glow_berry_milk_tea"
+			},
+			"minecraft:lore": [
+				{
+					"translate": "effect.matcha.glowing",
+					"with": ["5:00"],
+					"color": "#eeea87",
+					"italic": false
+				},
+				{
+					"translate": "effect.matcha.aura",
+					"with": ["0:03"],
+					"color": "#0fffa3",
+					"italic": false
+				},
+				{
+					"translate": "desc.matcha.cleanses_maleffect",
+					"color": "gray",
+					"italic": false
+				}
+			],
+			"!minecraft:food": {},
+			"minecraft:consumable": {
+				"consume_seconds": 0.8,
+				"animation": "drink",
+				"sound": "minecraft:entity.generic.drink",
+				"has_consume_particles": false,
+				"on_consume_effects": [
+					{
+						"type": "minecraft:apply_effects",
+						"effects": [
+							{
+								"id": "minecraft:regeneration",
+								"amplifier": 2,
+								"duration": 24,
+								"show_particles": false,
+								"show_icon": false
+							}
+						]
+					},
+					{
+						"type": "minecraft:remove_effects",
+						"effects": "#matcha:harmful"
+					}
+				]
+			},
+			"minecraft:potion_contents": {
+				"potion": "minecraft:awkward",
+				"custom_effects": [
+					{
+						"id": "minecraft:glowing",
+						"amplifier": 0,
+						"duration": 6001,
+						"show_particles": false,
+						"show_icon": true
+					}
+				]
+			},
+			"minecraft:use_remainder": {
+				"id": "minecraft:glass_bottle"
+			},
+			"minecraft:tooltip_display": {
+				"hidden_components": ["minecraft:potion_contents"]
+			},
+			"minecraft:max_stack_size": 64
+		}
+	},
+	{
+		"id": "green_milk_tea",
+		"type": "item",
+		"tab": "foods",
+		"source": "data/matcha/recipe/food/brewing/green_milk_tea.json",
+		"craftRemainder": "minecraft:glass_bottle",
+		"components": {
+			"minecraft:item_name": {
+				"translate": "item.matcha.green_milk_tea"
+			},
+			"minecraft:lore": [
+				{
+					"translate": "effect.matcha.speed",
+					"with": ["6:00"],
+					"color": "#37cafb",
+					"italic": false
+				},
+				{
+					"translate": "desc.matcha.cleanses_maleffect",
+					"color": "gray",
+					"italic": false
+				}
+			],
+			"!minecraft:food": {},
+			"minecraft:consumable": {
+				"consume_seconds": 0.8,
+				"animation": "drink",
+				"sound": "minecraft:entity.generic.drink",
+				"has_consume_particles": false,
+				"on_consume_effects": [
+					{
+						"type": "minecraft:apply_effects",
+						"effects": [
+							{
+								"id": "minecraft:regeneration",
+								"amplifier": 2,
+								"duration": 24,
+								"show_particles": false,
+								"show_icon": false
+							}
+						]
+					},
+					{
+						"type": "minecraft:remove_effects",
+						"effects": "#matcha:harmful"
+					}
+				]
+			},
+			"minecraft:potion_contents": {
+				"potion": "minecraft:awkward",
+				"custom_effects": [
+					{
+						"id": "minecraft:speed",
+						"amplifier": 0,
+						"duration": 7201,
+						"show_particles": false,
+						"show_icon": true
+					}
+				]
+			},
+			"minecraft:use_remainder": {
+				"id": "minecraft:glass_bottle"
+			},
+			"minecraft:tooltip_display": {
+				"hidden_components": ["minecraft:potion_contents"]
+			},
+			"minecraft:max_stack_size": 64
+		}
+	},
+	{
+		"id": "green_tea",
+		"type": "item",
+		"tab": "foods",
+		"source": "data/matcha/recipe/food/brewing/green_tea.json",
+		"craftRemainder": "minecraft:glass_bottle",
+		"components": {
+			"minecraft:item_name": {
+				"translate": "item.matcha.green_tea"
+			},
+			"minecraft:lore": [
+				{
+					"translate": "effect.matcha.speed",
+					"with": ["2:00"],
+					"color": "#37cafb",
+					"italic": false
+				},
+				{
+					"translate": "desc.matcha.cleanses_maleffect",
+					"color": "gray",
+					"italic": false
+				}
+			],
+			"!minecraft:food": {},
+			"minecraft:consumable": {
+				"consume_seconds": 0.8,
+				"animation": "drink",
+				"sound": "minecraft:entity.generic.drink",
+				"has_consume_particles": false,
+				"on_consume_effects": [
+					{
+						"type": "minecraft:apply_effects",
+						"effects": [
+							{
+								"id": "minecraft:regeneration",
+								"amplifier": 2,
+								"duration": 12,
+								"show_particles": false,
+								"show_icon": false
+							}
+						]
+					},
+					{
+						"type": "minecraft:remove_effects",
+						"effects": "#matcha:harmful"
+					}
+				]
+			},
+			"minecraft:potion_contents": {
+				"potion": "minecraft:awkward",
+				"custom_effects": [
+					{
+						"id": "minecraft:speed",
+						"amplifier": 0,
+						"duration": 2400,
+						"show_particles": false,
+						"show_icon": true
+					}
+				]
+			},
+			"minecraft:use_remainder": {
+				"id": "minecraft:glass_bottle"
+			},
+			"minecraft:tooltip_display": {
+				"hidden_components": ["minecraft:potion_contents"]
+			},
+			"minecraft:max_stack_size": 64
+		}
+	},
+	{
+		"id": "green_tea_boba",
+		"type": "item",
+		"tab": "foods",
+		"source": "data/matcha/recipe/food/brewing/green_tea_boba.json",
+		"craftRemainder": "minecraft:glass_bottle",
+		"components": {
+			"minecraft:item_name": {
+				"translate": "item.matcha.green_tea_boba"
+			},
+			"minecraft:lore": [
+				{
+					"translate": "effect.matcha.speed",
+					"with": ["10:00"],
+					"color": "#37cafb",
+					"italic": false
+				},
+				{
+					"translate": "effect.matcha.levitation_3",
+					"with": ["0:01"],
+					"color": "#ae6cbc",
+					"italic": false
+				},
+				{
+					"translate": "desc.matcha.cleanses_maleffect",
+					"color": "gray",
+					"italic": false
+				}
+			],
+			"!minecraft:food": {},
+			"minecraft:consumable": {
+				"consume_seconds": 0.8,
+				"animation": "drink",
+				"sound": "minecraft:entity.generic.drink",
+				"has_consume_particles": false,
+				"on_consume_effects": [
+					{
+						"type": "minecraft:apply_effects",
+						"effects": [
+							{
+								"id": "minecraft:regeneration",
+								"amplifier": 2,
+								"duration": 24,
+								"show_particles": false,
+								"show_icon": false
+							},
+							{
+								"id": "minecraft:levitation",
+								"amplifier": 2,
+								"duration": 20,
+								"show_particles": false,
+								"show_icon": false
+							}
+						]
+					},
+					{
+						"type": "minecraft:remove_effects",
+						"effects": "#matcha:harmful"
+					}
+				]
+			},
+			"minecraft:potion_contents": {
+				"potion": "minecraft:awkward",
+				"custom_effects": [
+					{
+						"id": "minecraft:speed",
+						"amplifier": 0,
+						"duration": 12002,
+						"show_particles": false,
+						"show_icon": true
+					}
+				]
+			},
+			"minecraft:use_remainder": {
+				"id": "minecraft:glass_bottle"
+			},
+			"minecraft:tooltip_display": {
+				"hidden_components": ["minecraft:potion_contents"]
+			},
+			"minecraft:max_stack_size": 64
+		}
+	},
+	{
+		"id": "honey_boba",
+		"type": "item",
+		"tab": "foods",
+		"source": "data/matcha/recipe/food/brewing/honey_boba.json",
+		"craftRemainder": "minecraft:glass_bottle",
+		"components": {
+			"minecraft:item_name": {
+				"translate": "item.matcha.honey_boba"
+			},
+			"minecraft:lore": [
+				{
+					"translate": "effect.matcha.speed_3",
+					"with": ["15:00"],
+					"color": "#37cafb",
+					"italic": false
+				},
+				{
+					"translate": "effect.matcha.levitation_3",
+					"with": ["0:01"],
+					"color": "#ae6cbc",
+					"italic": false
+				},
+				{
+					"translate": "desc.matcha.cleanses_maleffect",
+					"color": "gray",
+					"italic": false
+				}
+			],
+			"!minecraft:food": {},
+			"minecraft:consumable": {
+				"consume_seconds": 0.8,
+				"animation": "drink",
+				"sound": "minecraft:entity.generic.drink",
+				"has_consume_particles": false,
+				"on_consume_effects": [
+					{
+						"type": "minecraft:apply_effects",
+						"effects": [
+							{
+								"id": "minecraft:regeneration",
+								"amplifier": 2,
+								"duration": 24,
+								"show_particles": false,
+								"show_icon": false
+							},
+							{
+								"id": "minecraft:levitation",
+								"amplifier": 2,
+								"duration": 20,
+								"show_particles": false,
+								"show_icon": false
+							}
+						]
+					},
+					{
+						"type": "minecraft:remove_effects",
+						"effects": "#matcha:harmful"
+					}
+				]
+			},
+			"minecraft:potion_contents": {
+				"potion": "minecraft:awkward",
+				"custom_effects": [
+					{
+						"id": "minecraft:speed",
+						"amplifier": 2,
+						"duration": 18000,
+						"show_particles": false,
+						"show_icon": true
+					}
+				]
+			},
+			"minecraft:use_remainder": {
+				"id": "minecraft:glass_bottle"
+			},
+			"minecraft:tooltip_display": {
+				"hidden_components": ["minecraft:potion_contents"]
+			},
+			"minecraft:max_stack_size": 64
+		}
+	},
+	{
+		"id": "honey_milk_tea",
+		"type": "item",
+		"tab": "foods",
+		"source": "data/matcha/recipe/food/brewing/honey_milk_tea.json",
+		"craftRemainder": "minecraft:glass_bottle",
+		"components": {
+			"minecraft:item_name": {
+				"translate": "item.matcha.honey_milk_tea"
+			},
+			"minecraft:lore": [
+				{
+					"translate": "effect.matcha.speed_2",
+					"with": ["10:00"],
+					"color": "#37cafb",
+					"italic": false
+				},
+				{
+					"translate": "desc.matcha.cleanses_maleffect",
+					"color": "gray",
+					"italic": false
+				}
+			],
+			"!minecraft:food": {},
+			"minecraft:consumable": {
+				"consume_seconds": 0.8,
+				"animation": "drink",
+				"sound": "minecraft:entity.generic.drink",
+				"has_consume_particles": false,
+				"on_consume_effects": [
+					{
+						"type": "minecraft:apply_effects",
+						"effects": [
+							{
+								"id": "minecraft:regeneration",
+								"amplifier": 2,
+								"duration": 24,
+								"show_particles": false,
+								"show_icon": false
+							}
+						]
+					},
+					{
+						"type": "minecraft:remove_effects",
+						"effects": "#matcha:harmful"
+					}
+				]
+			},
+			"minecraft:potion_contents": {
+				"potion": "minecraft:awkward",
+				"custom_effects": [
+					{
+						"id": "minecraft:speed",
+						"amplifier": 1,
+						"duration": 12001,
+						"show_particles": false,
+						"show_icon": true
+					}
+				]
+			},
+			"minecraft:use_remainder": {
+				"id": "minecraft:glass_bottle"
+			},
+			"minecraft:tooltip_display": {
+				"hidden_components": ["minecraft:potion_contents"]
+			},
+			"minecraft:max_stack_size": 64
+		}
+	},
+	{
+		"id": "iced_water",
+		"type": "item",
+		"tab": "foods",
+		"source": "data/matcha/recipe/food/brewing/iced_water.json",
+		"craftRemainder": "minecraft:glass_bottle",
+		"components": {
+			"minecraft:item_name": {
+				"translate": "item.matcha.iced_water"
+			},
+			"!minecraft:food": {},
+			"minecraft:consumable": {
+				"consume_seconds": 0.8,
+				"animation": "drink",
+				"sound": "minecraft:entity.generic.drink",
+				"has_consume_particles": false,
+				"on_consume_effects": []
+			},
+			"minecraft:potion_contents": {
+				"potion": "minecraft:awkward"
+			},
+			"minecraft:use_remainder": {
+				"id": "minecraft:glass_bottle"
+			},
+			"minecraft:tooltip_display": {
+				"hidden_components": ["minecraft:potion_contents"]
+			},
+			"minecraft:max_stack_size": 64
+		}
+	},
+	{
+		"id": "matcha_latte",
+		"type": "item",
+		"tab": "foods",
+		"source": "data/matcha/recipe/food/brewing/matcha_latte.json",
+		"craftRemainder": "minecraft:glass_bottle",
+		"components": {
+			"minecraft:item_name": {
+				"translate": "item.matcha.matcha_latte"
+			},
+			"minecraft:lore": [
+				{
+					"translate": "effect.matcha.speed",
+					"with": ["10:00"],
+					"color": "#37cafb",
+					"italic": false
+				},
+				{
+					"translate": "desc.matcha.cleanses_maleffect",
+					"color": "gray",
+					"italic": false
+				}
+			],
+			"!minecraft:food": {},
+			"minecraft:consumable": {
+				"consume_seconds": 0.8,
+				"animation": "drink",
+				"sound": "minecraft:entity.generic.drink",
+				"has_consume_particles": false,
+				"on_consume_effects": [
+					{
+						"type": "minecraft:apply_effects",
+						"effects": [
+							{
+								"id": "minecraft:regeneration",
+								"amplifier": 2,
+								"duration": 24,
+								"show_particles": false,
+								"show_icon": false
+							}
+						]
+					}
+				]
+			},
+			"minecraft:potion_contents": {
+				"potion": "minecraft:awkward",
+				"custom_effects": [
+					{
+						"id": "minecraft:speed",
+						"amplifier": 0,
+						"duration": 12001,
+						"show_particles": false,
+						"show_icon": false
+					}
+				]
+			},
+			"minecraft:use_remainder": {
+				"id": "minecraft:glass_bottle"
+			},
+			"minecraft:tooltip_display": {
+				"hidden_components": ["minecraft:potion_contents"]
+			},
+			"minecraft:max_stack_size": 64
+		}
+	},
+	{
+		"id": "matcha_tea",
+		"type": "item",
+		"tab": "foods",
+		"source": "data/matcha/recipe/food/brewing/matcha_tea.json",
+		"craftRemainder": "minecraft:glass_bottle",
+		"components": {
+			"minecraft:item_name": {
+				"translate": "item.matcha.matcha_tea"
+			},
+			"minecraft:lore": [
+				{
+					"translate": "effect.matcha.speed",
+					"with": ["5:00"],
+					"color": "#37cafb",
+					"italic": false
+				},
+				{
+					"translate": "desc.matcha.cleanses_maleffect",
+					"color": "gray",
+					"italic": false
+				}
+			],
+			"!minecraft:food": {},
+			"minecraft:consumable": {
+				"consume_seconds": 0.8,
+				"animation": "drink",
+				"sound": "minecraft:entity.generic.drink",
+				"has_consume_particles": false,
+				"on_consume_effects": [
+					{
+						"type": "minecraft:apply_effects",
+						"effects": [
+							{
+								"id": "minecraft:regeneration",
+								"amplifier": 2,
+								"duration": 12,
+								"show_particles": false,
+								"show_icon": false
+							}
+						]
+					},
+					{
+						"type": "minecraft:remove_effects",
+						"effects": "#matcha:harmful"
+					}
+				]
+			},
+			"minecraft:potion_contents": {
+				"potion": "minecraft:awkward",
+				"custom_effects": [
+					{
+						"id": "minecraft:speed",
+						"amplifier": 0,
+						"duration": 6000,
+						"show_particles": false,
+						"show_icon": true
+					}
+				]
+			},
+			"minecraft:use_remainder": {
+				"id": "minecraft:glass_bottle"
+			},
+			"minecraft:tooltip_display": {
+				"hidden_components": ["minecraft:potion_contents"]
+			},
+			"minecraft:max_stack_size": 64
+		}
+	},
+	{
+		"id": "putrid_iced_water",
+		"type": "lingering_potion",
+		"tab": "foods",
+		"source": "data/matcha/recipe/food/brewing/putrid_iced_water.json",
+		"craftRemainder": "minecraft:glass_bottle",
+		"components": {
+			"minecraft:potion_contents": {
+				"potion": "minecraft:awkward",
+				"custom_color": 8571363
+			},
+			"minecraft:tooltip_display": {
+				"hidden_components": ["minecraft:potion_contents"]
+			},
+			"minecraft:max_stack_size": 64,
+			"minecraft:item_name": {
+				"translate": "item.matcha.putrid_iced_water"
+			}
+		}
+	},
+	{
+		"id": "sparkling_iced_water",
+		"type": "splash_potion",
+		"tab": "foods",
+		"source": "data/matcha/recipe/food/brewing/sparkling_iced_water.json",
+		"craftRemainder": "minecraft:glass_bottle",
+		"components": {
+			"minecraft:potion_contents": {
+				"potion": "minecraft:awkward",
+				"custom_color": 8571363
+			},
+			"minecraft:tooltip_display": {
+				"hidden_components": ["minecraft:potion_contents"]
+			},
+			"minecraft:max_stack_size": 64,
+			"minecraft:item_name": {
+				"translate": "item.matcha.sparkling_iced_water"
+			}
+		}
+	},
+	{
+		"id": "sweet_berry_boba",
+		"type": "item",
+		"tab": "foods",
+		"source": "data/matcha/recipe/food/brewing/sweet_berry_boba.json",
+		"craftRemainder": "minecraft:glass_bottle",
+		"components": {
+			"minecraft:item_name": {
+				"translate": "item.matcha.sweet_berry_boba"
+			},
+			"minecraft:lore": [
+				{
+					"translate": "effect.matcha.health_boost_2",
+					"with": ["10:00"],
+					"color": "gray",
+					"italic": false
+				},
+				{
+					"translate": "effect.matcha.levitation_3",
+					"with": ["0:01"],
+					"color": "#ae6cbc",
+					"italic": false
+				},
+				{
+					"translate": "desc.matcha.cleanses_maleffect",
+					"color": "gray",
+					"italic": false
+				}
+			],
+			"!minecraft:food": {},
+			"minecraft:consumable": {
+				"consume_seconds": 0.8,
+				"animation": "drink",
+				"sound": "minecraft:entity.generic.drink",
+				"has_consume_particles": false,
+				"on_consume_effects": [
+					{
+						"type": "minecraft:apply_effects",
+						"effects": [
+							{
+								"id": "minecraft:regeneration",
+								"amplifier": 2,
+								"duration": 24,
+								"show_particles": false,
+								"show_icon": false
+							},
+							{
+								"id": "minecraft:levitation",
+								"amplifier": 2,
+								"duration": 20,
+								"show_particles": false,
+								"show_icon": false
+							}
+						]
+					},
+					{
+						"type": "minecraft:remove_effects",
+						"effects": "#matcha:harmful"
+					}
+				]
+			},
+			"minecraft:potion_contents": {
+				"potion": "minecraft:awkward",
+				"custom_effects": [
+					{
+						"id": "minecraft:health_boost",
+						"amplifier": 1,
+						"duration": 12002,
+						"show_particles": false,
+						"show_icon": true
+					}
+				]
+			},
+			"minecraft:use_remainder": {
+				"id": "minecraft:glass_bottle"
+			},
+			"minecraft:tooltip_display": {
+				"hidden_components": ["minecraft:potion_contents"]
+			},
+			"minecraft:max_stack_size": 64
+		}
+	},
+	{
+		"id": "sweet_berry_milk_tea",
+		"type": "item",
+		"tab": "foods",
+		"source": "data/matcha/recipe/food/brewing/sweet_berry_milk_tea.json",
+		"craftRemainder": "minecraft:glass_bottle",
+		"components": {
+			"minecraft:item_name": {
+				"translate": "item.matcha.sweet_berry_milk_tea"
+			},
+			"minecraft:lore": [
+				{
+					"translate": "effect.matcha.health_boost",
+					"with": ["8:00"],
+					"color": "gray",
+					"italic": false
+				},
+				{
+					"translate": "desc.matcha.cleanses_maleffect",
+					"color": "gray",
+					"italic": false
+				}
+			],
+			"!minecraft:food": {},
+			"minecraft:consumable": {
+				"consume_seconds": 0.8,
+				"animation": "drink",
+				"sound": "minecraft:entity.generic.drink",
+				"has_consume_particles": false,
+				"on_consume_effects": [
+					{
+						"type": "minecraft:apply_effects",
+						"effects": [
+							{
+								"id": "minecraft:regeneration",
+								"amplifier": 2,
+								"duration": 24,
+								"show_particles": false,
+								"show_icon": false
+							}
+						]
+					},
+					{
+						"type": "minecraft:remove_effects",
+						"effects": "#matcha:harmful"
+					}
+				]
+			},
+			"minecraft:potion_contents": {
+				"potion": "minecraft:awkward",
+				"custom_effects": [
+					{
+						"id": "minecraft:health_boost",
+						"amplifier": 0,
+						"duration": 9601,
+						"show_particles": false,
+						"show_icon": true
+					}
+				]
+			},
+			"minecraft:use_remainder": {
+				"id": "minecraft:glass_bottle"
+			},
+			"minecraft:tooltip_display": {
+				"hidden_components": ["minecraft:potion_contents"]
+			},
+			"minecraft:max_stack_size": 64
+		}
+	},
+	{
+		"id": "watermelon_boba",
+		"type": "item",
+		"tab": "foods",
+		"source": "data/matcha/recipe/food/brewing/watermelon_boba.json",
+		"craftRemainder": "minecraft:glass_bottle",
+		"components": {
+			"minecraft:item_name": {
+				"translate": "item.matcha.watermelon_boba"
+			},
+			"minecraft:lore": [
+				{
+					"translate": "effect.matcha.fire_resistance",
+					"with": ["10:00"],
+					"color": "gold",
+					"italic": false
+				},
+				{
+					"translate": "effect.matcha.levitation_3",
+					"with": ["0:01"],
+					"color": "#ae6cbc",
+					"italic": false
+				},
+				{
+					"translate": "desc.matcha.cleanses_maleffect",
+					"color": "gray",
+					"italic": false
+				}
+			],
+			"!minecraft:food": {},
+			"minecraft:consumable": {
+				"consume_seconds": 0.8,
+				"animation": "drink",
+				"sound": "minecraft:entity.generic.drink",
+				"has_consume_particles": false,
+				"on_consume_effects": [
+					{
+						"type": "minecraft:apply_effects",
+						"effects": [
+							{
+								"id": "minecraft:regeneration",
+								"amplifier": 2,
+								"duration": 24,
+								"show_particles": false,
+								"show_icon": false
+							},
+							{
+								"id": "minecraft:levitation",
+								"amplifier": 2,
+								"duration": 20,
+								"show_particles": false,
+								"show_icon": false
+							}
+						]
+					},
+					{
+						"type": "minecraft:remove_effects",
+						"effects": "#matcha:harmful"
+					}
+				]
+			},
+			"minecraft:potion_contents": {
+				"potion": "minecraft:awkward",
+				"custom_effects": [
+					{
+						"id": "minecraft:fire_resistance",
+						"amplifier": 0,
+						"duration": 12000,
+						"show_particles": false,
+						"show_icon": true
+					}
+				]
+			},
+			"minecraft:use_remainder": {
+				"id": "minecraft:glass_bottle"
+			},
+			"minecraft:tooltip_display": {
+				"hidden_components": ["minecraft:potion_contents"]
+			},
+			"minecraft:max_stack_size": 64
+		}
+	},
+	{
+		"id": "watermelon_milk_tea",
+		"type": "item",
+		"tab": "foods",
+		"source": "data/matcha/recipe/food/brewing/waternelon_milk_tea.json",
+		"craftRemainder": "minecraft:glass_bottle",
+		"components": {
+			"minecraft:item_name": {
+				"translate": "item.matcha.watermelon_milk_tea"
+			},
+			"minecraft:lore": [
+				{
+					"translate": "effect.matcha.fire_resistance",
+					"with": ["5:00"],
+					"color": "gold",
+					"italic": false
+				},
+				{
+					"translate": "desc.matcha.cleanses_maleffect",
+					"color": "gray",
+					"italic": false
+				}
+			],
+			"!minecraft:food": {},
+			"minecraft:consumable": {
+				"consume_seconds": 0.8,
+				"animation": "drink",
+				"sound": "minecraft:entity.generic.drink",
+				"has_consume_particles": false,
+				"on_consume_effects": [
+					{
+						"type": "minecraft:apply_effects",
+						"effects": [
+							{
+								"id": "minecraft:regeneration",
+								"amplifier": 2,
+								"duration": 24,
+								"show_particles": false,
+								"show_icon": false
+							}
+						]
+					},
+					{
+						"type": "minecraft:remove_effects",
+						"effects": "#matcha:harmful"
+					}
+				]
+			},
+			"minecraft:potion_contents": {
+				"potion": "minecraft:awkward",
+				"custom_effects": [
+					{
+						"id": "minecraft:fire_resistance",
+						"amplifier": 0,
+						"duration": 6000,
+						"show_particles": false,
+						"show_icon": true
+					}
+				]
+			},
+			"minecraft:use_remainder": {
+				"id": "minecraft:glass_bottle"
+			},
+			"minecraft:tooltip_display": {
+				"hidden_components": ["minecraft:potion_contents"]
+			},
+			"minecraft:max_stack_size": 64
 		}
 	}
 ]

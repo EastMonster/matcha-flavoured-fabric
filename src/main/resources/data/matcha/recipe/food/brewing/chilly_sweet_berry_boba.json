@@ -1,0 +1,26 @@
+{
+	"type": "matcha:brewing",
+	"input": {
+		"item": "matcha:sweet_berry_boba",
+		"potion_contents": {
+			"potions": "minecraft:awkward",
+			"effects": {
+				"contains": [
+					{
+						"minecraft:health_boost": {
+							"amplifier": 1,
+							"duration": 12002
+						}
+					}
+				]
+			}
+		}
+	},
+	"output": {
+		"id": "matcha:chilly_sweet_berry_boba",
+		"count": 1
+	},
+	"reagent": {
+		"item": "minecraft:ice"
+	}
+}

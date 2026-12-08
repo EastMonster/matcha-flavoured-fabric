@@ -1,0 +1,26 @@
+{
+	"type": "matcha:brewing",
+	"input": {
+		"item": "matcha:watermelon_milk_tea",
+		"potion_contents": {
+			"potions": "minecraft:awkward",
+			"effects": {
+				"contains": [
+					{
+						"minecraft:fire_resistance": {
+							"amplifier": 0,
+							"duration": 6000
+						}
+					}
+				]
+			}
+		}
+	},
+	"output": {
+		"id": "matcha:watermelon_boba",
+		"count": 1
+	},
+	"reagent": {
+		"item": "minecraft:popped_chorus_fruit"
+	}
+}

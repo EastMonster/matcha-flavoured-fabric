@@ -1,0 +1,26 @@
+{
+	"type": "matcha:brewing",
+	"input": {
+		"item": "matcha:honey_milk_tea",
+		"potion_contents": {
+			"potions": "minecraft:awkward",
+			"effects": {
+				"contains": [
+					{
+						"minecraft:speed": {
+							"amplifier": 1,
+							"duration": 12001
+						}
+					}
+				]
+			}
+		}
+	},
+	"output": {
+		"id": "matcha:honey_boba",
+		"count": 1
+	},
+	"reagent": {
+		"item": "minecraft:popped_chorus_fruit"
+	}
+}

@@ -1,0 +1,26 @@
+{
+	"type": "matcha:brewing",
+	"input": {
+		"item": "matcha:matcha_tea",
+		"potion_contents": {
+			"potions": "minecraft:awkward",
+			"effects": {
+				"contains": [
+					{
+						"minecraft:speed": {
+							"amplifier": 0,
+							"duration": 6000
+						}
+					}
+				]
+			}
+		}
+	},
+	"output": {
+		"id": "matcha:matcha_latte",
+		"count": 1
+	},
+	"reagent": {
+		"item": "matcha:milk_bottle"
+	}
+}

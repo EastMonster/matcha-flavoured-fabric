@@ -1,0 +1,26 @@
+{
+	"type": "matcha:brewing",
+	"input": {
+		"item": "matcha:glow_berry_tea",
+		"potion_contents": {
+			"potions": "minecraft:awkward",
+			"effects": {
+				"contains": [
+					{
+						"minecraft:glowing": {
+							"amplifier": 0,
+							"duration": 1200
+						}
+					}
+				]
+			}
+		}
+	},
+	"output": {
+		"id": "matcha:glow_berry_milk_tea",
+		"count": 1
+	},
+	"reagent": {
+		"item": "matcha:milk_bottle"
+	}
+}

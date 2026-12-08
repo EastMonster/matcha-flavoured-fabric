@@ -1,0 +1,26 @@
+{
+	"type": "matcha:brewing",
+	"input": {
+		"item": "matcha:watermelon_boba",
+		"potion_contents": {
+			"potions": "minecraft:awkward",
+			"effects": {
+				"contains": [
+					{
+						"minecraft:fire_resistance": {
+							"amplifier": 0,
+							"duration": 12000
+						}
+					}
+				]
+			}
+		}
+	},
+	"output": {
+		"id": "matcha:chilly_watermelon_boba",
+		"count": 1
+	},
+	"reagent": {
+		"item": "minecraft:ice"
+	}
+}
