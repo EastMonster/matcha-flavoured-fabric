@@ -2,13 +2,14 @@ package monster.east.matchaff.enchantment;
 
 import net.minecraft.core.Registry;
 import net.minecraft.core.particles.DustParticleOptions;
+import net.minecraft.resources.Identifier;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.item.enchantment.Enchantment;
 
 final class BloodrageEnchantment {
-	private static final net.minecraft.resources.Identifier BLOODRAGE = EnchantmentUtil.id("bloodrage");
+	private static final Identifier BLOODRAGE = EnchantmentUtil.id("bloodrage");
 
 	private BloodrageEnchantment() {
 	}

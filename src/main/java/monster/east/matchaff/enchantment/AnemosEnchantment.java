@@ -4,6 +4,7 @@ import net.fabricmc.fabric.api.attachment.v1.AttachmentRegistry;
 import net.fabricmc.fabric.api.attachment.v1.AttachmentType;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.Registries;
+import net.minecraft.resources.Identifier;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.entity.EntitySpawnReason;
 import net.minecraft.world.entity.EntityTypes;
@@ -13,14 +14,13 @@ import net.minecraft.world.item.enchantment.Enchantment;
 
 public final class AnemosEnchantment {
 	private static AttachmentType<Integer> READY_TICK;
-	private static final net.minecraft.resources.Identifier ANEMOS = EnchantmentUtil.id("anemos");
+	private static final Identifier ANEMOS = EnchantmentUtil.id("anemos");
 
 	private AnemosEnchantment() {
 	}
 
 	static void init() {
-		READY_TICK = AttachmentRegistry.create(
-				net.minecraft.resources.Identifier.fromNamespaceAndPath("matcha-flavoured", "anemos_ready_tick"));
+		READY_TICK = AttachmentRegistry.create(Identifier.fromNamespaceAndPath("matcha-flavoured", "anemos_ready_tick"));
 	}
 
 	public static void onHit(ServerPlayer player, ItemStack weapon) {

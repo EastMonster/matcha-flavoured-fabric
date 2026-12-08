@@ -56,7 +56,7 @@ public final class MatchaFlavouredClient implements ClientModInitializer {
 				}));
 		ClientTickEvents.END_CLIENT_TICK.register(MatchaFlavouredClient::tickCloudTime);
 		ClientTickEvents.END_CLIENT_TICK.register(DolabraVisuals::tick);
-		if (FabricLoader.getInstance().isModLoaded(TrinketsCompat.MOD_ID)) {
+		if (FabricLoader.getInstance().isModLoaded("trinkets_updated")) {
 			TrinketsCompatClient.init(lorePhase);
 			ResourceLoader.registerBuiltinPack(
 					Identifier.parse(TRINKETS_MATCHA_PACK),

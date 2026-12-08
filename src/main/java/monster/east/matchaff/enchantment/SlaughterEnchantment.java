@@ -2,6 +2,7 @@ package monster.east.matchaff.enchantment;
 
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.Registries;
+import net.minecraft.resources.Identifier;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.tags.TagKey;
 import net.minecraft.world.effect.MobEffectInstance;
@@ -11,7 +12,7 @@ import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.item.enchantment.Enchantment;
 
 final class SlaughterEnchantment {
-	private static final net.minecraft.resources.Identifier SLAUGHTER = EnchantmentUtil.id("slaughter");
+	private static final Identifier SLAUGHTER = EnchantmentUtil.id("slaughter");
 	private static final TagKey<EntityType<?>> LIVESTOCK = TagKey.create(
 			Registries.ENTITY_TYPE, EnchantmentUtil.id("livestock")
 	);

@@ -3,6 +3,7 @@ package monster.east.matchaff.enchantment;
 import monster.east.matchaff.mechanic.EffectsMechanics;
 
 import net.minecraft.core.Registry;
+import net.minecraft.resources.Identifier;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.effect.MobEffectInstance;
@@ -13,7 +14,7 @@ import net.minecraft.world.item.enchantment.Enchantment;
 import java.util.List;
 
 final class RegenerationEnchantment {
-	private static final net.minecraft.resources.Identifier REGENERATION = EnchantmentUtil.id("regeneration");
+	private static final Identifier REGENERATION = EnchantmentUtil.id("regeneration");
 
 	private RegenerationEnchantment() {
 	}

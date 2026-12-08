@@ -7,6 +7,7 @@ import eu.pb4.trinkets.api.component.TrinketEquippable;
 import eu.pb4.trinkets.api.event.TrinketEquipmentAttributeModifiersCallback;
 import monster.east.matchaff.enchantment.EnchantmentMechanics;
 import net.fabricmc.fabric.api.item.v1.DefaultItemComponentEvents;
+import net.fabricmc.loader.api.FabricLoader;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
@@ -25,7 +26,6 @@ import java.util.List;
 import java.util.Objects;
 
 public final class TrinketsCompat {
-	public static final String MOD_ID = "trinkets_updated";
 	public static final List<String> EARRING_IDS = List.of(
 			"amber_earrings", "opal_earrings", "topaz_earrings",
 			"diamond_earrings", "amethyst_earrings", "lapis_earrings"
@@ -39,6 +39,9 @@ public final class TrinketsCompat {
 	}
 
 	public static void init() {
+		if (!FabricLoader.getInstance().isModLoaded("trinkets_updated")) {
+			return;
+		}
 		DefaultItemComponentEvents.MODIFY.register(context -> {
 			for (String id : EARRING_IDS) {
 				Item item = Objects.requireNonNull(BuiltInRegistries.ITEM.getValue(

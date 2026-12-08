@@ -6,6 +6,7 @@ import net.fabricmc.fabric.api.attachment.v1.AttachmentRegistry;
 import net.fabricmc.fabric.api.attachment.v1.AttachmentType;
 import net.minecraft.core.Registry;
 import net.minecraft.core.particles.ParticleTypes;
+import net.minecraft.resources.Identifier;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
@@ -15,7 +16,7 @@ import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.item.enchantment.Enchantment;
 
 final class ZephyrEnchantment {
-	private static final net.minecraft.resources.Identifier ZEPHYR = EnchantmentUtil.id("zephyr");
+	private static final Identifier ZEPHYR = EnchantmentUtil.id("zephyr");
 	private static final AttachmentType<Integer> TICKS = AttachmentRegistry.create(
 			net.minecraft.resources.Identifier.fromNamespaceAndPath("matcha-flavoured", "zephyr_ticks")
 	);

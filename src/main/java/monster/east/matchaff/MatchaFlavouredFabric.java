@@ -14,7 +14,6 @@ import monster.east.matchaff.item.*;
 import monster.east.matchaff.mechanic.*;
 import monster.east.matchaff.network.SleepFastForwardPayload;
 import net.fabricmc.api.ModInitializer;
-import net.fabricmc.loader.api.FabricLoader;
 import net.fabricmc.fabric.api.item.v1.DefaultItemComponentEvents;
 import net.fabricmc.fabric.api.registry.VillagerInteractionRegistries;
 import net.minecraft.core.Holder;
@@ -55,6 +54,7 @@ import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
+import java.util.Map;
 import java.util.Objects;
 
 public final class MatchaFlavouredFabric implements ModInitializer {
@@ -101,9 +101,7 @@ public final class MatchaFlavouredFabric implements ModInitializer {
 		EnderscapeCompat.init();
 		PlayerMechanics.init();
 		EnchantmentMechanics.init();
-		if (FabricLoader.getInstance().isModLoaded(TrinketsCompat.MOD_ID)) {
-			TrinketsCompat.init();
-		}
+		TrinketsCompat.init();
 		EffectsMechanics.init();
 		GameplayMechanics.init();
 		FishingStatsMechanics.init();
@@ -115,18 +113,21 @@ public final class MatchaFlavouredFabric implements ModInitializer {
 
 	private static void registerItemsAndCreativeTabs() {
 		List<Item> items = new ArrayList<>(SIMPLE_ITEMS.stream().map(MatchaFlavouredFabric::register).toList());
-		Item tomatoSeed = TomatoCropBlock.register();
 		List<Item> foods = registerFoods();
-		VillagerInteractionRegistries.registerCompostable(tomatoSeed);
 		List<EquipmentRegistrar.EquipmentItem> equipment = EquipmentRegistrar.registerAll();
 		List<SimpleItemRegistrar.BatchItem> batchItems = SimpleItemRegistrar.registerAll();
+		
+		Item tomatoSeed = TomatoCropBlock.register();
+		VillagerInteractionRegistries.registerCompostable(tomatoSeed);
+		
 		List<CreativeOrder.Entry> creativeItems = new ArrayList<>();
+		items.forEach(item -> creativeItems.add(new CreativeOrder.Entry(item, CreativeModeTabs.INGREDIENTS)));
+		foods.forEach(item -> creativeItems.add(new CreativeOrder.Entry(item, CreativeModeTabs.FOOD_AND_DRINKS)));
 		equipment.forEach(entry -> creativeItems.add(new CreativeOrder.Entry(entry.item(), entry.tab())));
 		batchItems.stream().filter(entry -> !entry.hidden())
 				.forEach(entry -> creativeItems.add(new CreativeOrder.Entry(entry.item(), entry.tab())));
-		foods.forEach(item -> creativeItems.add(new CreativeOrder.Entry(item, CreativeModeTabs.FOOD_AND_DRINKS)));
 		creativeItems.add(new CreativeOrder.Entry(tomatoSeed, CreativeModeTabs.INGREDIENTS));
-		items.forEach(item -> creativeItems.add(new CreativeOrder.Entry(item, CreativeModeTabs.INGREDIENTS)));
+		
 		CreativeOrder.register(creativeItems);
 		CreativeOrder.registerVanillaOverrides();
 	}
@@ -300,7 +301,7 @@ public final class MatchaFlavouredFabric implements ModInitializer {
 			String id, int nutrition, float saturation, boolean alwaysEdible,
 			Float consumeSeconds, String animation, String sound, Boolean particles,
 			String remainder, String craftRemainder, Integer maxStackSize, Integer villagerFoodNutrition, JsonElement lore,
-			List<ConsumeEffectDefinition> effects, java.util.Map<String, JsonElement> components, JsonElement customData
+			List<ConsumeEffectDefinition> effects, Map<String, JsonElement> components, JsonElement customData
 	) {}
 
 	private record ConsumeEffectDefinition(
