@@ -1,0 +1,26 @@
+{
+	"type": "matcha:brewing",
+	"input": {
+		"item": "matcha:honey_boba",
+		"potion_contents": {
+			"potions": "minecraft:awkward",
+			"effects": {
+				"contains": [
+					{
+						"minecraft:speed": {
+							"amplifier": 2,
+							"duration": 18000
+						}
+					}
+				]
+			}
+		}
+	},
+	"output": {
+		"id": "matcha:chilly_honey_boba",
+		"count": 1
+	},
+	"reagent": {
+		"item": "minecraft:ice"
+	}
+}

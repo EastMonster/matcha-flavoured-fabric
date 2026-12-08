@@ -1,0 +1,26 @@
+{
+	"type": "matcha:brewing",
+	"input": {
+		"item": "matcha:green_tea_boba",
+		"potion_contents": {
+			"potions": "minecraft:awkward",
+			"effects": {
+				"contains": [
+					{
+						"minecraft:speed": {
+							"amplifier": 0,
+							"duration": 12002
+						}
+					}
+				]
+			}
+		}
+	},
+	"output": {
+		"id": "matcha:chilly_green_tea_boba",
+		"count": 1
+	},
+	"reagent": {
+		"item": "minecraft:ice"
+	}
+}
