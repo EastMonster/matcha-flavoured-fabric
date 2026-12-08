@@ -58,7 +58,7 @@ import java.util.Objects;
 public final class SimpleItemRegistrar {
 	private static final Logger LOGGER = LoggerFactory.getLogger("matcha");
 	private static final List<String> RESOURCES = List.of(
-			"/matcha/fish.json", "/matcha/simple_items.json", "/matcha/blessings.json", "/matcha/behavior_music.json"
+			"/matcha/fish.json", "/matcha/simple_items.json", "/matcha/drinks.json", "/matcha/blessings.json", "/matcha/behavior_music.json"
 	);
 
 	private SimpleItemRegistrar() {
