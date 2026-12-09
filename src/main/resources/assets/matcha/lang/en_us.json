@@ -595,6 +595,7 @@
 	"item.matcha.fertilised_egg": "Fertilized Egg",
 	"item.matcha.lava_kit": "Geothermal Bundle",
 	"item.matcha.tinder": "Tinder",
+	"item.matcha.lighter": "Lighter",
 	"item.matcha.amber_earrings": "Amber Earrings",
 	"item.matcha.amethyst_earrings": "Amethyst Earrings",
 	"item.matcha.diamond_earrings": "Diamond Earrings",
@@ -604,6 +605,7 @@
 	"item.matcha.nazar": "Nazar",
 	"item.matcha.pith": "Pith",
 	"item.matcha.raw_diamond": "Raw Diamond",
+	"item.matcha.raw_diamond_shard": "Raw Diamond Shard",
 	"item.matcha.raw_silver_nugget": "Raw Silver Nugget",
 	"item.matcha.shakudo": "Shakudo Alloy",
 	"item.matcha.hepatizon": "Hepatizon Alloy",
@@ -1248,5 +1250,7 @@
 	"item.matcha.sweet_berry_milk_tea": "Sweet Berry Milk Tea",
 	"item.matcha.watermelon_boba": "Watermelon Boba",
 	"item.matcha.watermelon_milk_tea": "Watermelon Milk Tea",
-	"effect.matcha.health_boost_3": " (%s)"
+	"effect.matcha.health_boost_3": " (%s)",
+	"desc.matcha.jump_strength_attribute": " %s",
+	"item.matcha.reinforced_saddle": "Reinforced Saddle"
 }

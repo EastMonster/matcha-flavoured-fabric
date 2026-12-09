@@ -1,0 +1,29 @@
+{
+	"layers": {
+		"nautilus_saddle": [
+			{
+				"texture": "minecraft:saddle"
+			}
+		],
+		"pig_saddle": [
+			{
+				"texture": "minecraft:saddle"
+			}
+		],
+		"horse_saddle": [
+			{
+				"texture": "minecraft:saddle"
+			}
+		],
+		"donkey_saddle": [
+			{
+				"texture": "minecraft:saddle"
+			}
+		],
+		"mule_saddle": [
+			{
+				"texture": "minecraft:saddle"
+			}
+		]
+	}
+}

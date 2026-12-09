@@ -18,6 +18,13 @@
 		"components": {}
 	},
 	{
+		"id": "raw_diamond_shard",
+		"type": "item",
+		"tab": "ingredients",
+		"source": "data/matcha/loot_table/materials/raw_diamond_shard.json",
+		"components": {}
+	},
+	{
 		"id": "anglers_almanac",
 		"type": "item",
 		"tab": "tools",
@@ -473,6 +480,53 @@
 					"italic": false
 				}
 			]
+		}
+	},
+	{
+		"id": "lighter",
+		"type": "flint_and_steel",
+		"tab": "tools",
+		"source": "data/matcha/loot_table/equipment/misc/lighter.json",
+		"carrier": "minecraft:flint_and_steel",
+		"components": {
+			"minecraft:unbreakable": {}
+		}
+	},
+	{
+		"id": "reinforced_saddle",
+		"type": "item",
+		"tab": "tools",
+		"carrier": "minecraft:saddle",
+		"components": {
+			"minecraft:equippable": {
+				"slot": "saddle",
+				"asset_id": "matcha:reinforced_saddle",
+				"equip_sound": "minecraft:entity.horse.saddle",
+				"allowed_entities": "#minecraft:can_equip_saddle",
+				"equip_on_interact": true,
+				"can_be_sheared": true,
+				"shearing_sound": "minecraft:item.saddle.unequip"
+			},
+			"minecraft:attribute_modifiers": [
+				{
+					"type": "minecraft:armor",
+					"id": "armor.body",
+					"amount": 1,
+					"operation": "add_value",
+					"slot": "saddle"
+				}
+			],
+			"minecraft:lore": [
+				{
+					"translate": "desc.matcha.armour",
+					"with": ["1"],
+					"color": "dark_green",
+					"italic": false
+				}
+			],
+			"minecraft:tooltip_display": {
+				"hidden_components": ["minecraft:attribute_modifiers"]
+			}
 		}
 	},
 	{

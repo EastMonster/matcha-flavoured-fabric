@@ -7,12 +7,17 @@
 				{
 					"type": "minecraft:loot_table",
 					"value": "matcha:equipment/compass/copper",
-					"weight": 6
+					"weight": 15
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:compass",
+					"weight": 9
 				},
 				{
 					"type": "minecraft:loot_table",
 					"value": "matcha:equipment/compass/gold",
-					"weight": 3
+					"weight": 6
 				},
 				{
 					"type": "minecraft:loot_table",

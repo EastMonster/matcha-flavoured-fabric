@@ -47,6 +47,7 @@ final class ItemTooltipHandler {
 		new AttributeLore(Attributes.MOVEMENT_SPEED, "desc.matcha.speed_attribute", 0.1, false, true),
 		new AttributeLore(Attributes.ENTITY_INTERACTION_RANGE, "desc.matcha.entity_interaction_range", 3.0, false, false),
 		new AttributeLore(Attributes.SAFE_FALL_DISTANCE, "desc.matcha.fall_height_attribute", 3.0, false, false),
+		new AttributeLore(Attributes.JUMP_STRENGTH, "desc.matcha.jump_strength_attribute", 0.42, false, false),
 		new AttributeLore(Attributes.KNOCKBACK_RESISTANCE, "desc.matcha.knockback_resistance", 0.0, false, false),
 		new AttributeLore(Attributes.STEP_HEIGHT, "desc.matcha.step_height", 0.6, false, false)
 	);

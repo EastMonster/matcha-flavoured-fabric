@@ -48,6 +48,8 @@
 			"bloodrage_hatchet",
 			"archaeologists_brush",
 			"tinder",
+			"lighter",
+			"reinforced_saddle",
 			"amnestic",
 			"bedrock_buster",
 			"crook"
@@ -440,7 +442,15 @@
 			"trim_colour_shakudo",
 			"trim_colour_steel"
 		],
-		"gems": ["amber", "opal", "ruby", "topaz", "raw_diamond", "pith"],
+		"gems": [
+			"amber",
+			"opal",
+			"ruby",
+			"topaz",
+			"raw_diamond_shard",
+			"raw_diamond",
+			"pith"
+		],
 		"estus": ["raw_estus", "stabilized_estus"],
 		"animal_materials": [
 			"fish_bones",
