@@ -1,0 +1,50 @@
+{
+	"type": "minecraft:chest",
+	"pools": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:equipment/horse_armour/copper",
+					"weight": 10,
+					"quality": -2
+				},
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:equipment/horse_armour/gold",
+					"weight": 8,
+					"quality": -1
+				},
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:equipment/horse_armour/iron",
+					"weight": 17,
+					"quality": -1
+				},
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:equipment/horse_armour/diamond",
+					"weight": 2,
+					"quality": 1
+				},
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:equipment/saddle/reinforced_jump_strength",
+					"weight": 8
+				},
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:equipment/saddle/reinforced_movement_speed",
+					"weight": 8
+				},
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:equipment/saddle/reinforced_step_height",
+					"weight": 8
+				}
+			]
+		}
+	],
+	"random_sequence": "matcha:chests/uncommon/horse_items"
+}

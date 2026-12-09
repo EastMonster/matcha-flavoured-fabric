@@ -1,0 +1,18 @@
+{
+	"parent": "minecraft:recipes/root",
+	"criteria": {
+		"has_primary_material": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "matcha:raw_diamond"
+					}
+				]
+			}
+		}
+	},
+	"rewards": {
+		"recipes": ["matcha:crafting/raw_diamond_shard"]
+	}
+}

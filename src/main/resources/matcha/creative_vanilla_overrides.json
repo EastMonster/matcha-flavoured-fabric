@@ -55,6 +55,11 @@
 		"tab": "combat"
 	},
 	{
+		"id": "minecraft:leather_horse_armor",
+		"source": "data/matcha/recipe/crafting/leather_horse_armor.json",
+		"tab": "combat"
+	},
+	{
 		"id": "minecraft:copper_pickaxe",
 		"source": "data/matcha/recipe/crafting/copper_pickaxe.json",
 		"tab": "tools"

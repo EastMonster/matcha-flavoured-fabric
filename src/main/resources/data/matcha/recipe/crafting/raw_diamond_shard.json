@@ -1,0 +1,9 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"group": "raw_diamond_shard",
+	"ingredients": ["matcha:raw_diamond"],
+	"result": {
+		"id": "matcha:raw_diamond_shard",
+		"count": 9
+	}
+}
