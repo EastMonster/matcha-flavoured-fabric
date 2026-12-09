@@ -31,7 +31,8 @@
 		"matcha:steel_boots",
 		"matcha:steel_chestplate",
 		"matcha:steel_helmet",
-		"matcha:steel_leggings"
+		"matcha:steel_leggings",
+		"minecraft:minecart"
 	],
 	"result": {
 		"id": "minecraft:iron_ingot"

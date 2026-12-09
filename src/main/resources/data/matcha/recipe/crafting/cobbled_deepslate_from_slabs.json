@@ -1,11 +1,11 @@
 {
-	"type": "minecraft:crafting_shapeless",
+	"type": "minecraft:crafting_shaped",
 	"group": "cobbled_deepslate",
 	"category": "building",
-	"ingredients": [
-		"minecraft:cobbled_deepslate_slab",
-		"minecraft:cobbled_deepslate_slab"
-	],
+	"key": {
+		"#": "minecraft:cobbled_deepslate_slab"
+	},
+	"pattern": ["#", "#"],
 	"result": {
 		"id": "minecraft:cobbled_deepslate",
 		"count": 1

@@ -49,6 +49,7 @@ final class CarrierDefaults {
 			case "minecraft:rotten_flesh" -> properties.food(Foods.ROTTEN_FLESH, Consumables.ROTTEN_FLESH);
 
 			case "minecraft:wooden_sword" -> properties.sword(ToolMaterial.WOOD, 3.0F, -2.4F);
+			case "minecraft:copper_sword" -> properties.sword(ToolMaterial.COPPER, 3.0F, -2.4F);
 			case "minecraft:stone_sword" -> properties.sword(ToolMaterial.STONE, 3.0F, -2.4F);
 			case "minecraft:netherite_sword" -> properties.sword(ToolMaterial.NETHERITE, 3.0F, -2.4F).fireResistant();
 
@@ -64,11 +65,16 @@ final class CarrierDefaults {
 			case "minecraft:diamond_hoe" -> properties.hoe(ToolMaterial.DIAMOND, -3.0F, 0.0F);
 			case "minecraft:netherite_hoe" -> properties.hoe(ToolMaterial.NETHERITE, -4.0F, 0.0F).fireResistant();
 
+			case "minecraft:copper_pickaxe" -> properties.pickaxe(ToolMaterial.COPPER, 1.0F, -2.8F);
 			case "minecraft:stone_pickaxe" -> properties.pickaxe(ToolMaterial.STONE, 1.0F, -2.8F);
 			case "minecraft:netherite_pickaxe" -> properties.pickaxe(ToolMaterial.NETHERITE, 1.0F, -2.8F).fireResistant();
+			case "minecraft:copper_shovel" -> properties.shovel(ToolMaterial.COPPER, 1.5F, -3.0F);
 			case "minecraft:stone_shovel" -> properties.shovel(ToolMaterial.STONE, 1.5F, -3.0F);
 			case "minecraft:iron_shovel" -> properties.shovel(ToolMaterial.IRON, 1.5F, -3.0F);
 			case "minecraft:netherite_shovel" -> properties.shovel(ToolMaterial.NETHERITE, 1.5F, -3.0F).fireResistant();
+			case "minecraft:copper_spear" -> properties.spear(
+					ToolMaterial.COPPER, 0.85F, 0.82F, 0.65F, 4.0F, 12.0F, 8.25F, 5.1F, 12.5F, 4.6F
+			);
 			case "minecraft:stone_spear" -> properties.spear(
 					ToolMaterial.STONE, 0.75F, 0.82F, 0.7F, 4.5F, 13.0F, 9.0F, 5.1F, 13.75F, 4.6F
 			);

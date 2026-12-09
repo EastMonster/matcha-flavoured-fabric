@@ -11,7 +11,7 @@
 								"terms": [
 									{
 										"predicate": {
-											"items": "minecraft:shears"
+											"items": "#matcha:leaf_mineable"
 										},
 										"type": "minecraft:match_tool"
 									},
@@ -58,7 +58,7 @@
 					"terms": [
 						{
 							"predicate": {
-								"items": "minecraft:shears"
+								"items": "#matcha:leaf_mineable"
 							},
 							"type": "minecraft:match_tool"
 						},
@@ -101,7 +101,7 @@
 					"terms": [
 						{
 							"predicate": {
-								"items": "minecraft:shears"
+								"items": "#matcha:leaf_mineable"
 							},
 							"type": "minecraft:match_tool"
 						},

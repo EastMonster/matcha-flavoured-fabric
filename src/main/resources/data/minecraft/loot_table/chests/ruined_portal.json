@@ -104,6 +104,11 @@
 							"type": "minecraft:set_count"
 						}
 					]
+				},
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:misc/warding_stone",
+					"weight": 1
 				}
 			],
 			"rolls": 1

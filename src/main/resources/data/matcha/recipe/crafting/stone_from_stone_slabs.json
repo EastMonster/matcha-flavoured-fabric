@@ -1,13 +1,13 @@
 {
-  "type": "minecraft:crafting_shapeless",
-  "group": "stone",
-  "category": "building",
-  "ingredients": [
-    "minecraft:stone_slab",
-    "minecraft:stone_slab"
-  ],
-  "result": {
-    "count": 1,
-    "id": "minecraft:stone"
-  }
+	"type": "minecraft:crafting_shaped",
+	"group": "stone",
+	"category": "building",
+	"key": {
+		"#": "minecraft:stone_slab"
+	},
+	"pattern": ["#", "#"],
+	"result": {
+		"count": 1,
+		"id": "minecraft:stone"
+	}
 }
