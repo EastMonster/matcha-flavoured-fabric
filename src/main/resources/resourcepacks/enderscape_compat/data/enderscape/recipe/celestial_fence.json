@@ -1,0 +1,13 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"group": "wooden_fence",
+	"key": {
+		"#": "minecraft:stick",
+		"W": "enderscape:celestial_planks"
+	},
+	"pattern": ["W#", "W#"],
+	"result": {
+		"count": 4,
+		"id": "enderscape:celestial_fence"
+	}
+}

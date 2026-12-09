@@ -1,0 +1,14 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "redstone",
+	"group": "wooden_fence_gate",
+	"key": {
+		"#": "minecraft:stick",
+		"W": "enderscape:veiled_planks"
+	},
+	"pattern": ["#W", "W#"],
+	"result": {
+		"id": "enderscape:veiled_fence_gate",
+		"count": 1
+	}
+}

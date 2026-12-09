@@ -1,0 +1,13 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"group": "planks",
+	"category": "building",
+	"key": {
+		"#": "enderscape:veiled_slab"
+	},
+	"pattern": ["#", "#"],
+	"result": {
+		"count": 1,
+		"id": "enderscape:veiled_planks"
+	}
+}

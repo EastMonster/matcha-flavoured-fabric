@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "redstone",
+	"group": "wooden_pressure_plate",
+	"key": {
+		"#": "enderscape:veiled_slab"
+	},
+	"pattern": ["##"],
+	"result": {
+		"id": "enderscape:veiled_pressure_plate"
+	}
+}

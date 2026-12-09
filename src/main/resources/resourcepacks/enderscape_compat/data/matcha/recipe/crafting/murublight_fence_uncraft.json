@@ -1,0 +1,10 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"group": "planks",
+	"category": "building",
+	"ingredients": ["enderscape:murublight_fence", "enderscape:murublight_fence"],
+	"result": {
+		"count": 1,
+		"id": "enderscape:murublight_planks"
+	}
+}

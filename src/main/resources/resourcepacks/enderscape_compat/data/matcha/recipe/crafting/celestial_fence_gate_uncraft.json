@@ -1,0 +1,10 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"group": "planks",
+	"category": "building",
+	"ingredients": ["enderscape:celestial_fence_gate"],
+	"result": {
+		"count": 1,
+		"id": "enderscape:celestial_planks"
+	}
+}

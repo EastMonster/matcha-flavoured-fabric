@@ -1,0 +1,13 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"group": "planks",
+	"category": "building",
+	"key": {
+		"#": "enderscape:murublight_slab"
+	},
+	"pattern": ["#", "#"],
+	"result": {
+		"count": 1,
+		"id": "enderscape:murublight_planks"
+	}
+}

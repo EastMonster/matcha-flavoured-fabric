@@ -1,0 +1,19 @@
+{
+	"parent": "minecraft:recipes/root",
+	"criteria": {
+		"has_material": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "enderscape:murublight_slab"
+					}
+				]
+			}
+		}
+	},
+	"requirements": [["has_material"]],
+	"rewards": {
+		"recipes": ["matcha:crafting/murublight_slab_uncraft"]
+	}
+}

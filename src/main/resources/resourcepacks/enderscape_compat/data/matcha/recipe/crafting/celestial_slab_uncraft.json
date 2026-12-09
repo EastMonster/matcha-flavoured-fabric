@@ -1,0 +1,13 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"group": "planks",
+	"category": "building",
+	"key": {
+		"#": "enderscape:celestial_slab"
+	},
+	"pattern": ["#", "#"],
+	"result": {
+		"count": 1,
+		"id": "enderscape:celestial_planks"
+	}
+}

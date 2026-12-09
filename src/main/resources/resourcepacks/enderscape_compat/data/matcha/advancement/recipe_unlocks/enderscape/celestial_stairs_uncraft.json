@@ -1,0 +1,19 @@
+{
+	"parent": "minecraft:recipes/root",
+	"criteria": {
+		"has_material": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "enderscape:celestial_stairs"
+					}
+				]
+			}
+		}
+	},
+	"requirements": [["has_material"]],
+	"rewards": {
+		"recipes": ["matcha:crafting/celestial_stairs_uncraft"]
+	}
+}
