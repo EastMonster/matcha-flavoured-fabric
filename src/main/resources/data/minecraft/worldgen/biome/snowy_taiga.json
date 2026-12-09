@@ -15,8 +15,8 @@
 			]
 		},
 		"minecraft:gameplay/natural_mob_spawns": {
-			"modifier": "overlay",
 			"argument": {
+				"spawn_costs": {},
 				"spawns_by_category": {
 					"ambient": [
 						{
@@ -25,7 +25,6 @@
 							"weight": 10
 						}
 					],
-					"axolotls": [],
 					"creature": [
 						{
 							"type": "minecraft:sheep",
@@ -56,8 +55,8 @@
 							"type": "minecraft:rabbit",
 							"count": {
 								"type": "minecraft:uniform",
-								"min_inclusive": 2,
-								"max_inclusive": 3
+								"max_inclusive": 3,
+								"min_inclusive": 2
 							},
 							"weight": 4
 						},
@@ -65,13 +64,12 @@
 							"type": "minecraft:fox",
 							"count": {
 								"type": "minecraft:uniform",
-								"min_inclusive": 2,
-								"max_inclusive": 4
+								"max_inclusive": 4,
+								"min_inclusive": 2
 							},
 							"weight": 8
 						}
 					],
-					"misc": [],
 					"monster": [
 						{
 							"type": "minecraft:spider",
@@ -81,16 +79,7 @@
 						{
 							"type": "minecraft:zombie",
 							"count": 4,
-							"weight": 100
-						},
-						{
-							"type": "minecraft:husk",
-							"count": {
-								"type": "minecraft:uniform",
-								"min_inclusive": 1,
-								"max_inclusive": 2
-							},
-							"weight": 75
+							"weight": 95
 						},
 						{
 							"type": "minecraft:zombie_villager",
@@ -116,8 +105,8 @@
 							"type": "minecraft:enderman",
 							"count": {
 								"type": "minecraft:uniform",
-								"min_inclusive": 1,
-								"max_inclusive": 4
+								"max_inclusive": 4,
+								"min_inclusive": 1
 							},
 							"weight": 10
 						},
@@ -132,17 +121,15 @@
 							"type": "minecraft:glow_squid",
 							"count": {
 								"type": "minecraft:uniform",
-								"min_inclusive": 4,
-								"max_inclusive": 6
+								"max_inclusive": 6,
+								"min_inclusive": 4
 							},
 							"weight": 10
 						}
-					],
-					"water_ambient": [],
-					"water_creature": []
-				},
-				"spawn_costs": {}
-			}
+					]
+				}
+			},
+			"modifier": "overlay"
 		}
 	},
 	"carvers": [

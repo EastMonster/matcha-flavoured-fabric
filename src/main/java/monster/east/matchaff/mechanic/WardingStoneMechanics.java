@@ -83,10 +83,14 @@ final class WardingStoneMechanics {
 
 			// Heal friendly villagers nearby.
 			if (effectsTick) {
-				for (LivingEntity friend : level.getEntitiesOfClass(LivingEntity.class, stone.getBoundingBox().inflate(16.0),
+				for (LivingEntity friend : level.getEntitiesOfClass(LivingEntity.class, stone.getBoundingBox().inflate(32.0),
 						f -> f.is(VILLAGER_FRIENDS)
 								&& !f.hasEffect(MobEffects.REGENERATION)
-								&& f.distanceToSqr(stone) <= 16.0 * 16.0)) {
+								&& f.distanceToSqr(stone) <= 32.0 * 32.0)) {
+					if (!(friend instanceof net.minecraft.world.entity.player.Player)) {
+						friend.addEffect(new MobEffectInstance(MobEffects.RESISTANCE, 60, 1, false, false));
+						friend.addEffect(new MobEffectInstance(MobEffects.STRENGTH, 60, 1, false, false));
+					}
 					friend.addEffect(new MobEffectInstance(
 							MobEffects.REGENERATION, 60, 0, false, false));
 				}
@@ -148,9 +152,9 @@ final class WardingStoneMechanics {
 					1, 0.5, 0.5, 0.5, 0);
 			if (effectsTick) {
 				// Withers have damage priority even though they are not in the stone's target tag.
-				List<LivingEntity> targets = level.getEntitiesOfClass(LivingEntity.class, stone.getBoundingBox().inflate(24.0),
+				List<LivingEntity> targets = level.getEntitiesOfClass(LivingEntity.class, stone.getBoundingBox().inflate(16.0),
 						u -> (u.is(WARDING_STONE_TARGETS) || u.getType() == EntityTypes.WITHER)
-								&& u.distanceToSqr(stone) <= 24.0 * 24.0);
+								&& u.distanceToSqr(stone) <= 16.0 * 16.0);
 				for (LivingEntity target : targets) {
 					if (!target.is(WARDING_STONE_TARGETS)) {
 						continue;
@@ -186,7 +190,7 @@ final class WardingStoneMechanics {
 			List<LivingEntity> targets, LivingEntity center, Predicate<LivingEntity> predicate
 	) {
 		return targets.stream()
-				.filter(target -> target.isAlive() && predicate.test(target) && target.distanceToSqr(center) <= 24.0 * 24.0)
+				.filter(target -> target.isAlive() && predicate.test(target) && target.distanceToSqr(center) <= 16.0 * 16.0)
 				.min(Comparator.comparingDouble(target -> target.distanceToSqr(center)))
 				.orElse(null);
 	}

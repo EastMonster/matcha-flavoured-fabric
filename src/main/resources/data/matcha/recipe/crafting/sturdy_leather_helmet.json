@@ -32,7 +32,7 @@
 				"minecraft:projectile_protection": 3
 			},
 			"minecraft:equippable": {
-				"equip_sound": "minecraft:item.armor.equip_generic",
+				"equip_sound": "minecraft:item.armor.equip_leather",
 				"slot": "head",
 				"asset_id": "matcha:sturdy_leather"
 			},

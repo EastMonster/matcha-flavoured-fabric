@@ -1,10 +1,4 @@
 {
-	"replace": false,
-	"values": [
-		"matcha:ruby_circlet",
-		"matcha:sturdy_leather_boots",
-		"matcha:sturdy_leather_chestplate",
-		"matcha:sturdy_leather_helmet",
-		"matcha:sturdy_leather_leggings"
-	]
+	"replace": true,
+	"values": ["minecraft:leather_horse_armor"]
 }

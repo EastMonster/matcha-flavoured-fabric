@@ -1,18 +1,13 @@
 {
-  "type": "minecraft:crafting_shaped",
-  "category": "misc",
-  "group": "wool_from_carpet",
-  "key": {
-    "#": [
-      "minecraft:magenta_carpet"
-    ]
-  },
-  "pattern": [
-    "##",
-    "##"
-  ],
-  "result": {
-    "count": 1,
-    "id": "minecraft:magenta_wool"
-  }
+	"type": "minecraft:crafting_shaped",
+	"category": "building",
+	"group": "wool",
+	"key": {
+		"#": ["minecraft:magenta_carpet"]
+	},
+	"pattern": ["##", "##"],
+	"result": {
+		"count": 1,
+		"id": "minecraft:magenta_wool"
+	}
 }

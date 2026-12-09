@@ -38,7 +38,7 @@
 			},
 			"minecraft:enchantment_glint_override": false,
 			"minecraft:equippable": {
-				"equip_sound": "minecraft:item.armor.equip_generic",
+				"equip_sound": "minecraft:item.armor.equip_iron",
 				"slot": "chest",
 				"asset_id": "matcha:steel"
 			},

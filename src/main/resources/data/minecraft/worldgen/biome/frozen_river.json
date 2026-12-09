@@ -32,8 +32,8 @@
 			]
 		},
 		"minecraft:gameplay/natural_mob_spawns": {
-			"modifier": "overlay",
 			"argument": {
+				"spawn_costs": {},
 				"spawns_by_category": {
 					"ambient": [
 						{
@@ -42,9 +42,6 @@
 							"weight": 10
 						}
 					],
-					"axolotls": [],
-					"creature": [],
-					"misc": [],
 					"monster": [
 						{
 							"type": "minecraft:spider",
@@ -54,16 +51,7 @@
 						{
 							"type": "minecraft:zombie",
 							"count": 4,
-							"weight": 100
-						},
-						{
-							"type": "minecraft:husk",
-							"count": {
-								"type": "minecraft:uniform",
-								"min_inclusive": 1,
-								"max_inclusive": 2
-							},
-							"weight": 75
+							"weight": 95
 						},
 						{
 							"type": "minecraft:zombie_villager",
@@ -89,8 +77,8 @@
 							"type": "minecraft:enderman",
 							"count": {
 								"type": "minecraft:uniform",
-								"min_inclusive": 1,
-								"max_inclusive": 4
+								"max_inclusive": 4,
+								"min_inclusive": 1
 							},
 							"weight": 10
 						},
@@ -103,6 +91,16 @@
 							"type": "minecraft:drowned",
 							"count": 1,
 							"weight": 1
+						},
+						{
+							"type": "minecraft:frostbite",
+							"count": 4,
+							"weight": 25
+						},
+						{
+							"type": "minecraft:stray",
+							"count": 4,
+							"weight": 95
 						}
 					],
 					"underground_water_creature": [
@@ -110,8 +108,8 @@
 							"type": "minecraft:glow_squid",
 							"count": {
 								"type": "minecraft:uniform",
-								"min_inclusive": 4,
-								"max_inclusive": 6
+								"max_inclusive": 6,
+								"min_inclusive": 4
 							},
 							"weight": 10
 						}
@@ -121,8 +119,8 @@
 							"type": "minecraft:salmon",
 							"count": {
 								"type": "minecraft:uniform",
-								"min_inclusive": 1,
-								"max_inclusive": 5
+								"max_inclusive": 5,
+								"min_inclusive": 1
 							},
 							"weight": 5
 						}
@@ -132,15 +130,15 @@
 							"type": "minecraft:squid",
 							"count": {
 								"type": "minecraft:uniform",
-								"min_inclusive": 1,
-								"max_inclusive": 4
+								"max_inclusive": 4,
+								"min_inclusive": 1
 							},
 							"weight": 2
 						}
 					]
-				},
-				"spawn_costs": {}
-			}
+				}
+			},
+			"modifier": "overlay"
 		}
 	},
 	"carvers": [

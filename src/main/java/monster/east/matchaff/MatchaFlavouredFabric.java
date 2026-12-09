@@ -172,6 +172,7 @@ public final class MatchaFlavouredFabric implements ModInitializer {
 	 */
 	private static void registerDefaultComponents() {
 		DefaultItemComponentEvents.MODIFY.register(context -> {
+			context.modify(Items.ICE_BALL, (builder, registries, ignored) -> builder.set(DataComponents.MAX_STACK_SIZE, 64));
 			context.modify(Items.ELYTRA, (builder, registries, ignored) -> builder.set(
 					DataComponents.REPAIRABLE, new Repairable(HolderSet.direct(
 							BuiltInRegistries.ITEM.wrapAsHolder(Items.HONEYCOMB),

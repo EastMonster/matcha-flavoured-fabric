@@ -202,7 +202,16 @@ public final class MobMechanics {
 		if (difficulty == Difficulty.EASY) {
 			return;
 		}
-		if (type == EntityTypes.ZOMBIE && !baby) {
+		if (type == EntityTypes.FROSTBITE && !baby && mob.getMainHandItem().is(Items.ICE_BALL)) {
+			setBase(mob, Attributes.MOVEMENT_SPEED, 0.25);
+			setBase(mob, Attributes.MAX_HEALTH, difficulty == Difficulty.HARD ? 15 : 10);
+			setBase(mob, Attributes.STEP_HEIGHT, 1);
+			if (difficulty == Difficulty.HARD) {
+				setBase(mob, Attributes.ATTACK_DAMAGE, 5);
+				setBase(mob, Attributes.JUMP_STRENGTH, 0.6);
+			}
+		}
+		if ((type == EntityTypes.ZOMBIE || type == EntityTypes.FROSTBITE && !mob.getMainHandItem().is(Items.ICE_BALL)) && !baby) {
 			setBase(mob, Attributes.MAX_HEALTH, difficulty == Difficulty.HARD ? 15 : 10);
 			setBase(mob, Attributes.MOVEMENT_SPEED, difficulty == Difficulty.HARD ? 0.38 : 0.34);
 			setBase(mob, Attributes.STEP_HEIGHT, 1);

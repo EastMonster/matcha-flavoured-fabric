@@ -31,7 +31,7 @@ import net.minecraft.world.level.biome.Biome;
  *     reaches an "age" milestone. Easy tracks the loss but keeps the
  *     effective 20-point floor.
  *   * sleeping skips 12 hours by day and wakes at morning by night
- *   * icy water in frozen biomes applies blindness, slowness and freeze damage
+ *   * icy water in frozen biomes applies the freezing effect
  *     (any freezing_protection level on the chest blocks it)
  *   * xp is wiped every tick; anvils are free (AnvilMenuMixin)
  */
@@ -106,9 +106,7 @@ public final class PlayerMechanics {
 		if (player.isInWater()
 				&& level.getBiome(pos).is(FROZEN_BIOME)
 				&& !hasFreezingProtection(player)) {
-			player.addEffect(new MobEffectInstance(MobEffects.SLOWNESS, 100, 4, true, false));
-			player.addEffect(new MobEffectInstance(MobEffects.DARKNESS, 100, 0, true, false));
-			player.hurtServer(level, level.damageSources().freeze(), 1.0f);
+			player.addEffect(new MobEffectInstance(MobEffects.FREEZING, 100, 0, false, false));
 		}
 	}
 

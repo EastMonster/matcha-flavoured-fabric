@@ -205,7 +205,7 @@
 	{
 		"id": "hepatizon_axe",
 		"source": "data/matcha/recipe/smithing/hepatizon_axe.json",
-		"carrier": "minecraft:stone_axe"
+		"carrier": "minecraft:copper_axe"
 	},
 	{
 		"id": "hepatizon_boots",
@@ -220,7 +220,7 @@
 	{
 		"id": "hepatizon_dolabra",
 		"source": "data/matcha/recipe/smithing/hepatizon_dolabra.json",
-		"carrier": "minecraft:stone_axe"
+		"carrier": "minecraft:copper_axe"
 	},
 	{
 		"id": "hepatizon_helmet",
@@ -230,7 +230,7 @@
 	{
 		"id": "hepatizon_hoe",
 		"source": "data/matcha/recipe/smithing/hepatizon_hoe.json",
-		"carrier": "minecraft:stone_hoe"
+		"carrier": "minecraft:copper_hoe"
 	},
 	{
 		"id": "hepatizon_laurel",
@@ -262,7 +262,7 @@
 				"hidden_components": ["minecraft:attribute_modifiers"]
 			},
 			"minecraft:equippable": {
-				"equip_sound": "minecraft:item.armor.equip_generic",
+				"equip_sound": "minecraft:item.armor.equip_copper",
 				"slot": "head",
 				"asset_id": "matcha:hepatizon_laurel"
 			},
@@ -277,27 +277,27 @@
 	{
 		"id": "hepatizon_mattock",
 		"source": "data/matcha/recipe/smithing/hepatizon_mattock.json",
-		"carrier": "minecraft:stone_hoe"
+		"carrier": "minecraft:copper_hoe"
 	},
 	{
 		"id": "hepatizon_pickaxe",
 		"source": "data/matcha/recipe/smithing/hepatizon_pickaxe.json",
-		"carrier": "minecraft:stone_pickaxe"
+		"carrier": "minecraft:copper_pickaxe"
 	},
 	{
 		"id": "hepatizon_shovel",
 		"source": "data/matcha/recipe/smithing/hepatizon_shovel.json",
-		"carrier": "minecraft:stone_shovel"
+		"carrier": "minecraft:copper_shovel"
 	},
 	{
 		"id": "hepatizon_spear",
 		"source": "data/matcha/recipe/smithing/hepatizon_spear.json",
-		"carrier": "minecraft:stone_spear"
+		"carrier": "minecraft:copper_spear"
 	},
 	{
 		"id": "hepatizon_sword",
 		"source": "data/matcha/recipe/smithing/hepatizon_sword.json",
-		"carrier": "minecraft:stone_sword"
+		"carrier": "minecraft:copper_sword"
 	},
 	{
 		"id": "butcher_knife",
@@ -535,7 +535,7 @@
 	{
 		"id": "shakudo_sword",
 		"source": "data/matcha/recipe/smithing/shakudo_sword.json",
-		"carrier": "minecraft:stone_sword"
+		"carrier": "minecraft:copper_sword"
 	},
 	{
 		"id": "ruby_circlet",
@@ -587,7 +587,7 @@
 	{
 		"id": "shakudo_axe",
 		"source": "data/matcha/recipe/smithing/shakudo_axe.json",
-		"carrier": "minecraft:stone_axe"
+		"carrier": "minecraft:copper_axe"
 	},
 	{
 		"id": "shakudo_boots",
@@ -602,7 +602,7 @@
 	{
 		"id": "shakudo_dolabra",
 		"source": "data/matcha/recipe/smithing/shakudo_dolabra.json",
-		"carrier": "minecraft:stone_axe"
+		"carrier": "minecraft:copper_axe"
 	},
 	{
 		"id": "shakudo_helmet",
@@ -612,7 +612,7 @@
 	{
 		"id": "shakudo_hoe",
 		"source": "data/matcha/recipe/smithing/shakudo_hoe.json",
-		"carrier": "minecraft:stone_hoe"
+		"carrier": "minecraft:copper_hoe"
 	},
 	{
 		"id": "shakudo_leggings",
@@ -622,22 +622,22 @@
 	{
 		"id": "shakudo_mattock",
 		"source": "data/matcha/recipe/smithing/shakudo_mattock.json",
-		"carrier": "minecraft:stone_hoe"
+		"carrier": "minecraft:copper_hoe"
 	},
 	{
 		"id": "shakudo_pickaxe",
 		"source": "data/matcha/recipe/smithing/shakudo_pickaxe.json",
-		"carrier": "minecraft:stone_pickaxe"
+		"carrier": "minecraft:copper_pickaxe"
 	},
 	{
 		"id": "shakudo_shovel",
 		"source": "data/matcha/recipe/smithing/shakudo_shovel.json",
-		"carrier": "minecraft:stone_shovel"
+		"carrier": "minecraft:copper_shovel"
 	},
 	{
 		"id": "shakudo_spear",
 		"source": "data/matcha/recipe/smithing/shakudo_spear.json",
-		"carrier": "minecraft:stone_spear"
+		"carrier": "minecraft:copper_spear"
 	},
 	{
 		"id": "silver_sword",

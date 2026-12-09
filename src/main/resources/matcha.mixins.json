@@ -25,6 +25,7 @@
 		"CompassItemMixin",
 		"RecipeManagerMixin",
 		"PotionCraftingRemainderMixin",
+		"MinecartUncraftingMixin",
 		"ItemInstanceMixin",
 		"AdvancementNodeMixin",
 		"AdvancementTreeMixin",

@@ -1,15 +1,12 @@
 {
-  "type": "minecraft:crafting_shaped",
-  "category": "misc",
-  "group": "carpet",
-  "key": {
-    "#": "minecraft:green_wool"
-  },
-  "pattern": [
-    "##"
-  ],
-  "result": {
-    "count": 8,
-    "id": "minecraft:green_carpet"
-  }
+	"type": "minecraft:crafting_shaped",
+	"group": "woolen_carpet",
+	"key": {
+		"#": "minecraft:green_wool_slab"
+	},
+	"pattern": ["##"],
+	"result": {
+		"count": 4,
+		"id": "minecraft:green_carpet"
+	}
 }

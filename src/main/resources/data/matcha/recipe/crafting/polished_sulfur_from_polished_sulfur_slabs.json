@@ -1,13 +1,13 @@
 {
-  "type": "minecraft:crafting_shapeless",
-  "group": "polished_sulfur",
-  "category": "building",
-  "ingredients": [
-    "minecraft:polished_sulfur_slab",
-    "minecraft:polished_sulfur_slab"
-  ],
-  "result": {
-    "id": "minecraft:polished_sulfur",
-    "count": 1
-  }
+	"type": "minecraft:crafting_shaped",
+	"group": "polished_sulfur",
+	"category": "building",
+	"key": {
+		"#": "minecraft:polished_sulfur_slab"
+	},
+	"pattern": ["#", "#"],
+	"result": {
+		"id": "minecraft:polished_sulfur",
+		"count": 1
+	}
 }

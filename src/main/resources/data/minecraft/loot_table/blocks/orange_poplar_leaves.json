@@ -11,7 +11,7 @@
 							"condition": {
 								"type": "minecraft:any_of",
 								"terms": [
-									"minecraft:tool/can_shear",
+									"matcha:tool/can_harvest_leaves",
 									"minecraft:tool/can_silk_touch"
 								]
 							},

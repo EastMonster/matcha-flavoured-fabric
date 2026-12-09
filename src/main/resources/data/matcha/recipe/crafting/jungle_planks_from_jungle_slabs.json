@@ -1,13 +1,13 @@
 {
-  "type": "minecraft:crafting_shapeless",
-  "group": "jungle_planks",
-  "category": "building",
-  "ingredients": [
-    "minecraft:jungle_slab",
-    "minecraft:jungle_slab"
-  ],
-  "result": {
-    "count": 1,
-    "id": "minecraft:jungle_planks"
-  }
+	"type": "minecraft:crafting_shaped",
+	"group": "jungle_planks",
+	"category": "building",
+	"key": {
+		"#": "minecraft:jungle_slab"
+	},
+	"pattern": ["#", "#"],
+	"result": {
+		"count": 1,
+		"id": "minecraft:jungle_planks"
+	}
 }

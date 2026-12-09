@@ -9,11 +9,13 @@
 	"supported_items": "matcha:sturdy_leather_leggings",
 	"slots": ["legs"],
 	"effects": {
-		"minecraft:tick": [
-			{ "effect": { "type": "matcha:step_height", "amount": 1 } }
-		],
-		"minecraft:location_changed": [
-			{ "effect": { "type": "matcha:step_height", "amount": 1 } }
+		"minecraft:attributes": [
+			{
+				"attribute": "minecraft:step_height",
+				"id": "step_height_intrinsic",
+				"amount": 1,
+				"operation": "add_value"
+			}
 		]
 	},
 	"max_cost": {

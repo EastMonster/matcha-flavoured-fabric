@@ -1,18 +1,13 @@
 {
-  "type": "minecraft:crafting_shaped",
-  "category": "misc",
-  "group": "wool_from_carpet",
-  "key": {
-    "#": [
-      "minecraft:black_carpet"
-    ]
-  },
-  "pattern": [
-    "##",
-    "##"
-  ],
-  "result": {
-    "count": 1,
-    "id": "minecraft:black_wool"
-  }
+	"type": "minecraft:crafting_shaped",
+	"category": "building",
+	"group": "wool",
+	"key": {
+		"#": ["minecraft:black_carpet"]
+	},
+	"pattern": ["##", "##"],
+	"result": {
+		"count": 1,
+		"id": "minecraft:black_wool"
+	}
 }

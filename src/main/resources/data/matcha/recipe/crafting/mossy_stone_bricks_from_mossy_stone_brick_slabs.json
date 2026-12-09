@@ -1,12 +1,12 @@
 {
-  "type": "minecraft:crafting_shapeless",
-  "group": "mossy_stone_bricks",
-  "category": "building",
-  "ingredients": [
-    "minecraft:mossy_stone_brick_slab",
-    "minecraft:mossy_stone_brick_slab"
-  ],
-  "result": {
-    "id": "minecraft:mossy_stone_bricks"
-  }
+	"type": "minecraft:crafting_shaped",
+	"group": "mossy_stone_bricks",
+	"category": "building",
+	"key": {
+		"#": "minecraft:mossy_stone_brick_slab"
+	},
+	"pattern": ["#", "#"],
+	"result": {
+		"id": "minecraft:mossy_stone_bricks"
+	}
 }
