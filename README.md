@@ -19,10 +19,10 @@ I made this port because I am not particularly fond of using heavily modified va
 
 ## Requirements
 
-|Minecraft|26.3|26.2 (Matcha ≤ 1.12.9)|
+|Minecraft|26.4|26.3|
 |---|---|---|
-|Fabric Loader|0.19.5+|0.19.3+|
-|Fabric API|0.160.6+|0.156.0+|
+|Fabric Loader|0.20.1+|0.19.5+|
+|Fabric API|0.169.2+|0.160.6+|
 
 **This project has stopped supporting Minecraft 26.2 since Matcha 1.12.9.**
 

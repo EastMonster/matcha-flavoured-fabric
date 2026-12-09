@@ -19,10 +19,10 @@
 
 ## 环境要求
 
-|Minecraft|26.3|26.2 (Matcha ≤ 1.12.9)|
+|Minecraft|26.4|26.3|
 |---|---|---|
-|Fabric Loader|0.19.5+|0.19.3+|
-|Fabric API|0.160.6+|0.156.0+|
+|Fabric Loader|0.20.1+|0.19.5+|
+|Fabric API|0.169.2+|0.160.6+|
 
 **本项目从 Matcha 1.12.9 开始已中止对 Minecraft 26.2 的支持。**
 
