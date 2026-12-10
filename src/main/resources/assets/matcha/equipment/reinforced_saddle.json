@@ -12,17 +12,17 @@
 		],
 		"horse_saddle": [
 			{
-				"texture": "minecraft:saddle"
+				"texture": "matcha:reinforced_saddle"
 			}
 		],
 		"donkey_saddle": [
 			{
-				"texture": "minecraft:saddle"
+				"texture": "matcha:reinforced_saddle"
 			}
 		],
 		"mule_saddle": [
 			{
-				"texture": "minecraft:saddle"
+				"texture": "matcha:reinforced_saddle"
 			}
 		]
 	}
