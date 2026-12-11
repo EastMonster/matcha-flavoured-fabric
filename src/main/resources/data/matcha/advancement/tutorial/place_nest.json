@@ -1,0 +1,45 @@
+{
+	"parent": "matcha:tutorial/place_trough",
+	"criteria": {
+		"roost_hay": {
+			"trigger": "minecraft:placed_block",
+			"conditions": {
+				"location": {
+					"type": "minecraft:match_tool",
+					"predicate": {
+						"items": "matcha:roost_hay"
+					}
+				}
+			}
+		},
+		"roost_twig": {
+			"trigger": "minecraft:placed_block",
+			"conditions": {
+				"location": {
+					"type": "minecraft:match_tool",
+					"predicate": {
+						"items": "matcha:roost_twig"
+					}
+				}
+			}
+		}
+	},
+	"requirements": [["roost_hay", "roost_twig"]],
+	"display": {
+		"title": {
+			"translate": "adv.matcha.place_nest"
+		},
+		"description": [
+			{
+				"translate": "adv.matcha.place_nest.desc",
+				"color": "gray"
+			}
+		],
+		"icon": {
+			"id": "matcha:roost_hay",
+			"count": 1
+		},
+		"hidden": false,
+		"frame": "task"
+	}
+}

@@ -1,5 +1,5 @@
 {
-	"parent": "matcha:tutorial/breed_animals",
+	"parent": "matcha:tutorial/place_nest",
 	"criteria": {
 		"green_egg": {
 			"trigger": "minecraft:inventory_changed",
