@@ -1,0 +1,31 @@
+{
+	"additional_wants": {
+		"id": "minecraft:gray_banner",
+		"components": {
+			"minecraft:banner_patterns": [
+				{
+					"color": "light_gray",
+					"pattern": "minecraft:rhombus"
+				},
+				{
+					"color": "gray",
+					"pattern": "minecraft:cross"
+				},
+				{
+					"color": "yellow",
+					"pattern": "minecraft:border"
+				}
+			]
+		},
+		"count": 1
+	},
+	"gives": {
+		"id": "matcha:gray_reinforced_saddle"
+	},
+	"max_uses": 999,
+	"wants": {
+		"id": "matcha:reinforced_saddle",
+		"count": 1
+	},
+	"xp": 10
+}
