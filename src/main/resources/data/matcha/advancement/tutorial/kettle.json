@@ -1,0 +1,25 @@
+{
+	"parent": "matcha:tutorial/cook_food",
+	"criteria": {
+		"place_kettle": {
+			"trigger": "minecraft:impossible"
+		}
+	},
+	"display": {
+		"title": {
+			"translate": "adv.matcha.kettle"
+		},
+		"description": [
+			{
+				"translate": "adv.matcha.kettle.desc",
+				"color": "gray"
+			}
+		],
+		"icon": {
+			"id": "matcha:kettle",
+			"count": 1
+		},
+		"hidden": false,
+		"frame": "task"
+	}
+}

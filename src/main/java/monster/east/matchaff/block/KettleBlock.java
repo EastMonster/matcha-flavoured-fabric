@@ -25,6 +25,7 @@ import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.BrewingStandBlock;
 import net.minecraft.server.level.ServerLevel;
+import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraft.world.level.block.entity.BlockEntityTicker;
@@ -100,6 +101,11 @@ public final class KettleBlock extends BrewingStandBlock {
 		if (!level.isClientSide() && level.getBlockEntity(pos) instanceof KettleBlockEntity entity) {
 			if (level.getBlockState(pos.below()).is(HEAT)) {
 				entity.replenishHeatFuel();
+				if (player instanceof ServerPlayer serverPlayer) {
+					var advancement = serverPlayer.level().getServer().getAdvancements().get(
+							Identifier.fromNamespaceAndPath("matcha", "tutorial/kettle"));
+					if (advancement != null) serverPlayer.getAdvancements().award(advancement, "place_kettle");
+				}
 			}
 			player.openMenu(entity);
 			player.awardStat(Stats.INTERACT_WITH_BREWINGSTAND);
