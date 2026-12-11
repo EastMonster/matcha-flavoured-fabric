@@ -96,6 +96,7 @@ public final class GameplayMechanics {
 	public static void init() {
 		BeaconKindlingMechanics.init();
 		WardingStoneMechanics.init();
+		CenotaphMechanics.init();
 		TimedMechanics.init();
 		ServerLifecycleEvents.SERVER_STOPPED.register(server -> {
 			VILLAGERS.clear();

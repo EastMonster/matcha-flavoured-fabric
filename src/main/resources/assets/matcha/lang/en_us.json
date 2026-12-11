@@ -1276,5 +1276,7 @@
 	"item.matcha.reinforced_saddle.red": "Red Blanket",
 	"item.matcha.reinforced_saddle.grey": "Gray Blanket",
 	"item.matcha.reinforced_saddle.cyan": "Cyan Blanket",
-	"item.matcha.reinforced_saddle.brown": "Brown Blanket"
+	"item.matcha.reinforced_saddle.brown": "Brown Blanket",
+	"adv.matcha.altar": "Cenotaph",
+	"adv.matcha.altar.desc": "Light the flame at a cenotaph"
 }
