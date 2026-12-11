@@ -1267,5 +1267,14 @@
 	"item.matcha.watermelon_milk_tea": "Watermelon Milk Tea",
 	"effect.matcha.health_boost_3": " (%s)",
 	"desc.matcha.jump_strength_attribute": " %s",
-	"item.matcha.reinforced_saddle": "Reinforced Saddle"
+	"item.matcha.reinforced_saddle": "Reinforced Saddle",
+	"item.matcha.red_reinforced_saddle": "Reinforced Saddle",
+	"item.matcha.gray_reinforced_saddle": "Reinforced Saddle",
+	"item.matcha.cyan_reinforced_saddle": "Reinforced Saddle",
+	"item.matcha.brown_reinforced_saddle": "Reinforced Saddle",
+	"entity.matcha.villager.stable_master": "Stable Master",
+	"item.matcha.reinforced_saddle.red": "Red Blanket",
+	"item.matcha.reinforced_saddle.grey": "Gray Blanket",
+	"item.matcha.reinforced_saddle.cyan": "Cyan Blanket",
+	"item.matcha.reinforced_saddle.brown": "Brown Blanket"
 }

@@ -1,0 +1,15 @@
+{
+	"additional_wants": {
+		"id": "minecraft:saddle"
+	},
+	"gives": {
+		"id": "minecraft:emerald",
+		"count": 2
+	},
+	"max_uses": 1,
+	"wants": {
+		"id": "matcha:crate_horse"
+	},
+	"reputation_discount": 0,
+	"xp": 0
+}

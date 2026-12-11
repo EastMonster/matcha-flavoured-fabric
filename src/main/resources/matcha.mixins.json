@@ -60,6 +60,9 @@
 		"ShearsInteractionMixin",
 		"SpawnEggInteractionMixin",
 		"VillagerAccessor",
+		"HorseVariantAccessor",
+		"StableMasterTradeMixin",
+		"StableMasterJobSiteMixin",
 		"LivingEntityEquipmentMixin",
 		"WolfTamingMixin",
 		"WheatShapeMixin"

@@ -1,0 +1,31 @@
+{
+	"additional_wants": {
+		"id": "minecraft:cyan_banner",
+		"components": {
+			"minecraft:banner_patterns": [
+				{
+					"color": "white",
+					"pattern": "minecraft:cross"
+				},
+				{
+					"color": "red",
+					"pattern": "minecraft:triangle_bottom"
+				},
+				{
+					"color": "red",
+					"pattern": "minecraft:triangle_top"
+				}
+			]
+		},
+		"count": 1
+	},
+	"gives": {
+		"id": "matcha:cyan_reinforced_saddle"
+	},
+	"max_uses": 999,
+	"wants": {
+		"id": "matcha:reinforced_saddle",
+		"count": 1
+	},
+	"xp": 10
+}

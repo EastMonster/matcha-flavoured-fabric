@@ -1,0 +1,5 @@
+{
+	"amount": 4.0,
+	"random_sequence": "matcha:trade_set/stable_master/level_1",
+	"trades": "#matcha:stable_master/level_1"
+}

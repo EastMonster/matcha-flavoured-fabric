@@ -1,0 +1,35 @@
+{
+	"additional_wants": {
+		"id": "minecraft:red_banner",
+		"components": {
+			"minecraft:banner_patterns": [
+				{
+					"color": "gray",
+					"pattern": "minecraft:cross"
+				},
+				{
+					"color": "light_gray",
+					"pattern": "minecraft:border"
+				},
+				{
+					"color": "orange",
+					"pattern": "minecraft:rhombus"
+				},
+				{
+					"color": "red",
+					"pattern": "minecraft:circle"
+				}
+			]
+		},
+		"count": 1
+	},
+	"gives": {
+		"id": "matcha:red_reinforced_saddle"
+	},
+	"max_uses": 999,
+	"wants": {
+		"id": "matcha:reinforced_saddle",
+		"count": 1
+	},
+	"xp": 10
+}
