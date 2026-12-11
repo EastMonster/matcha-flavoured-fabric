@@ -8,6 +8,11 @@
 	"pattern": ["SS", "LL"],
 	"result": {
 		"count": 1,
-		"id": "minecraft:campfire"
+		"id": "minecraft:campfire",
+		"components": {
+			"minecraft:block_state": {
+				"lit": "false"
+			}
+		}
 	}
 }
