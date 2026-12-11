@@ -6,6 +6,7 @@ import net.minecraft.nbt.CompoundTag;
 import net.minecraft.resources.Identifier;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.entity.animal.pig.Pig;
+import net.minecraft.world.entity.animal.cow.Cow;
 import net.minecraft.world.entity.animal.chicken.Chicken;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.CampfireBlock;
@@ -24,6 +25,7 @@ public final class MatchaJadePlugin implements IWailaPlugin {
 		registration.registerBlockDataProvider(KettleProvider.INSTANCE, KettleBlockEntity.class);
 		registration.registerBlockDataProvider(BeaconKindlingProvider.INSTANCE, CampfireBlock.class);
 		registration.registerEntityDataProvider(PigForagingProvider.INSTANCE, Pig.class);
+		registration.registerEntityDataProvider(CowGrazingProvider.INSTANCE, Cow.class);
 		registration.registerEntityDataProvider(BirdForagingProvider.INSTANCE, Chicken.class);
 	}
 
@@ -58,6 +60,22 @@ public final class MatchaJadePlugin implements IWailaPlugin {
 				data.putInt(DATA_KEY, BirdMechanics.foragingCooldown(chicken));
 				data.putString(ACTION_KEY, BirdMechanics.foragingAction(chicken));
 				data.putString(PERSONALITY_KEY, BirdMechanics.personality(chicken));
+			}
+		}
+
+		@Override
+		public Identifier getUid() { return UID; }
+	}
+
+	static final class CowGrazingProvider implements IServerDataProvider<EntityAccessor> {
+		static final CowGrazingProvider INSTANCE = new CowGrazingProvider();
+		static final Identifier UID = Identifier.fromNamespaceAndPath("matcha", "cow_grazing");
+		static final String DATA_KEY = UID.toString();
+
+		@Override
+		public void appendServerData(CompoundTag data, EntityAccessor accessor) {
+			if (accessor.getEntity() instanceof Cow cow && cow.isAlive() && !cow.isBaby()) {
+				data.putInt(DATA_KEY, CowMechanics.grazingCooldownTicks(cow));
 			}
 		}
 

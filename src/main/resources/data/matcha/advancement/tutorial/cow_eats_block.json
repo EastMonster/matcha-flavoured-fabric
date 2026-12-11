@@ -1,0 +1,25 @@
+{
+	"parent": "matcha:tutorial/place_trough",
+	"criteria": {
+		"placed_trough": {
+			"trigger": "minecraft:impossible"
+		}
+	},
+	"display": {
+		"description": {
+			"translate": "adv.matcha.cow_eats_block.desc",
+			"color": "gray"
+		},
+		"icon": {
+			"id": "minecraft:hay_block"
+		},
+		"title": {
+			"translate": "adv.matcha.cow_eats_block"
+		},
+		"hidden": false,
+		"frame": "goal"
+	},
+	"rewards": {
+		"loot": ["matcha:advancement/obol_1"]
+	}
+}

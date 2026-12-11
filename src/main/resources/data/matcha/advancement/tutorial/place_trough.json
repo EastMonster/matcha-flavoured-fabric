@@ -1,0 +1,30 @@
+{
+	"parent": "matcha:tutorial/breed_animals",
+	"criteria": {
+		"placed_trough": {
+			"trigger": "minecraft:placed_block",
+			"conditions": {
+				"location": {
+					"type": "minecraft:match_tool",
+					"predicate": {
+						"items": "matcha:trough"
+					}
+				}
+			}
+		}
+	},
+	"display": {
+		"description": {
+			"translate": "adv.matcha.place_trough.desc",
+			"color": "gray"
+		},
+		"icon": {
+			"id": "matcha:trough"
+		},
+		"title": {
+			"translate": "adv.matcha.place_trough"
+		},
+		"hidden": false,
+		"frame": "task"
+	}
+}

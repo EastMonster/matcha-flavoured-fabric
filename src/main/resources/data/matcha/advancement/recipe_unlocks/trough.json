@@ -1,0 +1,18 @@
+{
+	"parent": "minecraft:recipes/root",
+	"criteria": {
+		"hay": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "minecraft:hay_block"
+					}
+				]
+			}
+		}
+	},
+	"rewards": {
+		"recipes": ["matcha:crafting/trough"]
+	}
+}

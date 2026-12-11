@@ -9,6 +9,7 @@ import net.fabricmc.fabric.api.event.lifecycle.v1.ServerEntityEvents;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerTickEvents;
 import net.minecraft.core.BlockPos;
+import net.minecraft.world.phys.AABB;
 import net.minecraft.core.Registry;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.particles.BlockParticleOption;
@@ -134,6 +135,10 @@ public final class PigMechanics {
 			if (!pig.isAlive() || pig.isRemoved() || !level.isPositionEntityTicking(pig.blockPosition())) {
 				pig.removeAttached(ANIMATION_END);
 				continue;
+			}
+			if (server.getTickCount() % 20 == 0) {
+				TroughHomes.validate(pig, level, true);
+				TroughHomes.discover(pig, level, true, server.getTickCount());
 			}
 			if (pig.isNoAi() || pig.getFirstPassenger() instanceof Player) pig.removeAttached(ANIMATION_END);
 			int cooldown = Math.max(0, pig.getAttachedOrElse(GIFT_TIMER, 0) - 1);
@@ -317,7 +322,18 @@ public final class PigMechanics {
 		}
 	}
 
+	public static void onTroughPlaced(ServerLevel level, BlockPos pos) {
+		for (Pig pig : level.getEntitiesOfClass(Pig.class, new AABB(pos).inflate(30), Pig::isAlive)) {
+			if (pig.position().distanceToSqr(net.minecraft.world.phys.Vec3.atCenterOf(pos)) <= 900)
+				TroughHomes.assign(pig, pos, 12);
+		}
+	}
+	public static void onTroughRemoved(ServerLevel level, BlockPos pos) {
+		for (Pig pig : PIGS) if (pig.level() == level) TroughHomes.remove(pig, pos);
+	}
+
 	private static void setHome(Pig pig) {
+		if (TroughHomes.get(pig) != null) return;
 		pig.setHomeTo(pig.blockPosition(), 13);
 		pig.getAttribute(Attributes.TEMPT_RANGE).setBaseValue(20.0);
 	}
