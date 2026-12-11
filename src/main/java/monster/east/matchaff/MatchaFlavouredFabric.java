@@ -111,9 +111,11 @@ public final class MatchaFlavouredFabric implements ModInitializer {
 		EffectsMechanics.init();
 		GameplayMechanics.init();
 		GudiMechanics.init();
+		TroughHomes.init();
 		PigMechanics.init();
 		BirdMechanics.init();
 		SheepMechanics.init();
+		CowMechanics.init();
 		FishingStatsMechanics.init();
 		AnglersAlmanac.init();
 		AbbeyMechanics.init();
@@ -124,6 +126,8 @@ public final class MatchaFlavouredFabric implements ModInitializer {
 	private static void registerItemsAndCreativeTabs() {
 		List<Item> items = new ArrayList<>(SIMPLE_ITEMS.stream().map(MatchaFlavouredFabric::register).toList());
 		Item kettle = monster.east.matchaff.block.KettleBlock.register();
+		Item trough = monster.east.matchaff.block.TroughBlock.register();
+		Item pigTrough = monster.east.matchaff.block.TroughBlock.registerPig();
 		List<Item> roosts = monster.east.matchaff.block.RoostBlock.register();
 		List<Item> foods = registerFoods();
 		List<EquipmentRegistrar.EquipmentItem> equipment = EquipmentRegistrar.registerAll();
@@ -140,6 +144,8 @@ public final class MatchaFlavouredFabric implements ModInitializer {
 				.forEach(entry -> creativeItems.add(new CreativeOrder.Entry(entry.item(), entry.tab())));
 		creativeItems.add(new CreativeOrder.Entry(tomatoSeed, CreativeModeTabs.INGREDIENTS));
 		creativeItems.add(new CreativeOrder.Entry(kettle, CreativeModeTabs.FUNCTIONAL_BLOCKS));
+		creativeItems.add(new CreativeOrder.Entry(trough, CreativeModeTabs.FUNCTIONAL_BLOCKS));
+		creativeItems.add(new CreativeOrder.Entry(pigTrough, CreativeModeTabs.FUNCTIONAL_BLOCKS));
 		roosts.forEach(item -> creativeItems.add(new CreativeOrder.Entry(item, CreativeModeTabs.FUNCTIONAL_BLOCKS)));
 		CreativeOrder.register(creativeItems);
 		CreativeOrder.registerVanillaOverrides();

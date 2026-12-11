@@ -1,0 +1,13 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"category": "misc",
+	"ingredients": [
+		"minecraft:carrot",
+		"minecraft:potato",
+		"matcha:tomato",
+		"minecraft:cauldron"
+	],
+	"result": {
+		"id": "matcha:pig_trough"
+	}
+}

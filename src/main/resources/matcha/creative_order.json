@@ -522,6 +522,8 @@
 	"functional_blocks": {
 		"special_blocks": [
 			"kettle",
+			"trough",
+			"pig_trough",
 			"roost_hay",
 			"roost_twig",
 			"invisible_item_frame",

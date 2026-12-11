@@ -7,6 +7,7 @@ import net.fabricmc.fabric.api.event.lifecycle.v1.ServerEntityEvents;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerTickEvents;
 import net.minecraft.core.BlockPos;
+import net.minecraft.world.phys.AABB;
 import net.minecraft.core.particles.BlockParticleOption;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.core.registries.Registries;
@@ -66,7 +67,18 @@ public final class SheepMechanics {
 		level.sendParticles(ParticleTypes.HEART, sheep.getX(), sheep.getY() + 1.5, sheep.getZ(), 3, 0.3, 0.1, 0.3, 0.1);
 	}
 
+	public static void onTroughPlaced(ServerLevel level, BlockPos pos) {
+		for (Sheep sheep : level.getEntitiesOfClass(Sheep.class, new AABB(pos).inflate(30), Sheep::isAlive)) {
+			if (sheep.position().distanceToSqr(net.minecraft.world.phys.Vec3.atCenterOf(pos)) <= 900)
+				TroughHomes.assign(sheep, pos, 20);
+		}
+	}
+	public static void onTroughRemoved(ServerLevel level, BlockPos pos) {
+		for (Sheep sheep : SHEEP) if (sheep.level() == level) TroughHomes.remove(sheep, pos);
+	}
+
 	private static void setHome(Sheep sheep) {
+		if (TroughHomes.get(sheep) != null) return;
 		sheep.setHomeTo(sheep.blockPosition(), 13);
 		sheep.getAttribute(Attributes.TEMPT_RANGE).setBaseValue(15.0);
 	}
@@ -80,6 +92,8 @@ public final class SheepMechanics {
 		for (Sheep sheep : SHEEP) {
 			ServerLevel level = (ServerLevel) sheep.level();
 			if (!sheep.isAlive() || sheep.isRemoved() || !level.isPositionEntityTicking(sheep.blockPosition())) continue;
+			TroughHomes.validate(sheep, level, false);
+			TroughHomes.discover(sheep, level, false, server.getTickCount());
 			int remaining = sheep.getAttachedOrThrow(TRAMPLE_TIMER) - 1;
 			if (remaining <= 0) {
 				BlockPos ground = BlockPos.containing(sheep.getX(), sheep.getY() - 0.5, sheep.getZ());

@@ -106,13 +106,9 @@ public final class GameplayMechanics {
 			if (player.isSpectator()) {
 				return InteractionResult.PASS;
 			}
-			if (entity instanceof Cow cow && !cow.isBaby() && stack.is(Items.GLASS_BOTTLE)) {
-				if (level instanceof ServerLevel) {
-					ItemStack milk = new ItemStack(BuiltInRegistries.ITEM.getValue(id("milk_bottle")));
-					player.setItemInHand(hand, ItemUtils.createFilledResult(stack, player, milk));
-					cow.playSound(SoundEvents.COW_MILK, 1.0F, 1.0F);
-				}
-				return InteractionResult.SUCCESS;
+			if (entity instanceof Cow cow) {
+				InteractionResult result = CowMechanics.interact(cow, player, hand);
+				if (result.consumesAction()) return result;
 			}
 			if (!(entity instanceof Villager villager)
 					|| !isMatchaItem(stack, "amnestic")) {
