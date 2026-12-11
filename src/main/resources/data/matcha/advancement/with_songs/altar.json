@@ -1,0 +1,13 @@
+{
+	"parent": "matcha:tutorial/craft_brush",
+	"criteria": {
+		"placed_trough": { "trigger": "minecraft:impossible" }
+	},
+	"display": {
+		"icon": { "id": "matcha:warding_stone" },
+		"title": { "translate": "adv.matcha.altar" },
+		"description": { "translate": "adv.matcha.altar.desc", "color": "gray" },
+		"frame": "task",
+		"hidden": false
+	}
+}
