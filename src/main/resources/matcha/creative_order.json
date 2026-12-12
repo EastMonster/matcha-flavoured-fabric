@@ -78,6 +78,12 @@
 		]
 	},
 	"combat": {
+		"horse_armour": [
+			"steel_horse_armor",
+			"hepatizon_horse_armor",
+			"shakudo_horse_armor",
+			"electrum_horse_armor"
+		],
 		"swords": [
 			"hepatizon_sword",
 			"electrum_sword",

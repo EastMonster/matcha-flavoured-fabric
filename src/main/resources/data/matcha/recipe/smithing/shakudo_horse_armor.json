@@ -1,0 +1,48 @@
+{
+	"type": "minecraft:smithing_transform",
+	"addition": "matcha:shakudo",
+	"base": "minecraft:copper_horse_armor",
+	"result": {
+		"id": "matcha:shakudo_horse_armor",
+		"components": {
+			"minecraft:item_name": {
+				"translate": "item.matcha.shakudo_horse_armor",
+				"color": "white"
+			},
+			"minecraft:equippable": {
+				"slot": "body",
+				"asset_id": "matcha:shakudo",
+				"equip_sound": "minecraft:entity.horse.armor",
+				"allowed_entities": "#minecraft:can_wear_horse_armor",
+				"damage_on_hurt": false,
+				"can_be_sheared": true,
+				"shearing_sound": "minecraft:item.horse_armor.unequip"
+			},
+			"minecraft:attribute_modifiers": [
+				{
+					"type": "minecraft:armor",
+					"id": "minecraft:armor.body",
+					"amount": 11,
+					"operation": "add_value",
+					"slot": "body"
+				},
+				{
+					"type": "minecraft:armor_toughness",
+					"id": "minecraft:armor.body",
+					"amount": 0,
+					"operation": "add_value",
+					"slot": "body"
+				}
+			],
+			"minecraft:enchantments": {
+				"matcha:max_magic_protection": 1,
+				"matcha:cleanse_armor_maleffect": 1,
+				"matcha:shakudo_armour": 1
+			},
+			"minecraft:enchantment_glint_override": false,
+			"minecraft:tooltip_display": {
+				"hidden_components": ["minecraft:attribute_modifiers"]
+			}
+		}
+	}
+}

@@ -185,12 +185,13 @@ final class ItemTooltipHandler {
 
 		List<Component> generated = new ArrayList<>();
 		Identifier itemId = BuiltInRegistries.ITEM.getKey(stack.getItem());
+		boolean horseArmor = itemId.getNamespace().equals("matcha") && itemId.getPath().endsWith("_horse_armor");
 		boolean enderscapeEquipment = itemId.getNamespace().equals("enderscape");
 		appendMiningSpeedLore(stack, generated);
 		appendBlockingLore(stack, generated);
 		ItemEnchantments enchantments = stack.getOrDefault(DataComponents.ENCHANTMENTS, ItemEnchantments.EMPTY);
 		boolean elytra = hasEnchantment(enchantments, "shakudo_elytra");
-		if (elytra || hasEnchantment(enchantments, "shakudo_armour")) {
+		if (!horseArmor && (elytra || hasEnchantment(enchantments, "shakudo_armour"))) {
 			generated.add(loreLine("enchantment.matcha.shakudo_wither_resistance",
 					elytra ? "Max" : "1", ChatFormatting.GRAY));
 			if (FabricLoader.getInstance().isModLoaded("enchdesc")) {
@@ -216,7 +217,7 @@ final class ItemTooltipHandler {
 			generated.add(loreLine("desc.matcha.entity_interaction_range", formatLoreNumber(attackRange), ChatFormatting.DARK_GREEN));
 			lines.removeIf(BetterCombatCompat::isAttackRangeLine);
 		}
-		appendSetBonusLore(stack, generated);
+		if (!horseArmor) appendSetBonusLore(stack, generated);
 
 		int insertionIndex = -1;
 		for (int i = 0; i < lines.size(); i++) {

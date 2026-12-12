@@ -528,18 +528,6 @@
 					"translate": "item.matcha.reinforced_saddle.red",
 					"color": "gray",
 					"italic": false
-				},
-				{
-					"translate": "desc.matcha.armour",
-					"with": ["2"],
-					"color": "dark_green",
-					"italic": false
-				},
-				{
-					"translate": "desc.matcha.speed_attribute",
-					"with": ["+0.02"],
-					"color": "dark_green",
-					"italic": false
 				}
 			],
 			"minecraft:tooltip_display": {
@@ -582,12 +570,6 @@
 				{
 					"translate": "item.matcha.reinforced_saddle.grey",
 					"color": "gray",
-					"italic": false
-				},
-				{
-					"translate": "desc.matcha.armour",
-					"with": ["4"],
-					"color": "dark_green",
 					"italic": false
 				},
 				{
@@ -644,24 +626,6 @@
 					"translate": "item.matcha.reinforced_saddle.cyan",
 					"color": "gray",
 					"italic": false
-				},
-				{
-					"translate": "desc.matcha.armour",
-					"with": ["2"],
-					"color": "dark_green",
-					"italic": false
-				},
-				{
-					"translate": "desc.matcha.fall_height_attribute",
-					"with": ["6"],
-					"color": "dark_green",
-					"italic": false
-				},
-				{
-					"translate": "desc.matcha.jump_strength_attribute",
-					"with": ["0.3"],
-					"color": "dark_green",
-					"italic": false
 				}
 			],
 			"minecraft:tooltip_display": {
@@ -712,24 +676,6 @@
 					"translate": "item.matcha.reinforced_saddle.brown",
 					"color": "gray",
 					"italic": false
-				},
-				{
-					"translate": "desc.matcha.armour",
-					"with": ["2"],
-					"color": "dark_green",
-					"italic": false
-				},
-				{
-					"translate": "desc.matcha.speed_attribute",
-					"with": ["+0.01"],
-					"color": "dark_green",
-					"italic": false
-				},
-				{
-					"translate": "desc.matcha.step_height",
-					"with": ["1"],
-					"color": "dark_green",
-					"italic": false
 				}
 			],
 			"minecraft:tooltip_display": {
@@ -759,14 +705,6 @@
 					"amount": 1,
 					"operation": "add_value",
 					"slot": "saddle"
-				}
-			],
-			"minecraft:lore": [
-				{
-					"translate": "desc.matcha.armour",
-					"with": ["1"],
-					"color": "dark_green",
-					"italic": false
 				}
 			],
 			"minecraft:tooltip_display": {

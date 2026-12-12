@@ -1,0 +1,48 @@
+{
+	"type": "minecraft:smithing_transform",
+	"addition": "matcha:hepatizon",
+	"base": "minecraft:copper_horse_armor",
+	"result": {
+		"id": "matcha:hepatizon_horse_armor",
+		"components": {
+			"minecraft:item_name": {
+				"translate": "item.matcha.hepatizon_horse_armor"
+			},
+			"minecraft:equippable": {
+				"slot": "body",
+				"asset_id": "matcha:hepatizon",
+				"equip_sound": "minecraft:entity.horse.armor",
+				"allowed_entities": "#minecraft:can_wear_horse_armor",
+				"damage_on_hurt": false,
+				"can_be_sheared": true,
+				"shearing_sound": "minecraft:item.horse_armor.unequip"
+			},
+			"minecraft:attribute_modifiers": [
+				{
+					"type": "minecraft:movement_speed",
+					"id": "horse_movement_speed.body",
+					"amount": 0.06,
+					"operation": "add_value",
+					"slot": "body"
+				},
+				{
+					"type": "minecraft:armor",
+					"id": "minecraft:armor.body",
+					"amount": 11,
+					"operation": "add_value",
+					"slot": "body"
+				},
+				{
+					"type": "minecraft:armor_toughness",
+					"id": "minecraft:armor.body",
+					"amount": 0,
+					"operation": "add_value",
+					"slot": "body"
+				}
+			],
+			"minecraft:tooltip_display": {
+				"hidden_components": ["minecraft:attribute_modifiers"]
+			}
+		}
+	}
+}

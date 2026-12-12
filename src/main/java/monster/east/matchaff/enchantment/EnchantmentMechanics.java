@@ -34,10 +34,12 @@ public final class EnchantmentMechanics {
 		TraversalEnchantment.init();
 		StepHeightEnchantment.init();
 		ShakudoRegenEnchantment.init();
+		HorseArmorMechanics.init();
 		ServerTickEvents.END_SERVER_TICK.register(server -> {
 			if (!server.tickRateManager().runsNormally()) {
 				return;
 			}
+			HorseArmorMechanics.tick(server);
 			for (ServerPlayer player : server.getPlayerList().getPlayers()) {
 				Registry<Enchantment> enchantments = player.registryAccess().lookupOrThrow(Registries.ENCHANTMENT);
 				List<ItemStack> extraHeadItems = extraHeadItems(player);

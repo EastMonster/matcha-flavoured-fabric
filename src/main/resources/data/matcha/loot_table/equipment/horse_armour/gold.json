@@ -14,14 +14,6 @@
 								"translate": "item.minecraft.golden_horse_armor",
 								"color": "white"
 							},
-							"minecraft:lore": [
-								{
-									"translate": "desc.matcha.armour",
-									"with": ["7"],
-									"color": "dark_green",
-									"italic": false
-								}
-							],
 							"minecraft:tooltip_display": {
 								"hidden_components": ["minecraft:attribute_modifiers"]
 							},

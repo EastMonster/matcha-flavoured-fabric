@@ -121,6 +121,7 @@ final class CarrierDefaults {
 			case "minecraft:bow" -> properties.durability(384).enchantable(1);
 			case "minecraft:brush", "minecraft:flint_and_steel" -> properties.durability(64);
 			case "minecraft:saddle" -> properties.stacksTo(1);
+			case "minecraft:netherite_horse_armor" -> properties.horseArmor(ArmorMaterials.NETHERITE).fireResistant();
             case "minecraft:potion" -> properties
 					.stacksTo(1)
 					.component(DataComponents.POTION_CONTENTS, PotionContents.EMPTY)
