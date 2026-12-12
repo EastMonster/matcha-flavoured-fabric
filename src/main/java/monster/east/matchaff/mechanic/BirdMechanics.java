@@ -174,7 +174,8 @@ public final class BirdMechanics {
 				if (chicken.getVehicle() instanceof Sheep) chicken.stopRiding();
 				else if (!chicken.isPassenger()) {
 					level.getEntitiesOfClass(Sheep.class, chicken.getBoundingBox().inflate(2),
-								sheep -> sheep.isAlive() && sheep.distanceToSqr(chicken) <= 4)
+								sheep -> sheep.isAlive() && sheep.getPassengers().isEmpty()
+									&& sheep.distanceToSqr(chicken) <= 4)
 							.stream().min(Comparator.comparingDouble(sheep -> sheep.distanceToSqr(chicken)))
 							.ifPresent(chicken::startRiding);
 				}
