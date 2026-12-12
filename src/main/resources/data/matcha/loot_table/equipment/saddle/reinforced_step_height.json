@@ -25,20 +25,6 @@
 									"operation": "add_value",
 									"slot": "saddle"
 								}
-							],
-							"minecraft:lore": [
-								{
-									"translate": "desc.matcha.armour",
-									"with": ["1"],
-									"color": "dark_green",
-									"italic": false
-								},
-								{
-									"translate": "desc.matcha.step_height",
-									"with": ["1"],
-									"color": "dark_green",
-									"italic": false
-								}
 							]
 						}
 					}

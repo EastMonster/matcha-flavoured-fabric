@@ -1,0 +1,19 @@
+{
+	"parent": "minecraft:recipes/root",
+	"criteria": {
+		"has_primary_material": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "minecraft:iron_horse_armor"
+					}
+				]
+			}
+		}
+	},
+	"requirements": [["has_primary_material"]],
+	"rewards": {
+		"recipes": ["matcha:smithing/steel_horse_armor"]
+	}
+}

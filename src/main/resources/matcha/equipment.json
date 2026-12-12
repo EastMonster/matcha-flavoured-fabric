@@ -1,5 +1,61 @@
 [
 	{
+		"id": "steel_horse_armor",
+		"carrier": "minecraft:netherite_horse_armor",
+		"source": "data/matcha/recipe/smithing/steel_horse_armor.json"
+	},
+	{
+		"id": "hepatizon_horse_armor",
+		"carrier": "minecraft:netherite_horse_armor",
+		"source": "data/matcha/recipe/smithing/hepatizon_horse_armor.json"
+	},
+	{
+		"id": "shakudo_horse_armor",
+		"carrier": "minecraft:netherite_horse_armor",
+		"source": "data/matcha/recipe/smithing/shakudo_horse_armor.json"
+	},
+	{
+		"id": "electrum_horse_armor",
+		"carrier": "minecraft:netherite_horse_armor",
+		"components": {
+			"minecraft:item_name": {
+				"translate": "item.matcha.electrum_horse_armor",
+				"color": "yellow"
+			},
+			"minecraft:equippable": {
+				"slot": "body",
+				"asset_id": "matcha:electrum",
+				"equip_sound": "minecraft:entity.horse.armor",
+				"allowed_entities": "#minecraft:can_wear_horse_armor",
+				"damage_on_hurt": false,
+				"can_be_sheared": true,
+				"shearing_sound": "minecraft:item.horse_armor.unequip"
+			},
+			"minecraft:attribute_modifiers": [
+				{
+					"type": "minecraft:armor",
+					"id": "minecraft:armor.body",
+					"amount": 11,
+					"operation": "add_value",
+					"slot": "body"
+				},
+				{
+					"type": "minecraft:armor_toughness",
+					"id": "minecraft:armor.body",
+					"amount": 2,
+					"operation": "add_value",
+					"slot": "body"
+				}
+			],
+			"minecraft:enchantments": {
+				"matcha:electrum_armour": 1
+			},
+			"minecraft:tooltip_display": {
+				"hidden_components": ["minecraft:attribute_modifiers"]
+			}
+		}
+	},
+	{
 		"id": "adamant_claymore",
 		"source": "data/matcha/recipe/smithing/adamant_claymore.json",
 		"carrier": "minecraft:netherite_sword"

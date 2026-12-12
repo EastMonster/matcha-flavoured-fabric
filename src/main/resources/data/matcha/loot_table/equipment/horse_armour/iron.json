@@ -10,14 +10,6 @@
 					"modifier": {
 						"type": "minecraft:set_components",
 						"components": {
-							"minecraft:lore": [
-								{
-									"translate": "desc.matcha.armour",
-									"with": ["5"],
-									"color": "dark_green",
-									"italic": false
-								}
-							],
 							"minecraft:tooltip_display": {
 								"hidden_components": ["minecraft:attribute_modifiers"]
 							}

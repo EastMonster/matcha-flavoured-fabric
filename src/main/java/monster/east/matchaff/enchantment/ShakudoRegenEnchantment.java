@@ -9,6 +9,7 @@ import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.entity.EquipmentSlot;
+import net.minecraft.world.entity.animal.equine.Horse;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.enchantment.Enchantment;
 
@@ -26,7 +27,8 @@ final class ShakudoRegenEnchantment {
 	}
 
 	static int armourPower(ServerPlayer player, Registry<Enchantment> enchantments) {
-		int score = EnchantmentUtil.countArmor(player, enchantments, SHAKUDO_REGEN);
+		int score = EnchantmentUtil.countArmor(player, enchantments, SHAKUDO_REGEN)
+				+ HorseArmorMechanics.riderRegenPower(player);
 		ItemStack chest = player.getItemBySlot(EquipmentSlot.CHEST);
 		if (EnchantmentUtil.maxLevel(chest, enchantments, SHAKUDO_ELYTRA) > 0) {
 			score += 5;
@@ -41,6 +43,18 @@ final class ShakudoRegenEnchantment {
 			player.addEffect(new MobEffectInstance(MobEffects.REGENERATION, 60, score >= 5 ? 1 : 0, false, false));
 		}
 		player.setAttached(COOLDOWN, nextCooldown(remaining, score));
+	}
+
+	static void tickHorse(Horse horse, boolean wearingShakudo) {
+		if (!wearingShakudo && !horse.hasAttached(COOLDOWN)) {
+			return;
+		}
+		int score = wearingShakudo ? 5 : 0;
+		int remaining = horse.getAttachedOrElse(COOLDOWN, -1);
+		if (score > 0 && remaining == 0) {
+			horse.addEffect(new MobEffectInstance(MobEffects.REGENERATION, 60, 1, false, false));
+		}
+		horse.setAttached(COOLDOWN, nextCooldown(remaining, score));
 	}
 
 	static int interval(int score) {

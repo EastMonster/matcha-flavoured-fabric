@@ -67,8 +67,8 @@ final class WardingEnchantment {
 		return score;
 	}
 
-	private static void aura(ServerPlayer player, int level) {
-		ServerLevel serverLevel = player.level();
+	static void aura(LivingEntity player, int level) {
+		ServerLevel serverLevel = (ServerLevel) player.level();
 		int slowRadius = switch (level) {
 			case 1 -> 8;
 			case 2 -> 10;
