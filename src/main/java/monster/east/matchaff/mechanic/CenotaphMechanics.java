@@ -23,8 +23,6 @@ import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.entity.decoration.ArmorStand;
 import net.minecraft.world.entity.item.ItemEntity;
-import net.minecraft.world.item.FlintAndSteelItem;
-import net.minecraft.world.item.Items;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.CampfireBlock;
 import net.minecraft.world.level.storage.loot.LootParams;
@@ -43,18 +41,16 @@ final class CenotaphMechanics {
 	private static final AttachmentType<Integer> ANIMATION = AttachmentRegistry.create(id("cenotaph_animation"), builder -> builder.persistent(Codec.INT));
 	private static final Set<ItemEntity> ANIMATING = Collections.newSetFromMap(new IdentityHashMap<>());
 	private static final Set<Pending> PENDING = new java.util.HashSet<>();
-	private record Pending(ServerLevel level, BlockPos campfire) {}
+	private record Pending(ServerLevel level, BlockPos campfire, boolean wasLit) {}
 	private CenotaphMechanics() {}
 	private static Identifier id(String path) { return Identifier.fromNamespaceAndPath("matcha", path); }
 
 	static void init() {
 		UseBlockCallback.EVENT.register((player, world, hand, hit) -> {
 			if (!(world instanceof ServerLevel level) || player.isSpectator()) return InteractionResult.PASS;
-			var stack = player.getItemInHand(hand);
 			var state = level.getBlockState(hit.getBlockPos());
-			if (state.is(Blocks.SOUL_CAMPFIRE) && !state.getValue(CampfireBlock.LIT)
-					&& (stack.getItem() instanceof FlintAndSteelItem || stack.is(Items.FIRE_CHARGE))) {
-				PENDING.add(new Pending(level, hit.getBlockPos().immutable()));
+			if (state.is(Blocks.SOUL_CAMPFIRE)) {
+				PENDING.add(new Pending(level, hit.getBlockPos().immutable(), state.getValue(CampfireBlock.LIT)));
 			}
 			return InteractionResult.PASS;
 		});
@@ -67,11 +63,14 @@ final class CenotaphMechanics {
 			for (Pending pending : Set.copyOf(PENDING)) {
 				PENDING.remove(pending);
 				var state = pending.level().getBlockState(pending.campfire());
-				if (!state.is(Blocks.SOUL_CAMPFIRE) || !state.getValue(CampfireBlock.LIT)) continue;
+				if (!state.is(Blocks.SOUL_CAMPFIRE) || state.getValue(CampfireBlock.LIT) == pending.wasLit()) continue;
+				boolean lit = state.getValue(CampfireBlock.LIT);
 				for (ArmorStand stone : pending.level().getEntitiesOfClass(ArmorStand.class,
 						new AABB(pending.campfire()).inflate(3), e -> e.entityTags().contains("altar"))) {
 					BlockPos delta = stone.blockPosition().subtract(pending.campfire());
-					if (delta.getY() == 2 && Math.abs(delta.getX()) + Math.abs(delta.getZ()) == 1) activate(pending.level(), stone, pending.campfire());
+					if (delta.getY() != 2 || Math.abs(delta.getX()) + Math.abs(delta.getZ()) != 1) continue;
+					if (lit) activate(pending.level(), stone, pending.campfire());
+					else if (stone.entityTags().contains("looted")) setWaypoint(pending.level(), stone, false);
 				}
 			}
 			for (ItemEntity item : Set.copyOf(ANIMATING)) {
@@ -88,7 +87,9 @@ final class CenotaphMechanics {
 	}
 
 	private static void activate(ServerLevel level, ArmorStand stone, BlockPos campfire) {
-		stone.removeTag("altar");
+		setWaypoint(level, stone, true);
+		if (stone.entityTags().contains("looted")) return;
+		stone.addTag("looted");
 		BlockPos origin = campfire.offset(campfire.getX() - stone.blockPosition().getX(), 2, campfire.getZ() - stone.blockPosition().getZ());
 		LootParams params = new LootParams.Builder(level).withParameter(LootContextParams.ORIGIN, Vec3.atCenterOf(origin)).create(LootContextParamSets.COMMAND);
 		for (var stack : level.getServer().reloadableRegistries().getLootTable(LOOT).getRandomItems(params)) {
@@ -105,8 +106,12 @@ final class CenotaphMechanics {
 				2 * (campfire.getZ() - stone.blockPosition().getZ()));
 		if (advancement != null) for (var player : level.players())
 			if (player.distanceToSqr(activationPos) <= 400) player.getAdvancements().award(advancement, "placed_trough");
-		stone.getAttribute(Attributes.WAYPOINT_TRANSMIT_RANGE).setBaseValue(1000);
+	}
+
+	private static void setWaypoint(ServerLevel level, ArmorStand stone, boolean enabled) {
 		level.getWaypointManager().untrackWaypoint(stone);
+		stone.getAttribute(Attributes.WAYPOINT_TRANSMIT_RANGE).setBaseValue(enabled ? 1000 : 0);
+		if (!enabled) return;
 		stone.waypointIcon().style = STYLE;
 		stone.waypointIcon().color = java.util.Optional.of(0xFFFFFF);
 		level.getWaypointManager().trackWaypoint(stone);
