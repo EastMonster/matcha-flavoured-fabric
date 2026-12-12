@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:smithing_transform",
+	"base": "matcha:hepatizon_pickaxe",
+	"addition": "minecraft:honeycomb",
+	"result": {
+		"id": "matcha:hepatizon_pickaxe",
+		"components": {
+			"minecraft:waxed": {},
+			"minecraft:enchantment_glint_override": false
+		}
+	}
+}

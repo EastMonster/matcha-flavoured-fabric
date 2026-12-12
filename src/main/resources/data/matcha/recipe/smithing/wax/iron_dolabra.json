@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:smithing_transform",
+	"base": "matcha:iron_dolabra",
+	"addition": "minecraft:honeycomb",
+	"result": {
+		"id": "matcha:iron_dolabra",
+		"components": {
+			"minecraft:waxed": {},
+			"minecraft:enchantment_glint_override": false
+		}
+	}
+}

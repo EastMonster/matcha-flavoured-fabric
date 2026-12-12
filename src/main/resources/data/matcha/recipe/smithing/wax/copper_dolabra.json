@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:smithing_transform",
+	"base": "matcha:copper_dolabra",
+	"addition": "minecraft:honeycomb",
+	"result": {
+		"id": "matcha:copper_dolabra",
+		"components": {
+			"minecraft:waxed": {},
+			"minecraft:enchantment_glint_override": false
+		}
+	}
+}

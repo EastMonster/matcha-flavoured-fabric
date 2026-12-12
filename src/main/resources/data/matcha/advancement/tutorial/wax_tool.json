@@ -1,0 +1,102 @@
+{
+	"parent": "matcha:tutorial/hone_tool",
+	"criteria": {
+		"hone_tool": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": [
+					"matcha:smithing/wax/copper_axe",
+					"matcha:smithing/wax/copper_hoe",
+					"matcha:smithing/wax/copper_pickaxe",
+					"matcha:smithing/wax/copper_shovel",
+					"matcha:smithing/wax/copper_spear",
+					"matcha:smithing/wax/copper_sword",
+					"matcha:smithing/wax/diamond_axe",
+					"matcha:smithing/wax/diamond_hoe",
+					"matcha:smithing/wax/diamond_pickaxe",
+					"matcha:smithing/wax/diamond_shovel",
+					"matcha:smithing/wax/diamond_spear",
+					"matcha:smithing/wax/diamond_sword",
+					"matcha:smithing/wax/golden_axe",
+					"matcha:smithing/wax/golden_hoe",
+					"matcha:smithing/wax/golden_pickaxe",
+					"matcha:smithing/wax/golden_shovel",
+					"matcha:smithing/wax/golden_spear",
+					"matcha:smithing/wax/golden_sword",
+					"matcha:smithing/wax/iron_axe",
+					"matcha:smithing/wax/iron_hoe",
+					"matcha:smithing/wax/iron_pickaxe",
+					"matcha:smithing/wax/iron_shovel",
+					"matcha:smithing/wax/iron_spear",
+					"matcha:smithing/wax/iron_sword",
+					"matcha:smithing/wax/netherite_axe",
+					"matcha:smithing/wax/netherite_hoe",
+					"matcha:smithing/wax/netherite_pickaxe",
+					"matcha:smithing/wax/netherite_shovel",
+					"matcha:smithing/wax/netherite_spear",
+					"matcha:smithing/wax/netherite_sword",
+					"matcha:smithing/wax/adamant_dolabra",
+					"matcha:smithing/wax/adamant_mattock",
+					"matcha:smithing/wax/copper_dolabra",
+					"matcha:smithing/wax/copper_mattock",
+					"matcha:smithing/wax/diamond_dolabra",
+					"matcha:smithing/wax/diamond_mattock",
+					"matcha:smithing/wax/electrum_axe",
+					"matcha:smithing/wax/electrum_dolabra",
+					"matcha:smithing/wax/electrum_hoe",
+					"matcha:smithing/wax/electrum_mattock",
+					"matcha:smithing/wax/electrum_pickaxe",
+					"matcha:smithing/wax/electrum_shovel",
+					"matcha:smithing/wax/electrum_spear",
+					"matcha:smithing/wax/electrum_sword",
+					"matcha:smithing/wax/hepatizon_axe",
+					"matcha:smithing/wax/hepatizon_dolabra",
+					"matcha:smithing/wax/hepatizon_hoe",
+					"matcha:smithing/wax/hepatizon_mattock",
+					"matcha:smithing/wax/hepatizon_pickaxe",
+					"matcha:smithing/wax/hepatizon_shovel",
+					"matcha:smithing/wax/hepatizon_spear",
+					"matcha:smithing/wax/hepatizon_sword",
+					"matcha:smithing/wax/iron_dolabra",
+					"matcha:smithing/wax/iron_mattock",
+					"matcha:smithing/wax/shakudo_axe",
+					"matcha:smithing/wax/shakudo_dolabra",
+					"matcha:smithing/wax/shakudo_hoe",
+					"matcha:smithing/wax/shakudo_mattock",
+					"matcha:smithing/wax/shakudo_pickaxe",
+					"matcha:smithing/wax/shakudo_shovel",
+					"matcha:smithing/wax/shakudo_spear",
+					"matcha:smithing/wax/shakudo_sword",
+					"matcha:smithing/wax/steel_axe",
+					"matcha:smithing/wax/steel_dolabra",
+					"matcha:smithing/wax/steel_hoe",
+					"matcha:smithing/wax/steel_mattock",
+					"matcha:smithing/wax/steel_pickaxe",
+					"matcha:smithing/wax/steel_shovel",
+					"matcha:smithing/wax/steel_spear",
+					"matcha:smithing/wax/steel_sword"
+				]
+			}
+		}
+	},
+	"display": {
+		"title": {
+			"translate": "advancements.matcha.tutorial.wax_tool.title"
+		},
+		"description": [
+			{
+				"translate": "advancements.matcha.tutorial.wax_tool.desc",
+				"color": "gray"
+			}
+		],
+		"icon": {
+			"id": "minecraft:poisonous_potato",
+			"count": 1,
+			"components": {
+				"minecraft:item_model": "minecraft:honeycomb"
+			}
+		},
+		"hidden": false,
+		"frame": "task"
+	}
+}

@@ -1,0 +1,22 @@
+{
+	"parent": "matcha:tutorial/obtain_anvil",
+	"criteria": {
+		"hone_tool": {
+			"trigger": "minecraft:impossible"
+		}
+	},
+	"display": {
+		"title": { "translate": "advancements.matcha.tutorial.hone_tool.title" },
+		"description": {
+			"translate": "advancements.matcha.tutorial.hone_tool.desc",
+			"color": "gray"
+		},
+		"icon": {
+			"id": "minecraft:poisonous_potato",
+			"count": 1,
+			"components": { "minecraft:item_model": "matcha:awakening_adv" }
+		},
+		"hidden": false,
+		"frame": "goal"
+	}
+}

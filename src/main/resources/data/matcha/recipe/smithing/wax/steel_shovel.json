@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:smithing_transform",
+	"base": "matcha:steel_shovel",
+	"addition": "minecraft:honeycomb",
+	"result": {
+		"id": "matcha:steel_shovel",
+		"components": {
+			"minecraft:waxed": {},
+			"minecraft:enchantment_glint_override": false
+		}
+	}
+}

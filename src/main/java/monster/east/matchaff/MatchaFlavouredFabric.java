@@ -79,6 +79,7 @@ public final class MatchaFlavouredFabric implements ModInitializer {
 
 	@Override
 	public void onInitialize() {
+		HoningProgress.init();
 		KettleBrewingRecipe.init();
 		StableMasterMechanics.init();
 		KettleMenu.init();

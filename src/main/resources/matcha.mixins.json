@@ -37,6 +37,7 @@
 		"EnchantmentHelperMixin",
 		"FlintAndSteelInteractionMixin",
 		"FishingRodHookedTriggerMixin",
+		"HoningDurabilityTriggerMixin",
 		"LootTableAccessor",
 		"CompositeLootEntryAccessor",
 		"LootPoolEntryAccessor",

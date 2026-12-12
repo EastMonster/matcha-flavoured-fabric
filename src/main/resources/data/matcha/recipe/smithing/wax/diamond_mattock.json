@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:smithing_transform",
+	"base": "matcha:diamond_mattock",
+	"addition": "minecraft:honeycomb",
+	"result": {
+		"id": "matcha:diamond_mattock",
+		"components": {
+			"minecraft:waxed": {},
+			"minecraft:enchantment_glint_override": false
+		}
+	}
+}

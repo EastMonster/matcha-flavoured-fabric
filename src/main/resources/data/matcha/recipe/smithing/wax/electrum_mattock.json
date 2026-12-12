@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:smithing_transform",
+	"base": "matcha:electrum_mattock",
+	"addition": "minecraft:honeycomb",
+	"result": {
+		"id": "matcha:electrum_mattock",
+		"components": {
+			"minecraft:waxed": {},
+			"minecraft:enchantment_glint_override": false
+		}
+	}
+}

@@ -36,6 +36,10 @@ public abstract class SmithingTransformRecipeMixin {
 		if (result.isEmpty()) {
 			return result;
 		}
+		// Waxing preserves the same item and its existing component overrides.
+		if (base.is(result.getItem()) && resultTemplate.get(DataComponents.WAXED) != null) {
+			return result;
+		}
 
 		// Base stack patches must not override the upgraded item's repair materials.
 		result.copyFrom(DataComponents.REPAIRABLE, resultTemplate);

@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:smithing_transform",
+	"base": "matcha:steel_pickaxe",
+	"addition": "minecraft:honeycomb",
+	"result": {
+		"id": "matcha:steel_pickaxe",
+		"components": {
+			"minecraft:waxed": {},
+			"minecraft:enchantment_glint_override": false
+		}
+	}
+}
