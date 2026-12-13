@@ -32,7 +32,7 @@
 	},
 	"start_pool": "matcha-flavoured:abbey/overgrown/tower",
 	"step": "top_layer_modification",
-	"terrain_adaptation": "beard_thin",
+	"terrain_adaptation": "none",
 	"use_expansion_hack": false,
 	"liquid_settings": "ignore_waterlogging"
 }
